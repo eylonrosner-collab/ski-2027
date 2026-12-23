@@ -1,8 +1,5 @@
 <!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>סקי 2027 · משפחת רוזנר · קמפיליו מול צ׳רביניה</title>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<title>סקי 2027 · משפחת רוזנר · ואל טורנס</title>
 <style>
 :root{--bg:#f3f6fb;--card:#fff;--ink:#14213d;--mut:#5b6b86;--pri:#1d4ed8;--acc:#0ea5e9;--blue:#2563eb;--red:#dc2626;--blk:#111;--a:#1d4ed8;--b:#7c3aed}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
@@ -79,322 +76,83 @@ ul.my li input.ed{flex:1;border:1px solid #c7d2fe;border-radius:8px;padding:5px 
 ul.my li button{border:0;background:none;cursor:pointer;font-size:1rem;padding:2px 6px;border-radius:6px}ul.my li button:hover{background:#eef2ff}
 #xio textarea{width:100%;min-height:90px;border:1px solid #c7d2fe;border-radius:10px;padding:8px;font-family:monospace;font-size:.8rem;direction:ltr}
 </style></head><body>
-<header><h1>🏔️ סקי 2027 · משפחת רוזנר</h1><p>שלוש הזמנות מקבילות לאותם תאריכים:<br>🅰️ <bdi dir="ltr">Madonna di Campiglio (Hotel Fortini)</bdi><br>🅱️ <bdi dir="ltr">Breuil-Cervinia (HelloCHALET)</bdi><br>🅲 <bdi dir="ltr">Val Thorens (Mountain Hideaway)</bdi></p>
-<div class="chips"><span class="chip">📅 א׳ 7.2 – ו׳ 12.2.2027 · 5 לילות</span><span class="chip">👨‍👩‍👦 5 נפשות · 4 גולשים</span><span class="chip">✈️ <bdi dir="ltr">LY345 / LY346</bdi> · ז׳נבה · הלוך ה׳ 4.2</span><span class="chip">⏳ לחופשה: <span id="cd"></span></span><span class="chip">🧭 להחלטה (7.1): <span id="cdd"></span></span></div></header>
+<header><h1>🏔️ סקי 2027 · משפחת רוזנר</h1><p>🏂 ואל טורנס, צרפת · <bdi dir="ltr">Mountain Hideaway</bdi><br>ה׳ 4.2 – ו׳ 12.2.2027 · 8 לילות</p>
+<div class="chips"><span class="chip">📅 ה׳ 4.2 – ו׳ 12.2.2027 · 8 לילות</span><span class="chip">🏠 4–7.2 אצל אח של אילון בצרפת · ⛷️ 7–12.2 סקי בוואל טורנס (5 לילות)</span><span class="chip">👨‍👩‍👦 5 נפשות · 4 גולשים</span><span class="chip">✈️ <bdi dir="ltr">LY345 / LY346</bdi> · ז׳נבה</span><span class="chip">⏳ ליציאה (4.2): <span id="cd"></span></span></div></header>
 <nav id="tabs"></nav><main>
-
 <!-- ============ OVERVIEW ============ -->
-<section class="top" id="ov" data-t="🏠 סקירה והחלטה">
-<div class="card warn" style="margin-bottom:14px">⚖️ <b>שלוש הזמנות לינה פעילות לאותם תאריכים – צריך לבטל שתיים.</b> ההחלטה נדרשת קודם על צ׳רביניה: Booking יחייב €3,598 ב-<b>5.1.2027</b> וביטול חינם עד <b>7.1.2027 23:59</b>. ואל טורנס: ביטול חינם עד <b>30.1.2027 23:59</b>. פורטיני גמיש עד ~2.2.2027. תזכורת להחלטה: <b>3.1.2027</b>.</div>
+<section class="top" id="ov" data-t="🏠 סקירה">
+<div class="card ok" style="margin-bottom:14px">✅ <b>החופשה סגורה: ואל טורנס.</b> החלופות באיטליה (קמפיליו וצ׳רביניה) בוטלו ב-23.12.2026. יציאה ה׳ 4.2.2027, חזרה ו׳ 12.2.2027.</div>
 <div class="grid">
-<div class="card opt"><span class="pill a">אפשרות A</span><h3 style="margin-top:6px">🏨 Hotel Fortini · Madonna di Campiglio</h3><div class="k">€3,784.14</div>2 חדרים · ארוחת בוקר כלולה<br>🎟️ סקיפס 4 ימים ל-4: <b>€1,082</b> · לינה + סקיפס: <b>€4,866.14</b><br>🎿 ציוד 4 ימים ל-4: <b>€538</b> · <b>סה״כ לינה + סקיפס + ציוד: €5,404.14</b><br>40 מ׳ מ-Fortini Express · Skiarea ~155 ק״מ<br>אישור Booking: <b>6480885121</b><br><span class="mut">ביטול חינם עד ~2.2.2027 · מלפנסה ~264 ק״מ (~3:40 ש׳)</span><br><button class="btn" onclick="go('optA')">לכל הפרטים ←</button></div>
-<div class="card opt b"><span class="pill b">אפשרות B</span><h3 style="margin-top:6px">🏠 HelloCHALET · Breuil-Cervinia</h3><div class="k">€3,658</div>דירת חדר שינה + סלון · ללא ארוחות<br>🎟️ סקיפס 4 ימים ל-4: <b>€754</b> (עם צרמט €1,036) · לינה + סקיפס: <b>€4,412</b><br>🎿 ציוד 4 ימים ל-4: <b>€591</b> · <b>סה״כ לינה + סקיפס + ציוד: €5,003</b><br>Ski-in/ski-out · 157 ק״מ (352 עם צרמט)<br>אישור Booking: <b>6969036688</b><br><span class="mut">ביטול חינם עד 7.1.2027 23:59 · מלפנסה ~181 ק״מ (~2:20 ש׳)</span><br><button class="btn" onclick="go('optB')">לכל הפרטים ←</button></div>
-<div class="card opt c"><span class="pill c">אפשרות C · הוזמן</span><h3 style="margin-top:6px">🏔️ Mountain Hideaway · Val Thorens</h3><div class="k">€3,959.32</div>דירה שלמה · 2 חדרי שינה · מטבח · ללא ארוחות<br>🎟️ סקיפס 4 ימים ל-4: <b>€1,069.60</b> (3 Vallées €1,225.60) · לינה + סקיפס: <b>€5,028.92</b><br>🎿 ציוד 4 ימים ל-4: <b>€507.55</b> · <b>סה״כ לינה + סקיפס + ציוד: €5,536.47</b><br>🚗 רכב בז׳נבה (הוזמן): <b>₪1,533 (~€436.91)</b> · <b>סה״כ כולל רכב: €5,973.38</b><br>Ski-in/ski-out · 3 Vallées 600 ק״מ<br>אישור Booking: <b>6594931305</b><br><span class="mut">ביטול חינם עד 30.1.2027 23:59 · רכב עד 5.2.2027 12:00 · טיסות ז׳נבה אושרו (ZL8DSV) · GVA ~2:45 ש׳</span><br>5 נפשות: 3 מבוגרים + 2 ילדים (15, 12) · 4 גולשים<br><button class="btn" onclick="go('optC')">לכל הפרטים ←</button></div>
-<div class="card"><h3>👨‍👩‍👦 ההרכב (בכל האפשרויות)</h3><b>5 נפשות:</b> 3 מבוגרים + 2 ילדים (15, 12)<br><b>4 גולשים:</b> 2 מבוגרים + 2 ילדים (15, 12) · רמה בינונית (כחול/אדום)<br>רכב 5 מקומות מספיק בכל האפשרויות<br><span class="mut">הזמנות A ו-B נעשו ל-6 – לא שונו; ההרכב בפועל 5. טיסות ז׳נבה (ZL8DSV): 4 נוסעים – בר, אילון, יעלי ועומרי.</span></div>
-<div class="card"><h3>✈️ טיסות אל על · ZL8DSV · ז׳נבה</h3><b>הלוך:</b> ה׳ 4.2.2027 · <bdi dir="ltr">LY345 · TLV 05:15 → GVA 08:50</bdi><br><b>חזור:</b> ו׳ 12.2.2027 · <bdi dir="ltr">LY346 · GVA 09:55 → TLV 15:00</bdi> <span class="mut">(שעות מקומיות)</span><br>4 נוסעים: בר, אילון, יעלי ועומרי<br><span class="mut">הזמנת מלפנסה הקודמת (XBFIJ2, LY381/LY382, 7.2) הוחלפה.</span><br><button class="btn" onclick="go('fly')">לטיסות ←</button></div>
-<div class="card"><h3>🚗 רכב · 750909865</h3>Italy Car Rent · VW T-Roc אוטומטית + שרשראות<br>מלפנסה, 7.2 11:30 → 12.2 11:30<br>$227.71 כולל הגנה מלאה<br><b style="color:var(--red)">⚠️ שעת ההחזרה (11:30) מאוחרת מהטיסה (09:45) – צריך לשנות</b><br><button class="btn" onclick="go('car')">לרכב ולוגיסטיקה ←</button></div>
+<div class="card"><h3>✈️ טיסות אל על · ZL8DSV</h3><b>הלוך:</b> ה׳ 4.2.2027 · <bdi dir="ltr">LY345 · TLV 05:15 → GVA 08:50</bdi><br><b>חזור:</b> ו׳ 12.2.2027 · <bdi dir="ltr">LY346 · GVA 09:55 → TLV 15:00</bdi><br><span class="mut">שעות מקומיות</span><br>4 נוסעים: בר, אילון, יעלי ועומרי <span class="mut">(שרון אולי יצטרף ברגע האחרון)</span><br><button class="btn" onclick="go('fly')">לטיסות ←</button></div>
+<div class="card"><h3>🚗 רכב · Sixt ז׳נבה</h3><bdi dir="ltr">Booking.com Cars</bdi> <b>710416950</b> · אסמכתת Sixt <b>9742378787</b><br><bdi dir="ltr">Peugeot 3008</bdi> או דומה · אוטומט · כולל שרשראות שלג ו-<bdi dir="ltr">Booking Full Protection</bdi><br>נמל התעופה של ז׳נבה, הצד הצרפתי (<bdi dir="ltr">GGV</bdi>)<br>איסוף: ה׳ 4.2 10:00 · החזרה: ו׳ 12.2 07:00<br><b>₪2,057</b> שולם (<bdi dir="ltr">Mastercard ••8135</bdi>)<br><span class="mut">ביטול חינם עד ג׳ 2.2.2027 10:00 שעון ז׳נבה (11:00 שעון ישראל)</span><br><button class="btn" onclick="go('car')">לרכב ולוגיסטיקה ←</button></div>
+<div class="card"><h3>🏡 4–7.2 · 3 לילות</h3>אצל <b>אח של אילון בצרפת</b><br><span class="mut">בלי הזמנת מלון</span></div>
+<div class="card opt c"><h3>🏔️ 7–12.2 · 5 לילות · Mountain Hideaway</h3>דירה שלמה · 2 חדרי שינה · מטבח · ללא ארוחות · ski-in/ski-out<br><bdi dir="ltr">Rue du Soleil</bdi>, Val Thorens<br>3 מבוגרים + 2 ילדים (15, 12)<br>סה״כ <b>€3,959.32</b> · אישור Booking <b>6594931305</b><br><span class="mut">חיוב אוטומטי ~29.1 · ביטול חינם עד ש׳ 30.1.2027 23:59 · פיקדון נזקים €400 בהגעה</span><br><button class="btn" onclick="go('optC')">לפרטי הדירה ←</button></div>
+<div class="card"><h3>🏂 שיעורי סנובורד · ESF</h3><bdi dir="ltr">ESF Val Thorens</bdi> · בקשה <b>1387813</b><br>פרטיים, שעתיים, עמרי ובר יחד<br>ב׳–ד׳ 8–10.2.2027 · 11:45–13:45<br>מפגש: גן <bdi dir="ltr">Jardin Montana</bdi><br>שולם <b>€516</b> (7.12.2026)<br><span class="mut">החזר מלא בביטול עד 6.2.2027 11:45 שעון צרפת (12:45 שעון ישראל)</span></div>
+<div class="card"><h3>👨‍👩‍👦 ההרכב</h3><b>5 נפשות:</b> 3 מבוגרים + 2 ילדים (15, 12)<br><b>4 גולשים:</b> 2 מבוגרים + 2 ילדים (15, 12)<br><span class="mut">טיסות: 4 נוסעים – בר, אילון, יעלי ועומרי (שרון אולי יצטרף ברגע האחרון)</span></div>
 </div>
 
 <h2 style="margin-top:22px">📋 כל ההזמנות</h2>
 <div class="card tw"><table>
 <tr><th>מה</th><th>אישור</th><th>תאריכים</th><th>סכום</th><th>ביטול חינם עד</th><th>סטטוס</th></tr>
 <tr><td>✈️ טיסות אל על LY345/LY346 · ת״א ↔ ז׳נבה · בר, אילון, יעלי ועומרי</td><td>ZL8DSV</td><td>ה׳ 4.2.2027 → ו׳ 12.2.2027</td><td>—</td><td>—</td><td><span class="pill s">מאושר</span></td></tr>
-<tr><td>🏨 Hotel Fortini (A) · הוזמן ל-6, בפועל 5</td><td>6480885121</td><td>7–12.2.2027</td><td>€3,784.14</td><td>~2.2.2027</td><td><span class="pill a">פעיל · להחלטה</span></td></tr>
-<tr><td>🏠 HelloCHALET Cervinia (B) · הוזמן ל-6, בפועל 5</td><td>6969036688</td><td>7–12.2.2027</td><td>€3,658 (€0 עד 5.1)</td><td>7.1.2027 23:59</td><td><span class="pill b">פעיל · להחלטה</span></td></tr>
-<tr><td>🚗 Italy Car Rent · VW T-Roc</td><td>750909865</td><td>7.2 11:30 – 12.2 11:30</td><td>$227.71</td><td>לפני 5.2.2027 (~12:29 שעון ישראל)</td><td><span class="pill s">פעיל</span> <span class="pill x">שעת החזרה לשינוי</span></td></tr>
-<tr><td>🏔️ Mountain Hideaway · Val Thorens (C) · 3 מבוגרים + 2 ילדים</td><td>6594931305</td><td>7–12.2.2027</td><td>€3,959.32 (חיוב ~29.1, לפי הדף – לאמת)</td><td>30.1.2027 23:59</td><td><span class="pill c">פעיל · להחלטה</span></td></tr>
-<tr><td>🚗 רכב בז׳נבה (C) · Enterprise · Peugeot 3008 או דומה</td><td>791213871</td><td>7.2 12:00 – 12.2 08:00</td><td>₪1,533 (~€436.91)</td><td>5.2.2027 12:00</td><td><span class="pill c">הוזמן · ממתין לאישור Enterprise (עד 24 ש׳)</span></td></tr>
-<tr><td>🏂 שיעורי סנובורד פרטיים (C) · <bdi dir="ltr">ESF Val Thorens</bdi> · עמרי ובר יחד</td><td>1387813</td><td>8–10.2.2027 11:45–13:45</td><td>€516 (שולם 7.12.2026)</td><td>6.2.2027 11:45</td><td><span class="pill c">שולם · הוזמן</span></td></tr>
-<tr class="mut"><td>✈️ טיסות אל על LY381/LY382 · מלפנסה (6 נוסעים)</td><td>XBFIJ2</td><td>7.2 / 12.2.2027</td><td>כרטיסי הטבת צוות</td><td>—</td><td><span class="pill x">הוחלף בטיסות ז׳נבה ZL8DSV</span></td></tr>
+<tr><td>🚗 רכב Sixt · Peugeot 3008 או דומה · ז׳נבה GGV</td><td>710416950<br><span class="mut">Sixt 9742378787</span></td><td>4.2 10:00 – 12.2 07:00</td><td>₪2,057 (שולם)</td><td>2.2.2027 10:00 שעון ז׳נבה</td><td><span class="pill s">פעיל · שולם</span></td></tr>
+<tr><td>🏡 לינה אצל אח של אילון בצרפת</td><td>—</td><td>4–7.2.2027 · 3 לילות</td><td>—</td><td>—</td><td><span class="pill s">ללא הזמנה</span></td></tr>
+<tr><td>🏔️ Mountain Hideaway · Val Thorens · 3 מבוגרים + 2 ילדים</td><td>6594931305</td><td>7–12.2.2027 · 5 לילות</td><td>€3,959.32 (חיוב ~29.1)</td><td>30.1.2027 23:59</td><td><span class="pill c">פעיל · הוזמן</span></td></tr>
+<tr><td>🏂 שיעורי סנובורד פרטיים · <bdi dir="ltr">ESF Val Thorens</bdi> · עמרי ובר יחד</td><td>1387813</td><td>8–10.2.2027 11:45–13:45</td><td>€516 (שולם 7.12.2026)</td><td>6.2.2027 11:45</td><td><span class="pill c">שולם · הוזמן</span></td></tr>
+<tr class="mut"><td>🏠 HelloCHALET Cervinia</td><td>6969036688</td><td>7–12.2.2027</td><td>€3,658</td><td>—</td><td><span class="pill x">בוטל בחינם · 23.12.2026 · ₪0</span></td></tr>
+<tr class="mut"><td>🏨 Hotel Fortini · Madonna di Campiglio</td><td>6480885121</td><td>7–12.2.2027</td><td>€3,784.14</td><td>—</td><td><span class="pill x">בוטל בחינם · 23.12.2026 · ₪0</span></td></tr>
+<tr class="mut"><td>🚗 Italy Car Rent · מלפנסה</td><td>750909865</td><td>7–12.2.2027</td><td>$227.71</td><td>—</td><td><span class="pill x">בוטל בחינם · 23.12.2026 · החזר $155.32</span></td></tr>
+<tr class="mut"><td>🚗 Enterprise · ז׳נבה GGV</td><td>791213871</td><td>7.2 – 12.2.2027</td><td>₪1,533</td><td>—</td><td><span class="pill x">בוטל בחינם · 6.12.2026 · החזר €436.79</span></td></tr>
+<tr class="mut"><td>✈️ טיסות אל על LY381/LY382 · מלפנסה</td><td>XBFIJ2</td><td>7.2 / 12.2.2027</td><td>כרטיסי הטבת צוות</td><td>—</td><td><span class="pill x">בוטל עם החזר · 4.12.2026</span></td></tr>
 <tr class="mut"><td>HelloCHALET (מרץ, טעות)</td><td>6100201391</td><td>7–12.3.2027</td><td>—</td><td>—</td><td><span class="pill x">בוטל בחינם</span></td></tr>
 <tr class="mut"><td>רכב (מרץ, טעות)</td><td>762317234</td><td>מרץ 2027</td><td>החזר ₪649.66</td><td>—</td><td><span class="pill x">בוטל</span></td></tr>
-</table><p class="mut">אין הזמנות פעילות במרץ 2027.</p></div>
+</table><p class="mut">השורות האפורות הן הזמנות שבוטלו – נשמרות לתיעוד בלבד.</p></div>
 
-<h2 style="margin-top:20px">📊 כל מועדי הביטול על ציר אחד</h2>
-<div class="card"><div class="tlx" id="tl-all"></div><p class="mut">שעון ישראל, חוץ מהרכב בז׳נבה (C): ביטול חינם עד 5.2 12:00 שעון ז׳נבה = 13:00 שעון ישראל; ושיעורי הסנובורד (C): 11:45–13:45 וביטול עד 6.2 11:45 שעון צרפת = 12:45 שעון ישראל.</p></div>
-<h2 style="margin-top:22px">🗓️ ציר זמן להחלטה</h2>
+<h2 style="margin-top:20px">📊 מועדי הביטול על ציר אחד</h2>
+<div class="card"><div class="tlx" id="tl-all"></div><p class="mut">זמנים לפי שעון ישראל. הרכב (Sixt): ביטול חינם עד 2.2 10:00 שעון ז׳נבה = 11:00 שעון ישראל. שיעורי הסנובורד: ביטול עד 6.2 11:45 שעון צרפת = 12:45 שעון ישראל. לתנאי הביטול של הטיסות לא נמסרו פרטים.</p></div>
+
+<h2 style="margin-top:22px">🗓️ לוח זמנים לחופשה</h2>
 <ul class="tl" id="tl">
-<li class="p" data-d="2027-01-03"><b class="d">3.1.2027</b> 🔔 תזכורת: החלטה פורטיני / צ׳רביניה / ואל טורנס</li>
-<li data-d="2027-01-05"><b class="d">5.1.2027</b> <span class="pill b">B</span> Booking מחייב <b>€3,598</b> אוטומטית ל-Mastercard ••8135</li>
-<li class="r" data-d="2027-01-07"><b class="d">7.1.2027 23:59</b> <span class="pill b">B</span> <b>מועד אחרון לביטול חינם של צ׳רביניה</b> (מ-8.1 ביטול עולה כ-US$3,742) <span class="mut" id="cdc"></span></li>
-<li data-d="2027-01-29"><b class="d">~29.1.2027</b> <span class="pill c">C</span> חיוב צפוי של ואל טורנס (€3,959.32) – לפי דף הנכס, לאמת</li>
-<li class="r" data-d="2027-01-30"><b class="d">30.1.2027 23:59</b> <span class="pill c">C</span> <b>מועד אחרון לביטול חינם של ואל טורנס</b> (מ-31.1 00:00 דמי ביטול = המחיר המלא)</li>
-<li data-d="2027-01-31"><b class="d">~31.1.2027</b> <span class="pill b">B</span> הנכס גובה פיקדון נזקים <b>€500</b> (מוחזר) – רק אם נשארים בצ׳רביניה</li>
-<li class="r" data-d="2027-02-02"><b class="d">~2.2.2027</b> <span class="pill a">A</span> מועד אחרון לביטול חינם של Fortini</li>
-<li class="g" data-d="2027-02-04"><b class="d">4.2.2027</b> ✈️ LY345 · TLV 05:15 → ז׳נבה (GVA) 08:50 · אל על ZL8DSV (4 נוסעים)</li>
-<li class="o" data-d="2027-02-05"><b class="d">5.2.2027 ~12:29</b> 🚗 מועד אחרון לביטול חינם של הרכב (05:29 שעון אינדיאנפוליס)</li>
-<li class="r" data-d="2027-02-06"><b class="d">6.2.2027 11:45</b> <span class="pill c">C</span> <b>מועד אחרון לביטול חינם של שיעורי הסנובורד</b> (ESF, בקשה 1387813) – 48 ש׳ לפני השיעור הראשון, שעון צרפת (=12:45 שעון ישראל)</li>
-<li class="g" data-d="2027-02-07"><b class="d">7.2.2027</b> 🚗 איסוף רכב 11:30 · צ׳ק-אין (B: 16:00–20:00)</li>
-<li class="g" data-d="2027-02-08"><b class="d">8.2.2027</b> <span class="pill c">C</span> 🏂 שיעור סנובורד פרטי, עמרי ובר · 11:45–13:45 · מפגש: גן <bdi dir="ltr">Jardin Montana</bdi></li>
-<li class="g" data-d="2027-02-09"><b class="d">9.2.2027</b> <span class="pill c">C</span> 🏂 שיעור סנובורד פרטי, עמרי ובר · 11:45–13:45 · מפגש: גן <bdi dir="ltr">Jardin Montana</bdi></li>
-<li class="g" data-d="2027-02-10"><b class="d">10.2.2027</b> <span class="pill c">C</span> 🏂 שיעור סנובורד פרטי, עמרי ובר · 11:45–13:45 · מפגש: גן <bdi dir="ltr">Jardin Montana</bdi></li>
-<li class="g" data-d="2027-02-12"><b class="d">12.2.2027</b> 🚗 החזרת רכב (צריך עד ~07:00 – ראו לשונית רכב) · ✈️ LY346 · ז׳נבה (GVA) 09:55 → TLV 15:00 (שעות מקומיות)</li>
+<li data-d="2027-01-29"><b class="d">~29.1.2027</b> 💳 חיוב אוטומטי צפוי של Mountain Hideaway (€3,959.32) – לפי דף הנכס, לאמת</li>
+<li class="r" data-d="2027-01-30"><b class="d">30.1.2027 23:59</b> 🏔️ <b>מועד אחרון לביטול חינם של Mountain Hideaway</b> (6594931305)</li>
+<li class="r" data-d="2027-02-02"><b class="d">2.2.2027 10:00</b> 🚗 <b>מועד אחרון לביטול חינם של רכב Sixt</b> (710416950) – 10:00 שעון ז׳נבה = 11:00 שעון ישראל</li>
+<li class="g" data-d="2027-02-04"><b class="d">4.2.2027</b> ✈️ LY345 · TLV 05:15 → נחיתה בז׳נבה (GVA) 08:50 · 🚗 איסוף רכב Sixt 10:00 · נסיעה לאח של אילון בצרפת</li>
+<li class="g" data-d="2027-02-04"><b class="d">4–7.2.2027</b> 🏡 3 לילות אצל אח של אילון בצרפת</li>
+<li class="r" data-d="2027-02-06"><b class="d">6.2.2027 11:45</b> 🏂 <b>מועד אחרון לביטול חינם של שיעורי הסנובורד</b> (ESF, 1387813) – שעון צרפת (=12:45 שעון ישראל)</li>
+<li class="g" data-d="2027-02-07"><b class="d">7.2.2027</b> 🚗 נסיעה לוואל טורנס · 🏔️ צ׳ק-אין ב-Mountain Hideaway מ-16:00</li>
+<li class="g" data-d="2027-02-08"><b class="d">8.2.2027</b> 🏂 שיעור סנובורד פרטי, עמרי ובר · 11:45–13:45 · מפגש: גן <bdi dir="ltr">Jardin Montana</bdi></li>
+<li class="g" data-d="2027-02-09"><b class="d">9.2.2027</b> 🏂 שיעור סנובורד פרטי, עמרי ובר · 11:45–13:45 · מפגש: גן <bdi dir="ltr">Jardin Montana</bdi></li>
+<li class="g" data-d="2027-02-10"><b class="d">10.2.2027</b> 🏂 שיעור סנובורד פרטי, עמרי ובר · 11:45–13:45 · מפגש: גן <bdi dir="ltr">Jardin Montana</bdi></li>
+<li class="g" data-d="2027-02-12"><b class="d">12.2.2027</b> 🚗 החזרת רכב Sixt ב-GGV עד 07:00 · ✈️ LY346 · ז׳נבה (GVA) 09:55 → TLV 15:00 (שעות מקומיות)</li>
 </ul>
 </section>
 
 <!-- ============ FLIGHTS ============ -->
 <section class="top" id="fly" data-t="✈️ טיסות">
 <div class="grid">
-<div class="card"><h3>🧾 ההזמנה · מאושרת</h3>אל על · קוד הזמנה <b>ZL8DSV</b><br>4 נוסעים: בר, אילון, יעלי ועומרי<br><span class="mut">מחיר ותנאי ביטול: לא נמסרו.</span><br><span class="mut">הזמנת מלפנסה הקודמת (XBFIJ2, LY381/LY382) הוחלפה.</span></div>
-<div class="card"><h3>🛫 הלוך · <bdi dir="ltr">LY345</bdi> · ה׳ 4.2.2027</h3><div class="fl"><div><div class="t">05:15</div>TLV · נתב״ג</div><div class="ar"></div><div class="mut">4:35 ש׳</div><div class="ar"></div><div><div class="t">08:50</div>GVA · ז׳נבה</div></div><p class="mut">שעות מקומיות (ישראל / ז׳נבה).</p><p class="mut">⚠️ הנחיתה בז׳נבה היא ב-4.2, שלושה ימים לפני תחילת הלינה (7.2).</p></div>
-<div class="card"><h3>🛬 חזור · <bdi dir="ltr">LY346</bdi> · ו׳ 12.2.2027</h3><div class="fl"><div><div class="t">09:55</div>GVA · ז׳נבה</div><div class="ar"></div><div class="mut">4:05 ש׳</div><div class="ar"></div><div><div class="t">15:00</div>TLV · נתב״ג</div></div><p class="mut">שעות מקומיות. הרכב בז׳נבה (GGV) מוחזר ב-12.2 עד 08:00 – לפני הטיסה.</p></div>
+<div class="card"><h3>🧾 ההזמנה · מאושרת</h3>אל על · קוד הזמנה <b>ZL8DSV</b><br>4 נוסעים: בר, אילון, יעלי ועומרי <span class="mut">(שרון אולי יצטרף ברגע האחרון)</span><br><span class="mut">מחיר ותנאי ביטול: לא נמסרו.</span></div>
+<div class="card"><h3>🛫 הלוך · <bdi dir="ltr">LY345</bdi> · ה׳ 4.2.2027</h3><div class="fl"><div><div class="t">05:15</div>TLV · נתב״ג</div><div class="ar"></div><div class="mut">4:35 ש׳</div><div class="ar"></div><div><div class="t">08:50</div>GVA · ז׳נבה</div></div><p class="mut">שעות מקומיות (ישראל / ז׳נבה). 🚗 איסוף רכב Sixt בצד הצרפתי (GGV) ב-10:00, ואז נסיעה לאח של אילון בצרפת.</p></div>
+<div class="card"><h3>🛬 חזור · <bdi dir="ltr">LY346</bdi> · ו׳ 12.2.2027</h3><div class="fl"><div><div class="t">09:55</div>GVA · ז׳נבה</div><div class="ar"></div><div class="mut">4:05 ש׳</div><div class="ar"></div><div><div class="t">15:00</div>TLV · נתב״ג</div></div><p class="mut">שעות מקומיות. 🚗 רכב Sixt מוחזר ב-GGV ב-12.2 ב-07:00 – כמעט 3 שעות לפני הטיסה.</p></div>
 </div>
-<h2 style="margin-top:20px">🗓️ ציר זמן – ביטול הטיסות</h2>
+<h2 style="margin-top:20px">🗓️ ציר זמן – הטיסות</h2>
 <div class="card"><div class="tlx" id="tl-fly"></div><p class="mut">ZL8DSV: הלוך 4.2.2027 05:15 שעון ישראל, חזור 12.2.2027 09:55 שעון ז׳נבה. תנאי ביטול של הזמנה זו לא נמסרו – לא מוצגים. גללו הצידה במובייל.</p></div>
 </section>
 
-<!-- ============ OPTION A ============ -->
-<section class="top" id="optA" data-t="🅰️ מדונה די קמפיליו">
-<div class="subnav"></div>
-<div class="sub" id="a-ov" data-t="סקירה">
-<div class="grid">
-<div class="card"><h3>🏨 המלון</h3><b>Hotel Fortini</b><br>Via Cima Tosa 25, Campo Carlo Magno<br>ציון Booking: <b>8.7</b> (972 ביקורות) · מיקום <b>9.1</b><br><a href="https://www.booking.com/hotel/it/fortini.html" target="_blank">דף המלון ב-Booking</a></div>
-<div class="card"><h3>🧾 ההזמנה · 6480885121</h3>7–12.2.2027 · 5 לילות<br><span class="mut">ההרכב בפועל: 5 נפשות (3 מבוגרים + 2 ילדים 15, 12)</span><br>חדר לארבעה + חדר זוגי/טווין · ארוחת בוקר כלולה<br>סה״כ <b>€3,784.14</b> (כולל ~€50 מס עיר שמשולם במלון)<br><span class="mut">ביטול חינם עד ~2.2.2027</span></div>
-<div class="card"><h3>🚡 מעליות קרובות (לפי Booking)</h3><table><tr><td>Fortini Express</td><td><b>40 מ׳</b></td></tr><tr><td>Grostè 1 Express (גונדולה)</td><td>250 מ׳</td></tr><tr><td>Pradalago Express</td><td>1.4 ק״מ</td></tr></table></div>
-<div class="card"><h3>🚗 ממלפנסה</h3>~264 ק״מ · ~3:40 ש׳ (OSRM, ללא פקקים ושלג)<br><span class="mut">ורונה הייתה קרובה יותר (~2.5 ש׳), אבל הטיסות והרכב במלפנסה.</span><br><a href="https://www.google.com/maps/dir/Milano+Malpensa+Airport/Hotel+Fortini+Madonna+di+Campiglio" target="_blank">מסלול בגוגל מפות</a></div>
-</div>
-<h2 style="margin-top:20px">🗓️ ציר זמן – ביטול Hotel Fortini</h2>
-<div class="card"><div class="tlx" id="tl-a"></div><p class="mut">מועד הביטול החינמי לפי ההזמנה: בערך 2.2.2027 (השעה המדויקת לא רשומה – לבדוק ב-Booking).</p></div>
-<h2 style="margin-top:22px">🗺️ מפה</h2><div id="mapA" class="map"></div>
-<p class="src">⚠️ המיקומים על המפה משוערים (לפי מיקום כללי, לא כתובות מדויקות), למעט האזור הכללי של המלון. מפה: © OpenStreetMap.</p>
-<div class="card note" style="margin-top:14px"><h3>📝 ההתרשמות שלי · קמפיליו<span class="saved" data-saved="A">✓ נשמר</span></h3><textarea data-note="A" placeholder="מה אהבתי, מה מפריע, שאלות פתוחות, ציון אישי... (נשמר אוטומטית בדפדפן)"></textarea><div class="src">נשמר אוטומטית בדפדפן הזה בלבד · מסונכרן עם לשונית ההשוואה</div></div>
-</div>
-
-<div class="sub" id="a-ski" data-t="אזור הסקי">
-<div class="grid">
-<div class="card"><div class="k">155–156 ק״מ</div>מסלולים מחוברים<div class="src">ski.it / campigliodolomiti.it</div></div>
-<div class="card"><div class="k">58–59</div>מעליות · 104–108 מסלולים · 4 סנופארקים</div>
-<div class="card"><div class="k">852–2,504 מ׳</div>טווח גובה (הפרש 1,652 מ׳)<div class="src">skiresort.info</div></div>
-<div class="card"><div class="k">95%</div>מהמסלולים עם שלג מלאכותי<div class="src">campigliodolomiti.it</div></div>
-</div>
-<div class="grid" style="margin-top:14px">
-<div class="card"><h3>חלוקה לפי צבע</h3><canvas id="pieA" height="200"></canvas><div class="src">skiresort.info: כחול 50 ק״מ (32%), אדום 72 ק״מ (47%), שחור 33 ק״מ (21%)</div></div>
-<div class="card"><h3>3 אזורים, סקיפס אחד</h3>Madonna di Campiglio מחוברת בסקי ל-<b>Pinzolo</b> (ואל רנדנה) ול-<b>Folgarida-Marilleva</b> (ואל די סולה). הסקיפס של Skiarea כולל גם את Pejo (לא מחובר בסקי).<p class="mut">חסרונות לפי skiresort.info: חלק מהחניות בתשלום, אין מסלולי עמק ל-Pinzolo, Daolasa ו-Marilleva 900.</p><div class="src"><a href="https://www.skiresort.com/en/ski-resort/madonna-di-campiglio-pinzolo-folgarida-marilleva/test-result/summary/" target="_blank">skiresort summary</a></div></div>
-</div>
-<h2 style="margin-top:20px">🗺️ מפת המסלולים</h2>
-<div class="card pm"><img src="assets/campiglio/piste-map.jpg" alt="מפת מסלולים" onclick="lb(this,1)"><div class="src">לחצו להגדלה. מקור: <a href="https://www.skiresort.com/en/ski-resort/madonna-di-campiglio-pinzolo-folgarida-marilleva/trail-map/" target="_blank">skiresort.info trail map</a> · מפה חיה: <a href="https://www.ski.it/en/info-live/slopes" target="_blank">ski.it</a></div></div>
-<h2>⛷️ מסלולים מומלצים למשפחה (כחול/אדום)</h2>
-<p class="mut">הנתונים (אורך/הפרש גובה) מתוך רשימת המסלולים הרשמית ב-<a href="https://www.ski.it/en/info-live/slopes" target="_blank">ski.it</a>. הבחירה היא המלצה לפי צבע ומיקום; כדאי לאמת על המפה.</p>
-<div class="card tw"><table><tr><th>מסלול</th><th>צבע</th><th>אורך</th><th>הפרש</th><th>הערה</th></tr>
-<tr><td>Malga Zeledria – Fortini</td><td><span class="dot" style="background:var(--blue)"></span>כחול</td><td>1,360 מ׳</td><td>147 מ׳</td><td>מסתיים ליד המלון – חימום מושלם</td></tr>
-<tr><td>Pradalago easy</td><td><span class="dot" style="background:var(--blue)"></span>כחול</td><td>3,740 מ׳</td><td>460 מ׳</td><td>ארוך ונוף לברנטה (skiresort ממליץ)</td></tr>
-<tr><td>Zeledria</td><td><span class="dot" style="background:var(--blue)"></span>כחול</td><td>1,310 מ׳</td><td>165 מ׳</td><td>אזור Campo Carlo Magno</td></tr>
-<tr><td>Skiweg Campiglio</td><td><span class="dot" style="background:var(--blue)"></span>כחול</td><td>2,200 מ׳</td><td>240 מ׳</td><td>חיבור לכפר</td></tr>
-<tr><td>Belvedere</td><td><span class="dot" style="background:var(--blue)"></span>כחול</td><td>1,160 מ׳</td><td>195 מ׳</td><td></td></tr>
-<tr><td>Nube d'argento</td><td><span class="dot" style="background:var(--blue)"></span>כחול</td><td>1,280 מ׳</td><td>200 מ׳</td><td></td></tr>
-<tr><td>Genziana</td><td><span class="dot" style="background:var(--red)"></span>אדום</td><td>1,780 מ׳</td><td>360 מ׳</td><td></td></tr>
-<tr><td>Fiocco di neve</td><td><span class="dot" style="background:var(--red)"></span>אדום</td><td>1,480 מ׳</td><td>230 מ׳</td><td></td></tr>
-<tr><td>Rododendro (Pinzolo)</td><td><span class="dot" style="background:var(--red)"></span>אדום</td><td>3,100 מ׳</td><td>600 מ׳</td><td>יום טיול לפינצולו</td></tr>
-</table><p class="mut">🖤 לא למשפחה ברמה בינונית: 3-Tre / Canalone Miramonti (מסלול גביע העולם), Spinale direttissima (שחור, 2,400 מ׳), Amazzonia (שחור).</p></div>
-<h2>🎟️ סקיפס 2026/27 · Skiarea Campiglio Dolomiti di Brenta · 4 גולשים</h2>
-<div class="card ok">פסים רב-יומיים: <b>עונה גבוהה 20.12.2026–14.3.2027</b> – כולל 8–11.2 (מחירון רשמי). קטגוריות: <b>Junior – נולדו 2009–2018</b> (שני הילדים, 15 ו-12), <b>Bambino – נולדו מ-2019</b>, מבוגר – נולדו לפני 2009. נדרשת תעודה מזהה. ⚠️ כרטיסים ליום בודד ב-7–20.2 הם "Altissima stagione" (מבוגר €89).</div>
-<div class="card tw" style="margin-top:10px"><table><tr><th>פס (עונה גבוהה)</th><th>מבוגר</th><th>Junior</th><th>Bambino</th><th>סה״כ ל-4 (2 מבוגרים + 2 Junior)</th></tr>
-<tr><td>4 ימים (8–11.2)</td><td>€318</td><td>€223</td><td>€159</td><td><b>€1,082</b></td></tr>
-<tr><td>5 ימים</td><td>€383</td><td>€268</td><td>€192</td><td><b>€1,302</b></td></tr>
-<tr><td>יום 1 (7–20.2, Altissima)</td><td>€89</td><td>€62</td><td>€45</td><td>€302</td></tr></table>
-<p class="mut">💡 פס 4 ימים 8–11.2 (ב׳–ה׳) לא כולל יום ראשון, כך ש-"Sunday rule" (תוספת €10 מבוגר / €7 Junior לפסים של 3–6 ימים שכוללים יום ראשון) לא חל. פס 5 ימים שמתחיל ב-7.2 (יום ראשון) – +€34 ל-4 גולשים. מחירי קופה; באתר ski.it מחיר דינמי (עשוי להיות זול יותר) וכולל ביטוח ביטול. ביטוח צד ג׳ (RC) חובה – פוליסה פרטית או בתוספת. שיעורי סנובורד: Zebra €170–€270 לאדם (ראו בתי ספר).</p>
-<div class="src"><a href="https://www.ski.it/ski/documenti-file/skipass/listini/2026-2027ListinoSkiareaIT.pdf" target="_blank">מחירון רשמי 2026/27 (PDF, ski.it, 14.09.2026)</a> – נבדק 27.10.2026</div></div>
-<h2>🎿 ציוד · ההשכרה הקרובה למלון · 4 גולשים (12, 15, 21, 50)</h2>
-<div class="card warn"><b>הכי קרובה: <bdi dir="ltr">Noleggio Sci Alta Quota</bdi></b> – <bdi dir="ltr">Località Fortini</bdi>, בתחנת התחתית של רכבל הגרוסטה, <b>~50 מ׳ מהמלון (דקה הליכה)</b>. אין מחירון מפורסם, ו<b>הזמנה אונליין רק לקבוצות של 8 ומעלה</b>. קבוצה של עד 7 מגיעה ישירות לחנות, כך שהמחיר שם <b>לא ידוע</b> – לברר בטלפון או במקום.<div class="src"><a href="https://www.noleggioscicampiglio.com/" target="_blank">noleggioscicampiglio.com</a> · <a href="https://www.noleggioscicampiglio.com/booking" target="_blank">עמוד ההזמנה</a></div></div>
-<div class="card tw" style="margin-top:10px"><b>הקרובה עם מחירון מפורסם: השכרת <bdi dir="ltr">Scuola Sci CCM</bdi> "<bdi dir="ltr">Piccolo Bar – Golf Hotel</bdi>"</b> – במבנה של <bdi dir="ltr">Golf Hotel</bdi>, <bdi dir="ltr">Via Cima Tosa 3</bdi>, <b>~300 מ׳ מהמלון (~5 דק׳ הליכה)</b>. אפשר להחזיר גם בסניף <bdi dir="ltr">Piazzetta Campo Carlo Magno</bdi>.
-<table><tr><th>גולש</th><th>קטגוריה</th><th>בינוני · 4 ימים</th><th>זול · 4 ימים</th><th>5 ימים (בינוני / זול)</th></tr>
-<tr><td>50 · 21</td><td>מבוגר · סקי + נעליים (<bdi dir="ltr">Completo standard</bdi>)</td><td>€123 (סקי 4★)</td><td>€107 (סקי 3★)</td><td>€142 / €124</td></tr>
-<tr><td>15</td><td>מבוגר (מחיר ילד רק עד מגלשיים באורך 130 ס״מ)</td><td>€123</td><td>€107</td><td>€142 / €124</td></tr>
-<tr><td>12</td><td>ילד (<bdi dir="ltr">Bambino</bdi> – מגלשיים עד 130 ס״מ)</td><td>€101 (<bdi dir="ltr">Completo top</bdi>)</td><td>€82 (<bdi dir="ltr">Completo standard</bdi>)</td><td>€115 / €88</td></tr>
-<tr><td>קסדה</td><td>תוספת, לא כלולה</td><td>4 × €17 = €68</td><td>€68</td><td>4 × €20 = €80</td></tr>
-<tr><td><b>סה״כ ל-4</b></td><td></td><td><b>€538</b></td><td><b>€471</b></td><td><b>€621 / €540</b></td></tr></table>
-<p class="mut">💡 המחירון באתר לא מציין עונה ולא מציין במפורש אם המקלות כלולים. לא מצאתי הזמנה אונליין להשכרה ולא הנחת אונליין, כך שאין גם תנאי ביטול. אם בן ה-12 צריך מגלשיים ארוכים מ-130 ס״מ, הוא במחיר מבוגר: +€22 (בינוני) / +€25 (זול) ל-4 ימים.</p>
-<div class="src"><a href="https://www.scuolasciccm.it/it/noleggio/noleggio-sci-snowboard" target="_blank">scuolasciccm.it – מחירון השכרה</a> · מרחקים לפי OpenStreetMap · נבדק 28.10.2026</div></div>
-<h2>🏂 סנופארק (לילד שרוצה ללמוד סנובורד)</h2>
-<div class="card"><b>Ursus Snowpark – Grostè</b>: לפי האתר הרשמי "the Alps' best terrain park". נמצא בחלק העליון של הגרוסטה, עם מכשולים לכל הרמות (boxes, rails, jumps). למתחילה בסנובורד – עדיף קודם השיעורים בשטח התרגול באמצע הגרוסטה ורק אחר כך הפארק.<div class="src">campigliodolomiti.it · checkyeti (Zebra)</div></div>
-</div>
-
-<div class="sub" id="a-sch" data-t="בתי ספר">
-<p class="mut">שני בתי הספר שאומתו הם בקרבת המלון/הגרוסטה. יש בעיירה עוד בתי ספר – רשימה מלאה באתר התיירות.</p>
-<details open><summary>🏫 Scuola Italiana Sci Campo Carlo Magno (CCM)</summary><div>
-📍 Via Zeledria 8, Campo Carlo Magno · ☎ +39 0465 443222 · <a href="https://www.scuolasciccm.it/en/snowboard/kids-and-adults-lessons" target="_blank">scuolasciccm.it</a><br>
-• כ-60 מדריכים, קורסים קבוצתיים ופרטיים לכל הרמות.<br>
-• <b>סנובורד מתחילים לילדים:</b> 11:00–12:50, עד 6 תלמידים, מינימום 3 ימים, <b>מתחיל בראשון או שני</b>.<br>
-• קבוצות סנובורד לגילאי 8+ · מציעים גם השכרה (CCM Rent).<br>• מחיר: לא מצאתי מחיר מפורסם – לשאול.
-<div class="src"><a href="https://www.campigliodolomiti.it/en/services/scuola-di-sci-campo-carlo-magno" target="_blank">campigliodolomiti.it</a></div></div></details>
-<details><summary>🦓 Scuola di Snowboard Zebra</summary><div>
-• קבוצות סנובורד לילדים מגיל 8 ומבוגרים, ראשון/שני, 11:00, 3–6 ימים.<br>• מפגש: Rifugio Boch בתחנת האמצע של הגרוסטה; מתחילים לומדים בשטח מסודר שם ואז מסלולים כחולים.<br>• <b>מחיר: €170–€270 לאדם</b> (לפי checkyeti, עונת 2026/27).<br>• השכרה ב-Zebra Shop. צריך סקיפס מהיום הראשון.
-<div class="src"><a href="https://www.checkyeti.com/en/d/2973/23389" target="_blank">checkyeti</a></div></div></details>
-<details><summary>💡 המלצה לסנובורד</summary><div>ההגעה למלון ב-7.2 אחה״צ (נחיתה 09:45 + ~3:40 נסיעה), כך שהקורס יתחיל כנראה ביום שני 8.2 – לבדוק שזה אפשרי. קורס קבוצתי 3–4 ימים; שיעור פרטי ביום הראשון יכול לזרז. המשפחה גולשת בבוקר באזור הגרוסטה ונפגשת לצהריים ב-Boch.</div></details>
-</div>
-
-<div class="sub" id="a-food" data-t="מסעדות">
-<div class="flt" id="ff"><button class="on" data-f="all">הכל</button><button data-f="slope">על המסלול</button><button data-f="town">בעיירה</button><button data-f="fine">גורמה</button><button data-f="casual">קז׳ואל</button></div>
-<div class="grid" id="flA"></div>
-<p class="src">מקורות: <a href="https://www.scattidigusto.it/madonna-di-campiglio-i-migliori-ristoranti" target="_blank">Scatti di Gusto (2023, עודכן 2024)</a> · <a href="https://graffer.com/Ristorante" target="_blank">graffer.com</a> · <a href="https://www.stoppanidolomiteslodge.it/ristorante-madonna-di-campiglio" target="_blank">Stoppani</a> · <a href="https://www.campigliodolomiti.it/it/servizi/boch" target="_blank">campigliodolomiti.it</a>. מחירים מ-2023 – כנראה עלו.</p>
-</div>
-
-<div class="sub" id="a-rev" data-t="ביקורות">
-<div class="grid">
-<div class="card"><div class="k">8.7</div>Booking · 972 ביקורות<br>מיקום 9.1</div>
-<div class="card"><div class="k">4.7/5</div>אזור הסקי · skiresort.info ("World-class")</div>
-<div class="card"><div class="k">8.6/10</div>skiweather.eu · משפחות 8.4</div>
-</div>
-<h3>על Fortini (Booking)</h3><div class="grid">
-<div class="card q"><blockquote>"Fantastic location ski in ski out, staff very helpful… Easy access to lifts"</blockquote><div class="mut">Lynda · אוסטרליה · מרץ 2026</div></div>
-<div class="card q"><blockquote>"The position of the Hotel is perfect, ski to door Hotel. Second year at this Hotel"</blockquote><div class="mut">Goran · גרמניה</div></div>
-<div class="card q"><blockquote>"Great location next to the ski lift. Modern and comfortable rooms"</blockquote><div class="mut">Malcolm · איטליה</div></div>
-<div class="card q"><blockquote>"Great location next to the telecabine, amazing breakfast"</blockquote><div class="mut">Kevin · בריטניה · ספט׳ 2026</div></div>
-<div class="card q con"><blockquote>"A bit noisy in the evening if your room is above the bar"</blockquote><div class="mut">Kevin · בריטניה · חיסרון</div></div>
-<div class="card q con"><blockquote>"right by a ski lift and main road"</blockquote><div class="mut">Berkshireboy · בריטניה</div></div>
-</div>
-<h3>על אזור הסקי</h3><div class="card">skiresort.info – יתרונות: אזור הסקי הגדול בטרנטינו, טיפוח מסלולים מושלם, מגוון, נופי ברנטה, סנופארק מהשורה הראשונה, צוות ידידותי. חסרונות: חניה בתשלום בחלק מהמקומות, אין מסלולי עמק לחלק מהכפרים.<div class="src"><a href="https://www.skiresort.com/en/ski-resort/madonna-di-campiglio-pinzolo-folgarida-marilleva/test-result/summary/" target="_blank">skiresort</a> · <a href="https://skiweather.eu/profile/madonna-di-campiglio/704" target="_blank">skiweather.eu</a> · TripAdvisor: לא נבדק</div></div>
-</div>
-
-<div class="sub" id="a-wx" data-t="מזג אוויר">
-<div class="grid">
-<div class="card"><div class="k">~1°C</div>ממוצע מקסימום בפברואר (בעיירה)</div>
-<div class="card"><div class="k">-7.5 עד -10°C</div>ממוצע מינימום בלילה</div>
-<div class="card"><div class="k">13–15</div>ימי שלג בפברואר</div>
-<div class="card"><div class="k">~185 שעות</div>שמש בחודש (weatherapi)</div>
-</div>
-<div class="card" style="margin-top:14px"><h3>השוואת מקורות – פברואר, אזור העיירה (~1,520 מ׳)</h3><canvas id="wxc" height="120"></canvas></div>
-<div class="card warn" style="margin-top:12px">❓ <b>לא נמצאו:</b> נתוני אקלים אמינים לפסגות (~2,500 מ׳) ועומק שלג טיפוסי בפברואר. כלל אצבע (לא נתון מקומי): טמפ׳ יורדת בכ-0.6°C לכל 100 מ׳, כך שבגרוסטה צפוי קר בכמה מעלות מהעיירה. מצב שלג חי: <a href="https://www.ski.it/en/info-live/slopes" target="_blank">ski.it</a>. כמויות השלג שונות מאוד בין המקורות (54 ס״מ לעומת 335 מ״מ שלג מצטבר).</div>
-<p class="src"><a href="https://www.weatherapi.com/history/february/q/madonna-di-campiglio-1279634" target="_blank">weatherapi</a> · <a href="https://www.weather-atlas.com/en/italy/madonna-di-campiglio-weather-february" target="_blank">weather-atlas</a> · <a href="https://www.easeweather.com/europe/italy/trentino-alto-adige/provincia-autonoma-di-trento/madonna-di-campiglio/february" target="_blank">easeweather</a> · <a href="https://weather-and-climate.com/madonna-di-campiglio-February-averages" target="_blank">weather-and-climate</a> (נתונים מטרנטו!)</p>
-</div>
-
-<div class="sub" id="a-pr" data-t="מעשי">
-<div class="grid">
-<div class="card"><h3>🚗 נסיעה</h3>ממלפנסה (שם הטיסות והרכב): ~264 ק״מ, ~3:40 ש׳ ללא פקקים ושלג (OSRM).<br>לידיעה – מהדשבורד המקורי: ורונה כ-2.5 ש׳ (A22 צפונה לטרנטו, ואל רנדנה/פינצולו); ברגמו ~2.5–3 ש׳; אינסברוק ~3 ש׳.<p class="mut">Campo Carlo Magno נמצא כ-2 ק״מ מעל העיירה. הרכב מגיע עם שרשראות.</p><a href="https://www.google.com/maps/dir/Milano+Malpensa+Airport/Hotel+Fortini+Madonna+di+Campiglio" target="_blank">מסלול ממלפנסה</a></div>
-<div class="card"><h3>🅿️ במלון</h3>• חניה €10 ליום<br>• אחסון סקי במקום<br>• השכרת ציוד ובית ספר לסקי בסמוך<br>• ~2 ק״מ למרכז (2 דק׳ ברכב / 10–20 דק׳ הליכה), יש שאטל<div class="src">Booking</div></div>
-<div class="card"><h3>📞 חשוב</h3>• חירום: 112<br>• מצב מעליות: <a href="https://www.ski.it/en/info-live/lift-status" target="_blank">ski.it</a><br>• ביטול חינם עד ~2.2.2027<br>• לרשום שם אורח בחדר לארבעה<br>• מס עיר (~€50) וחניה – לשלם במלון</div>
-</div>
-</div>
-</section>
-
-<!-- ============ OPTION B ============ -->
-<section class="top" id="optB" data-t="🅱️ צ׳רביניה">
-<div class="subnav"></div>
-<div class="sub" id="b-ov" data-t="סקירה">
-<div class="card ok" style="margin-bottom:14px">🔁 ההזמנה של מרץ (6100201391) בוטלה בחינם; ההזמנה הפעילה היא לאותה דירה ב-<b>7–12.2.2027</b>, ל-6 אורחים – באותם תאריכים כמו Fortini.</div>
-<div class="card" style="margin-bottom:14px">👨‍👩‍👦 ההזמנה נעשתה ל-6 אורחים (לא שונתה); <b>ההרכב בפועל: 5 נפשות</b> – 3 מבוגרים + 2 ילדים (15, 12), מתוכם 4 גולשים.</div>
-<div class="grid">
-<div class="card"><h3>🏠 הדירה</h3><b>HelloCHALET – Front Row with balcony overlooking the Cretaz slopes</b><br>Via J. B. Bich 16, 11021 Breuil-Cervinia<br>ציון Booking: <b>10</b> (2 ביקורות בלבד)<br>☎ <a href="tel:+393276114775"><bdi dir="ltr">+39 327 611 4775</bdi></a> · מנוהל ע״י HelloCHALET<br><a href="https://www.booking.com/hotel/it/hellochalet-front-row-with-balcony-overlooking-the-cretaz-slopes.en-us.html" target="_blank">דף הנכס ב-Booking</a></div>
-<div class="card"><h3>🧾 ההזמנה · 6969036688</h3>One-Bedroom Apartment with Balcony · ללא ארוחות<br>6 אורחים בהזמנה (4 מבוגרים + 2 ילדים) · בפועל 5<br>סה״כ <b>€3,658</b> (כ-US$4,089, כולל מע״מ, דמי שירות €250 ומס עיר)<br>היום: <b>€0</b> · Booking יחייב <b>€3,598</b> אוטומטית ב-5.1.2027 (Mastercard ••8135)<br><span class="mut">ביטול חינם עד 7.1.2027 23:59 · פיקדון €500 מוחזר נגבה 7 ימים לפני ההגעה</span></div>
-<div class="card"><h3>🕓 צ׳ק-אין / צ׳ק-אאוט</h3>צ׳ק-אין: א׳ 7.2.2027, <b>16:00–20:00</b><br><span class="mut">הגעה 20:00–01:00 – בתוספת תשלום</span><br>צ׳ק-אאוט: ו׳ 12.2.2027, <b>08:00–10:00</b> – <b style="color:var(--red)">אבל צריך לצאת בסביבות 04:30 לטיסה; לתאם יציאה מוקדמת/השארת מפתח</b><br>בצ׳ק-אין: תעודה מזהה + כרטיס אשראי</div>
-<div class="card"><h3>🚗 ממלפנסה</h3>~181 ק״מ · ~2:20 ש׳ (OSRM)<br>נחיתה 09:45 → רכב 11:30 → הגעה משוערת ~14:00, לפני הצ׳ק-אין (16:00). זמן לקניות בדרך.<br><a href="https://www.google.com/maps/dir/Milano+Malpensa+Airport/Via+J.+B.+Bich+16+Breuil-Cervinia" target="_blank">מסלול ממלפנסה</a></div>
-</div>
-<h2 style="margin-top:20px">🗓️ ציר זמן – ביטול HelloCHALET</h2>
-<div class="card"><div class="tlx" id="tl-b"></div></div>
-<h2 style="margin-top:22px">📸 תמונות</h2>
-<div class="gal"><img src="assets/cervinia/photo1.jpg" alt="" onclick="lb(this)"><img src="assets/cervinia/photo2.jpg" alt="" onclick="lb(this)"><img src="assets/cervinia/photo3.jpg" alt="" onclick="lb(this)"><img src="assets/cervinia/photo4.jpg" alt="" onclick="lb(this)"></div>
-<p class="src">תמונות: Booking.com</p>
-<div class="card note b" style="margin-top:14px"><h3>📝 ההתרשמות שלי · צ׳רביניה<span class="saved" data-saved="B">✓ נשמר</span></h3><textarea data-note="B" placeholder="מה אהבתי, מה מפריע, שאלות פתוחות, ציון אישי... (נשמר אוטומטית בדפדפן)"></textarea><div class="src">נשמר אוטומטית בדפדפן הזה בלבד · מסונכרן עם לשונית ההשוואה</div></div>
-</div>
-
-<div class="sub" id="b-cost" data-t="עלויות">
-<h2>💶 פירוט עלות (לפי Booking, בדולרים, משוער)</h2>
-<div class="grid"><div class="card"><table>
-<tr><td>דירה (5 לילות)</td><td>~$3,403</td></tr>
-<tr><td>מע״מ 10%</td><td>~$340</td></tr>
-<tr><td>דמי שירות €250</td><td>~$279</td></tr>
-<tr><td>מס עיר</td><td>~$67</td></tr>
-<tr><th>סה״כ</th><th>~$4,089 = <b>€3,658</b></th></tr>
-<tr><td>חיוב Booking ב-5.1.2027</td><td>€3,598</td></tr>
-<tr><td>פיקדון נזקים (מוחזר), ~31.1</td><td>€500</td></tr>
-</table><p class="mut">כ-€732 ללילה · כ-€732 לאדם (5 נפשות: €3,658 / 5 = €731.60). שורת "דירה" מחושבת כיתרה (סה״כ פחות מסים ודמי שירות). ההפרש של €60 בין הסה״כ לחיוב כנראה משולם בנכס (מס עיר?) – לא אומת. כלולים: מצעים וניקיון סופי. חניה פרטית – בתוספת.</p>
-<p class="mut">💡 החיוב (5.1) קורה יומיים לפני סוף הביטול החינמי (7.1) – ביטול עד 7.1 אמור להיות חינם גם אחרי החיוב (לפי תנאי Booking).</p></div>
-<div class="card"><h3>חלוקה</h3><canvas id="pieB" height="200"></canvas></div></div>
-</div>
-
-<div class="sub" id="b-ap" data-t="הדירה">
-<div class="grid">
-<div class="card"><h3>🛏️ מיטות</h3><table>
-<tr><td>חדר שינה</td><td>מיטת קינג 1</td><td>2</td></tr>
-<tr><td>חדר שינה</td><td>מיטת קומותיים 1</td><td>2</td></tr>
-<tr><td>סלון</td><td>ספה נפתחת 1</td><td>2</td></tr>
-<tr><th colspan="2">קיבולת מקסימלית</th><th>6</th></tr></table>
-<p class="mut">אין מיטות נוספות · עריסה €70. לפי Booking הקינג והקומותיים מופיעים יחד בחדר השינה – כדאי לוודא את החלוקה.</p></div>
-<div class="card"><h3>📐 מפרט</h3>• 517 רגל² (~48 מ״ר) · חדר רחצה <b>אחד</b> ל-5 נפשות<br>• מרפסת עם נוף להר/למטרהורן ולמסלולי Cretaz<br>• מטבח מלא, מדיח, מכונת כביסה<br>• Wi-Fi חינם · מצעים וניקיון סופי כלולים</div>
-<div class="card"><h3>🎿 שירותים</h3>• השכרת ציוד סקי<br>• מסעדה/בר<br>• חניה פרטית בגראז׳ בתשלום, כ-500 מ׳ מהדירה<br>• ❌ אין בריכה/ספא<br>• ❌ ללא ארוחות</div>
-</div>
-</div>
-
-<div class="sub" id="b-loc" data-t="מיקום ומעליות">
-<div class="grid">
-<div class="card"><h3>🚡 מעליות (לפי Booking)</h3><table>
-<tr><td>Cretaz</td><td><b>50 רגל (~15 מ׳)</b> · ski-in/ski-out</td></tr>
-<tr><td>Campetto</td><td>20 רגל (~6 מ׳)</td></tr>
-<tr><td>Breuil – Plan Maison</td><td>2,450 רגל (~750 מ׳)</td></tr>
-<tr><td>רכבל Plateau Rosà</td><td>6 דק׳ הליכה</td></tr></table>
-<p class="mut">הדירה במרכז הכפר להולכי רגל.</p>
-<a href="https://www.google.com/maps/search/?api=1&query=Via+J.+B.+Bich+16+Breuil-Cervinia" target="_blank">📍 פתיחה בגוגל מפות</a></div>
-<div class="card"><h3>✈️ נסיעה משדות התעופה</h3><table>
-<tr><td>מילאנו מלפנסה (MXP) ✈️</td><td>~181 ק״מ · ~2:20 ש׳</td></tr>
-<tr><td>מילאנו לינאטה (LIN)</td><td>~195 ק״מ · ~2:40 ש׳</td></tr>
-<tr><td>טורינו (TRN)</td><td>~121 ק״מ · ~1:45 ש׳</td></tr></table>
-<p class="mut">חישוב מסלול OSRM ללא פקקים ושלג. A5 עד יציאת Châtillon-Saint-Vincent ומשם כ-30 ק״מ בעמק. חובה צמיגי חורף או שרשראות ברכב (funivie.it).</p>
-<a href="https://www.google.com/maps/dir/Milano+Malpensa+Airport/Via+J.+B.+Bich+16+Breuil-Cervinia" target="_blank">מסלול ממלפנסה</a> · <a href="https://www.google.com/maps/dir/Milano+Linate+Airport/Via+J.+B.+Bich+16+Breuil-Cervinia" target="_blank">מלינאטה</a></div>
-</div>
-<h2 style="margin-top:22px">🗺️ מפה</h2><div id="mapB" class="map"></div>
-<p class="src">⚠️ המיקומים על המפה משוערים (לפי OpenStreetMap ותיאור Booking, לא נקודות מדויקות). מפה: © OpenStreetMap.</p>
-</div>
-
-<div class="sub" id="b-ski" data-t="אזור הסקי">
-<div class="grid">
-<div class="card"><div class="k">352 ק״מ</div>Matterhorn Ski Paradise: 157 ק״מ צ׳רביניה + ולטורננצ׳ה, 195 ק״מ צרמט<div class="src">lovevda.it (אתר התיירות הרשמי של ואלה ד׳אוסטה)</div></div>
-<div class="card"><div class="k">148</div>מסלולים: 73 בצד האיטלקי + 75 בצרמט<div class="src">lovevda.it</div></div>
-<div class="card"><div class="k">3,883 מ׳</div>Klein Matterhorn – נקודת הסקי הגבוהה באירופה<div class="src">funivie.it</div></div>
-<div class="card"><div class="k">24.10.26–2.5.27</div>עונה רשמית בצ׳רביניה – פברואר באמצע העונה<div class="src">cervinia.it / skimania.it</div></div>
-</div>
-<div class="grid" style="margin-top:14px">
-<div class="card"><h3>חלוקה לפי צבע (צ׳רביניה + ולטורננצ׳ה, ק״מ)</h3><canvas id="pist" height="200"></canvas><div class="src">lovevda.it: כחול 19 מסלולים/39 ק״מ, אדום 45/107 ק״מ, שחור 9/12 ק״מ</div></div>
-<div class="card"><h3>מתאים לבינוניים</h3>הצד האיטלקי רובו אדום וכחול – מתאים בדיוק למשפחה (כחול/אדום). לפי funivie.it הכחולים הארוכים של Plateau Rosà מושלמים לבינוניים, והגלישה מ-Plateau Rosà עד Valtournenche היא מהארוכות באלפים (מעל 20 ק״מ).<p class="mut">💡 יום לצרמט: צריך סקיפס בינלאומי. סקיפס בינלאומי שנקנה באיטליה – הכניסה הראשונה חייבת להיות במעלית איטלקית. לבדוק שעת המעלית האחרונה חזרה לצד האיטלקי.</p><div class="src"><a href="https://funivie.it/it/skipass/cervinia/" target="_blank">funivie.it</a> · <a href="https://cervinia.it/note-e-regolamento-di-biglietteria" target="_blank">תקנון cervinia.it</a></div></div>
-</div>
-<h2 style="margin-top:20px">🎟️ מחירי סקיפס 2026/27 (ימים רצופים)</h2>
-<div class="card ok">אין עונה גבוהה/נמוכה – מחיר אחד לכל העונה (skimania.it). קטגוריות: <b>Junior</b> – נולדו אחרי 31.10.2010 (שני הילדים, 15 ו-12), <b>Young</b> – נולדו אחרי 31.10.2002 (<b>בן ה-21</b>), מבוגר (בן ה-50) – לפני כן; חינם לנולדים אחרי 31.10.2018 עם מבוגר משלם (funivie.it). נדרשת תעודה מזהה. ⚠️ אם בן ה-15 נולד לפני 1.11.2010 הוא ב-Young (+€23.50 לפס 4 ימים).</div>
-<div class="card tw" style="margin-top:10px"><table><tr><th>סקיפס</th><th>מבוגר</th><th>Young</th><th>Junior</th><th>4 גולשים (מבוגר + Young + 2 Junior)</th></tr>
-<tr><td>4 ימים · צ׳רביניה-ולטורננצ׳ה</td><td>€235.50</td><td>€188.50</td><td>€165.00</td><td><b>€754</b></td></tr>
-<tr><td>5 ימים · צ׳רביניה-ולטורננצ׳ה</td><td>€288.00</td><td>€230.50</td><td>€201.50</td><td><b>€921.50</b></td></tr>
-<tr><td>6 ימים · צ׳רביניה-ולטורננצ׳ה</td><td>€338.00</td><td>€270.50</td><td>€236.50</td><td><b>€1,081.50</b></td></tr>
-<tr><td>4 ימים · בינלאומי (+צרמט)</td><td>€324.00</td><td>€259.00</td><td>€226.50</td><td><b>€1,036</b></td></tr>
-<tr><td>5 ימים · בינלאומי (+צרמט)</td><td>€396.00</td><td>€317.00</td><td>€277.00</td><td><b>€1,267</b></td></tr>
-<tr><td>6 ימים · בינלאומי (+צרמט)</td><td>€464.50</td><td>€371.50</td><td>€325.00</td><td><b>€1,486</b></td></tr>
-<tr><td>יום 1 · צ׳רביניה / בינלאומי</td><td>€64 / €88</td><td>€51 / €70.50</td><td>€45 / €61.50</td><td></td></tr></table>
-<p class="mut">💡 הגעה ב-7.2 אחה״צ וטיסה חזרה ב-12.2 ב-09:45 (יציאה לפנות בוקר) – כלומר <b>4 ימי סקי מלאים (8–11.2) ופס של 4 ימים</b> (4 גולשים: €754 איטלקי / €1,036 בינלאומי). אפשרות חסכונית: 4 ימים איטלקי + יום בינלאומי בודד לצרמט (לא נבדק אם אפשר לשדרג פס קיים). פסים איטלקיים של 3–5 ימים כוללים גם יום אחד באתר אחר בואלה ד׳אוסטה.</p>
-<div class="src">מקורות: <a href="https://www.skiwithriky.com/cervinia-ski-pass-prices-2026-2027/" target="_blank">skiwithriky.com</a> (טבלה מלאה) · <a href="https://www.skimania.it/cervinia-skipass-2026-27-a-64-euro-quanto-costa-aggiungere-zermatt-e-quando-conviene-lo-stagionalemi/" target="_blank">skimania.it</a> (מבוגרים, אומת 9.9.2026) · <a href="https://funivie.it/it/skipass/cervinia/" target="_blank">funivie.it</a> · <a href="https://www.lovevda.it/it/banca-dati/5/sci-di-discesa/breuil-cervinia/comprensorio-di-breuil-cervinia-valtournenche-zermatt/2612" target="_blank">lovevda.it</a>. כולם מצטטים את המחירון הרשמי של Cervino S.p.A. – את ה-PDF עצמו לא פתחתי. המחירים לא כוללים ביטוח וכרטיס key-card. מחירי 4 ימים אומתו מחדש מול skiwithriky.com וגבולות הגיל מול funivie.it ב-27.10.2026.</div></div>
-<h2>🎿 ציוד · ההשכרה הקרובה לדירה · 4 גולשים (12, 15, 21, 50)</h2>
-<div class="card tw"><b><bdi dir="ltr">Noleggio Cretaz</bdi> (<bdi dir="ltr">Genzianella Sport</bdi>)</b> – <bdi dir="ltr">Via J. B. Bich 15</bdi>, ממש מול הדירה (<bdi dir="ltr">Via Bich 16</bdi>) ומול רכבלי Cretaz, <b>~20 מ׳ (פחות מדקה הליכה)</b>. טלפון: <a href="tel:+390166949484"><bdi dir="ltr">+39 0166 949484</bdi></a>.
-<table><tr><th>גולש</th><th>קטגוריה</th><th>בינוני · 4 ימים</th><th>זול · 4 ימים</th><th>5 ימים (בינוני / זול)</th></tr>
-<tr><td>50 · 21</td><td>מבוגר · סקי + נעליים, מקלות כלולים</td><td>€150 (<bdi dir="ltr">Top</bdi>: €102 + נעליים €48)</td><td>€122 (<bdi dir="ltr">Superior</bdi>: €74 + €48)</td><td>€180 / €145</td></tr>
-<tr><td>15</td><td>מבוגר (נעלי ילד רק עד גיל 14)</td><td>€150</td><td>€122</td><td>€180 / €145</td></tr>
-<tr><td>12</td><td><bdi dir="ltr">Junior</bdi> – מגלשיים לגובה 80–150 ס״מ + נעלי ילד</td><td>€65 (€40 + €25)</td><td>€65</td><td>€75</td></tr>
-<tr><td>קסדה</td><td>תוספת, לא כלולה (<bdi dir="ltr">Casco standard</bdi>)</td><td>4 × €19 = €76</td><td>€76</td><td>4 × €22 = €88</td></tr>
-<tr><td><b>סה״כ ל-4</b></td><td></td><td><b>€591</b></td><td><b>€507</b></td><td><b>€703 / €598</b></td></tr></table>
-<p class="mut">💡 <bdi dir="ltr">Superior</bdi> מוגדר "מתחיל–בינוני", <bdi dir="ltr">Top</bdi> "בינוני–מתקדם". המחירים הם מהזמנה אונליין ב-<bdi dir="ltr">BookYourRent</bdi> ל-8–11.2.2027 (ול-8–12.2 ל-5 ימים), והם זהים למחירון החנות – <b>אין הנחת אונליין</b>. ביטול: החזר מלא (פחות עמלות) עד <b>3 ימים לפני תחילת ההשכרה</b> (התאריך המדויק מופיע בשובר), במייל ל-<bdi dir="ltr">BookYourRent</bdi>. אחרי שאוספים את הציוד, אי אפשר לבטל. אם בן ה-12 גבוה מ-150 ס״מ, הוא במחיר מבוגר.</p>
-<div class="src"><a href="https://bookyourrent.com/en/rental/breuil-cervinia/noleggio-cretaz" target="_blank">BookYourRent – Noleggio Cretaz</a> · <a href="https://www.genzianellasport.it/it/listini.html" target="_blank">genzianellasport.it – מחירון</a> · <a href="https://bookyourrent.com/en/terms" target="_blank">תנאי ביטול</a> · נבדק 28.10.2026</div></div>
-</div>
-
-<div class="sub" id="b-pr" data-t="מעשי">
-<div class="grid">
-<div class="card"><h3>📞 חשוב</h3>• HelloCHALET: <a href="tel:+393276114775"><bdi dir="ltr">+39 327 611 4775</bdi></a><br>• חירום: 112<br>• חיוב €3,598 ב-5.1.2027<br>• ביטול חינם עד 7.1.2027 23:59<br>• פיקדון €500 ~31.1<br>• הגעה אחרי 20:00 – בתוספת תשלום</div>
-<div class="card"><h3>🅿️ חניה</h3>גראז׳ פרטי בתשלום כ-500 מ׳ מהדירה – לשריין מראש.</div>
-<div class="card"><h3>🍳 בלי ארוחות</h3>יש מטבח מלא – כדאי לעשות קניות בדרך מהשדה, לפני העלייה בעמק.</div>
-<div class="card warn"><h3>❓ עוד לא נבדק</h3>מסעדות, בתי ספר לסקי/סנובורד, מזג אוויר וביקורות על האזור – נבדקו רק לקמפיליו.</div>
-</div>
-</div>
-</section>
-
-<!-- ============ OPTION C ============ -->
-<section class="top" id="optC" data-t="🅲 ואל טורנס (הוזמן)">
+<!-- ============ VAL THORENS ============ -->
+<section class="top" id="optC" data-t="🏔️ ואל טורנס">
 <div class="subnav"></div>
 <div class="sub" id="c-ov" data-t="סקירה">
-<div class="card ok" style="margin-bottom:14px">✅ <b>הוזמן (הזמנה מקבילה):</b> Mountain Hideaway with Ski-In and Ski Out, Val Thorens · אישור <b>6594931305</b>. מריבל וקורשבל נשארו כחלופות (בלשונית "חלופות"). סקיפס 3 Vallées תקף בכל שלושת הכפרים.</div>
-<div class="card" style="margin-bottom:14px">👨‍👩‍👦 <b>הרכב לאפשרות C: 5 נפשות</b> – 3 מבוגרים + 2 ילדים (15, 12), כפי שרשום בהזמנה. <b>4 גולשים:</b> 2 מבוגרים + 2 ילדים (15, 12). (אפשרויות A ו-B מוזמנות ל-6.)</div>
-<div class="card warn" style="margin-bottom:14px">✈️ טיסות לז׳נבה: <b>הוזמנו ואושרו</b> – אל על <bdi dir="ltr">ZL8DSV</bdi>: הלוך ה׳ 4.2 · <bdi dir="ltr">LY345 · TLV 05:15 → GVA 08:50</bdi> · חזור ו׳ 12.2 · <bdi dir="ltr">LY346 · GVA 09:55 → TLV 15:00</bdi> (4 נוסעים). רכב VW T-Roc ממלפנסה <b>לא רלוונטי</b> לאפשרות זו; רכב בז׳נבה: <b>הוזמן</b> – Enterprise Peugeot 3008, צד צרפתי (GGV), הזמנה 791213871, ביטול חינם עד 5.2.2027 12:00. ⚠️ 7–12.2.2027 הוא השבוע הראשון של חופשת החורף בפריז (Zone C, 6–22.2) – צפוי עומס.</div>
+<div class="card ok" style="margin-bottom:14px">✅ <b>הוזמן:</b> Mountain Hideaway with Ski-In and Ski Out, Val Thorens · אישור <b>6594931305</b>. סקיפס 3 Vallées תקף בכל שלושת הכפרים.</div>
+<div class="card" style="margin-bottom:14px">👨‍👩‍👦 <b>5 נפשות</b> – 3 מבוגרים + 2 ילדים (15, 12), כפי שרשום בהזמנה. <b>4 גולשים:</b> 2 מבוגרים + 2 ילדים (15, 12).</div>
+<div class="card" style="margin-bottom:14px">🗓️ <b>4–7.2:</b> 3 לילות אצל אח של אילון בצרפת · <b>7–12.2:</b> 5 לילות בוואל טורנס. ⚠️ 7–12.2.2027 הוא השבוע הראשון של חופשת החורף בפריז (Zone C, 6–22.2) – צפוי עומס.</div>
 <div class="grid">
 <div class="card"><div class="k" style="color:#0f766e">2,300 מ׳</div>הכפר הגבוה באירופה · שלג מהטובים באלפים<div class="src"><a href="https://ski.valthorens.com/en/6-days-3-valley-pass/" target="_blank">ski.valthorens.com</a></div></div>
 <div class="card"><div class="k" style="color:#0f766e">600 ק״מ</div>3 Vallées · 328 מסלולים · 162 מעליות · 50% ירוקים/כחולים<div class="src"><a href="https://ski.valthorens.com/en/6-days-3-valley-pass/" target="_blank">ski.valthorens.com</a></div></div>
-<div class="card"><h3>✈️ טיסות · מאושר</h3>אל על <b>ZL8DSV</b> · בר, אילון, יעלי ועומרי<br><b>הלוך:</b> ה׳ 4.2 · <bdi dir="ltr">LY345 · TLV 05:15 → GVA 08:50</bdi><br><b>חזור:</b> ו׳ 12.2 · <bdi dir="ltr">LY346 · GVA 09:55 → TLV 15:00</bdi><br><span class="mut">שעות מקומיות. ההלוך 3 ימים לפני תחילת הלינה (7.2).</span></div>
+<div class="card"><h3>✈️ טיסות · מאושר</h3>אל על <b>ZL8DSV</b> · בר, אילון, יעלי ועומרי<br><b>הלוך:</b> ה׳ 4.2 · <bdi dir="ltr">LY345 · TLV 05:15 → GVA 08:50</bdi><br><b>חזור:</b> ו׳ 12.2 · <bdi dir="ltr">LY346 · GVA 09:55 → TLV 15:00</bdi><br><span class="mut">שעות מקומיות.</span></div>
 <div class="card"><h3>🏂 שיעורי סנובורד · הוזמן</h3><b><bdi dir="ltr">ESF Val Thorens</bdi></b> · בקשה <b>1387813</b><br>פרטי, שעתיים, עמרי ובר יחד<br>ב׳–ד׳ 8–10.2.2027 · 11:45–13:45<br>מפגש: גן <bdi dir="ltr">Jardin Montana</bdi><br>שולם <b>€516</b> (7.12.2026) · ביטול חינם עד <b>6.2.2027 11:45</b></div>
-<div class="card"><h3>👍 / 👎</h3><b>בעד:</b> הכפר הגבוה באירופה, השלג הטוב ביותר, 600 ק״מ, הרבה מקומות ski-in/out.<br><b>נגד:</b> עומס חופשות, הרכב עומד חונה כל השבוע, נסיעה ארוכה ביום העזיבה, מעט מקומות עם ציון 9+.</div>
+<div class="card"><h3>👍 / 👎</h3><b>בעד:</b> הכפר הגבוה באירופה, השלג הטוב ביותר, 600 ק״מ, הרבה מקומות ski-in/out.<br><b>נגד:</b> עומס חופשות, הרכב חונה כל השבוע, יציאה מוקדמת ביום החזרה.</div>
 </div>
-<div class="card note c" style="margin-top:14px"><h3>📝 ההתרשמות שלי · ואל טורנס<span class="saved" data-saved="C">✓ נשמר</span></h3><textarea data-note="C" placeholder="מה אהבתי, מה מפריע, שאלות פתוחות, ציון אישי... (נשמר אוטומטית בדפדפן)"></textarea><div class="src">נשמר אוטומטית בדפדפן הזה בלבד · מסונכרן עם לשונית ההשוואה</div></div>
+<div class="card note c" style="margin-top:14px"><h3>📝 ההתרשמות שלי · ואל טורנס<span class="saved" data-saved="C">✓ נשמר</span></h3><textarea data-note="C" placeholder="מה אהבתי, מה מפריע, שאלות פתוחות, ציון אישי... (נשמר אוטומטית בדפדפן)"></textarea><div class="src">נשמר אוטומטית בדפדפן הזה בלבד</div></div>
 </div>
 
 <div class="sub" id="c-stay" data-t="הדירה שהוזמנה">
@@ -404,7 +162,7 @@ ul.my li button{border:0;background:none;cursor:pointer;font-size:1rem;padding:2
 <div class="card"><h3>🕓 צ׳ק-אין / צ׳ק-אאוט</h3>צ׳ק-אין: א׳ 7.2.2027 <b>מ-16:00</b><br>צ׳ק-אאוט: ו׳ 12.2.2027 <b>עד 10:00</b><br>כניסה עם קוד דלת – ההוראות נשלחות בהגעה</div>
 <div class="card ok"><h3>👨‍👩‍👦 אורחים</h3>3 מבוגרים + 2 ילדים (15, 12) – <b>תואם להזמנה</b><br>גולשים: 2 מבוגרים + 2 ילדים</div>
 </div>
-<h2 style="margin-top:20px">🗓️ ציר זמן – ביטול Mountain Hideaway, הרכב בז׳נבה ושיעורי הסנובורד</h2>
+<h2 style="margin-top:20px">🗓️ ציר זמן – מועדי ביטול ונסיעה</h2>
 <div class="card"><div class="tlx" id="tl-c"></div></div>
 <h2 style="margin-top:20px">💶 מחיר ותנאים</h2>
 <div class="grid"><div class="card"><table>
@@ -415,36 +173,6 @@ ul.my li button{border:0;background:none;cursor:pointer;font-size:1rem;padding:2
 <tr><th>סה״כ</th><th>€3,959.32</th></tr>
 </table><p class="mut">~€792 ללילה · ~€792 לאדם (5 נפשות: €3,959.32 / 5 = €791.86).</p></div>
 <div class="card"><h3>💳 תשלום וביטול</h3>• Booking מחייב את הכרטיס אוטומטית – לפי דף הנכס אין תשלום עד <b>~29.1.2027</b> (לאמת)<br>• <b>ביטול חינם עד 30.1.2027 23:59</b><br>• מ-31.1.2027 00:00 – דמי ביטול = המחיר המלא<br>• פיקדון נזקים <b>€400</b> בכרטיס בהגעה, מוחזר תוך 7 ימים</div></div>
-</div>
-
-<div class="sub" id="c-alt" data-t="חלופות (מריבל / קורשבל)">
-<p class="mut">מחקר שנעשה לפני ההזמנה – נשמר כחלופות. ל-7–12.2.2027, 4 מבוגרים + 2 ילדים, מחירי Genius עם ביטול חינם.</p>
-<details><summary>🏔️ ואל טורנס – דירות נוספות שנבדקו</summary><div>
-<p class="mut">נבדק בזמן אמת ב-Booking (Genius) ל-7–12.2.2027, 6 אורחים: כולם עם <b>ביטול חינם עד 31.1.2027</b>, <b>ללא תשלום עד 29.1.2027</b>, ללא ארוחות (מטבח עצמי).</p>
-<div class="grid">
-<div class="card ok"><h3>1️⃣ Mountain Hideaway with Ski-In and Ski Out ✅ הוזמן</h3><div class="k" style="color:#0f766e">€3,839</div>2 חדרי שינה · 42 מ״ר · ski-in/ski-out<br>ציון 10 (2 ביקורות)<br><a href="https://www.booking.com/hotel/fr/mountain-hideaway-with-ski-in-and-ski-out.html" target="_blank">Booking</a></div>
-<div class="card"><h3>2️⃣ Ski-In Out with Wide Mountain Views</h3><div class="k" style="color:#0f766e">€4,296</div>2 חדרי שינה + סלון · 50 מ״ר · עד 6 אורחים<br>ציון 10 (3 ביקורות)<br><a href="https://www.booking.com/hotel/fr/ski-in-out-with-wide-mountain-views.html" target="_blank">Booking</a></div>
-<div class="card"><h3>3️⃣ Comfort with Balcony, Ski Access and parking</h3><div class="k" style="color:#0f766e">€4,951</div>2 חדרי שינה + סלון · חניה<br>ציון 9.8 (5 ביקורות)<br><a href="https://www.booking.com/hotel/fr/comfort-with-balcony-ski-access-and-parking-val-thorens.html" target="_blank">Booking</a></div>
-</div>
-<div class="card warn" style="margin-top:14px">❌ לא זמינים לתאריכים: Pashmina, Le Sherpa, Fahrenheit Seven, Koh-I Nor, Les Chalets du Thorens.<br><span class="mut">הערה: מגורים בצרפת נמכרים לעיתים שבת–שבת בחופשת פברואר; מלונות ב-Booking מקבלים בדרך כלל א׳–ו׳.</span></div>
-</div></details>
-<details><summary>🏔️ מריבל – 3 אפשרויות (€3,424–€8,659)</summary><div>
-<p class="mut">תוצאות חיות ב-Booking (Genius) ל-7–12.2.2027, 4 מבוגרים + 2 ילדים, תעריפים עם ביטול חינם.</p>
-<div class="grid">
-<div class="card"><h3>Madame Vacances Hôtel &amp; Spa Le Mottaret</h3><span class="tag">Méribel-Mottaret</span><span class="tag">ski-in/out</span><div class="k" style="color:#0f766e">€5,485</div>Deluxe Family Room (קווין, קומותיים, ספה נפתחת) · <b>כולל ארוחת בוקר</b><br><span class="mut">גרסת 2 חדרים: €6,859</span><br>ציון 8.1 (330 ביקורות)<br>ביטול חינם לפני <b>8.1.2027</b> · תשלום לנכס לפני ההגעה<br><a href="https://www.booking.com/hotel/fr/eurogroup-le-mottaret.html" target="_blank">Booking</a></div>
-<div class="card"><h3>Hotel &amp; Spa Merilys</h3><span class="tag">מרכז Méribel</span><span class="tag">ski-in/out</span><div class="k" style="color:#0f766e">€8,659</div>3 חדרים זוגיים<br>ציון 9.0 (77 ביקורות)<br>ביטול חינם לפני <b>9.12.2026</b> · תשלום מ-7.12.2026<br><a href="https://www.booking.com/hotel/fr/merilys.html" target="_blank">Booking</a></div>
-<div class="card"><h3>Duplex les 3 Coeurs</h3><span class="tag">Les Allues</span><div class="k" style="color:#0f766e">€3,424</div>דירת 2 חדרי שינה<br>ציון 9.4 (7 ביקורות)<br><span class="mut">מועד ביטול: לא נבדק</span><br><a href="https://www.booking.com/hotel/fr/magnifique-appartement-neuf-de-60m2-meribel-centre.html" target="_blank">Booking</a></div>
-</div>
-</div></details>
-<details><summary>🏔️ קורשבל – 3 אפשרויות (€2,250–€13,350)</summary><div>
-<p class="mut">תוצאות חיות ב-Booking (Genius) ל-7–12.2.2027, 4 מבוגרים + 2 ילדים, תעריפים עם ביטול חינם.</p>
-<div class="grid">
-<div class="card"><h3>Le nid alpin v491</h3><span class="tag">Courchevel 1650</span><div class="k" style="color:#0f766e">€2,250</div>3 חדרי שינה / 3 חדרי רחצה · 167 מ״ר · ללא ארוחות<br>~400 מ׳ מהמעלית<br>ציון 10 (5 ביקורות)<br>ביטול חינם לפני <b>6.2.2027</b><div class="card bad" style="margin-top:8px;padding:10px">⚠️ סיכון: התשלום ב<b>העברה בנקאית</b> לפני ההגעה</div><a href="https://www.booking.com/hotel/fr/le-nid-alpin-courchevel-v491.html" target="_blank">Booking</a></div>
-<div class="card"><h3>Fahrenheit Seven Courchevel</h3><span class="tag">Courchevel 1650</span><span class="tag">ski-in/out</span><div class="k" style="color:#0f766e">€11,817</div>2 חדרים · <b>כולל ארוחת בוקר</b><br>ציון 8.3 (345 ביקורות)<br>ביטול חינם לפני 27.12.2026 או 8.1.2027 (לפי התעריף)<br><a href="https://www.booking.com/hotel/fr/fahrenheit-seven-courchevel.html" target="_blank">Booking</a></div>
-<div class="card"><h3>Ecrin Blanc Resort</h3><span class="tag">Courchevel 1550</span><span class="tag">ski-in/out</span><div class="k" style="color:#0f766e">€13,350</div>Large Suite, 2 חדרי שינה · <b>כולל ארוחת בוקר</b><br>ציון 9.2 (1,160 ביקורות)<br><a href="https://www.booking.com/hotel/fr/ecrin-blanc-courchevel.html" target="_blank">Booking</a></div>
-</div>
-<div class="card warn" style="margin-top:14px">💸 מלונות ב-Courchevel 1850 (למשל de la Loze, White 1921): €18,000–20,000 לתאריכים.</div>
-</div></details>
 </div>
 
 <div class="sub" id="c-ski" data-t="סקיפס וציוד">
@@ -483,129 +211,51 @@ ul.my li button{border:0;background:none;cursor:pointer;font-size:1rem;padding:2
 
 <div class="sub" id="c-go" data-t="הגעה">
 <div class="grid">
-<div class="card"><h3>🚗 GVA → 3 Vallées</h3><b>Méribel / Courchevel:</b> אותו מסלול דרך Moûtiers, קצר מעט יותר – לפי OSRM: מרכז Méribel ~2:25 ש׳, Courchevel 1650 ~2:35 ש׳, לעומת Val Thorens ~2:45 ש׳ (ללא פקקים ושלג).<br><b>Val Thorens:</b> ~200 ק״מ · ~2:45 ש׳ (יותר בשלג/בשבת)<br>A41 → A430 → N90 → D117<br>אגרות בצרפת: ~€24.60 לכל כיוון<br>וויניטה שווייצרית: CHF 40 (כלולה בדרך כלל ברכב מהצד השווייצרי)<div class="src"><a href="https://gvaairport.com/transfers/val-thorens/" target="_blank">gvaairport.com</a> · <a href="https://cerfrejus.fr/autoroute-a41-entre-geneve-et-grenoble-tarifs-et-conseils" target="_blank">cerfrejus.fr</a></div></div>
-<div class="card"><h3>🔑 השכרה · הוזמן</h3><span class="pill c">ממתין לאישור Enterprise (עד 24 ש׳)</span><br><b><bdi dir="ltr">Booking.com Cars</bdi> · הזמנה <bdi dir="ltr">791213871</bdi></b><br><b><bdi dir="ltr">Enterprise · Peugeot 3008</bdi></b> או דומה · אוטומט · 5 מקומות · 4 מזוודות<br>📍 איסוף: א׳ 7.2.2027 12:00 · החזרה: ו׳ 12.2.2027 08:00 – שניהם בנמל התעופה של ז׳נבה, <b>הצד הצרפתי (<bdi dir="ltr">GGV</bdi>)</b>, בתוך הטרמינל<br>💶 <b>₪1,533 (~€436.91)</b>, כולל הנחת Genius 10% והטבת Booking 5% · <b>השתתפות עצמית מופחתת: €0</b> (נזק וגניבה) · קילומטראז׳ בלתי מוגבל · דלק: להחזיר כמו שקיבלנו<br>✅ <b>ביטול חינם והחזר מלא עד 5.2.2027 12:00</b> (48 ש׳ לפני האיסוף)<br>💳 פיקדון €300 בכרטיס אשראי, מוחזר<br>⚠️ <b>בלי שרשראות.</b> חוק ההרים בצרפת (<bdi dir="ltr">Loi Montagne</bdi>, נובמבר–מרץ) מחייב צמיגי חורף או שרשראות באזורי הרים – <b>לבקש צמיגי חורף באיסוף</b>.<br>⚠️ חיובים אפשריים בדלפק: דמי ניהול עד €45.15, ודמי חורף לאזורי הרים בצרפת (הסכום לא נקרא).<br>🇨🇭 נסיעה לשווייץ: לפי בקשה, €55.<br>🪪 להביא: רישיון נהיגה, דרכון, כרטיס אשראי על שם הנהג. לבדוק אם צריך רישיון נהיגה בינלאומי.<div class="src">אישור הזמנה Booking.com Cars 791213871</div></div>
+<div class="card"><h3>🚗 GVA → 3 Vallées</h3><b>Val Thorens:</b> ~200 ק״מ · ~2:45 ש׳ (יותר בשלג/בשבת)<br>A41 → A430 → N90 → D117<br>אגרות בצרפת: ~€24.60 לכל כיוון<br>וויניטה שווייצרית: CHF 40 (כלולה בדרך כלל ברכב מהצד השווייצרי)<div class="src"><a href="https://gvaairport.com/transfers/val-thorens/" target="_blank">gvaairport.com</a> · <a href="https://cerfrejus.fr/autoroute-a41-entre-geneve-et-grenoble-tarifs-et-conseils" target="_blank">cerfrejus.fr</a></div></div>
+<div class="card"><h3>🔑 השכרה · Sixt · מאושר</h3><bdi dir="ltr">Booking.com Cars</bdi> · הזמנה <b>710416950</b> · אסמכתת Sixt <b>9742378787</b><br><b><bdi dir="ltr">Peugeot 3008</bdi></b> או דומה · אוטומט · <b>כולל שרשראות שלג</b> ו-<bdi dir="ltr">Booking Full Protection</bdi><br>📍 איסוף: ה׳ 4.2.2027 10:00 · החזרה: ו׳ 12.2.2027 07:00 – נמל התעופה של ז׳נבה, <b>הצד הצרפתי (<bdi dir="ltr">Secteur France</bdi> / <bdi dir="ltr">GGV</bdi>)</b><br>💶 <b>₪2,057</b> שולם (<bdi dir="ltr">Mastercard ••8135</bdi>)<br>💳 פיקדון €300 (תפיסת מסגרת) באיסוף<br>✅ <b>ביטול חינם עד ג׳ 2.2.2027 10:00</b> שעון ז׳נבה (= 11:00 שעון ישראל)<br>🪪 להביא: רישיון נהיגה, דרכון, כרטיס אשראי על שם הנהג. לבדוק אם צריך רישיון נהיגה בינלאומי.<div class="src">אישור הזמנה <bdi dir="ltr">Booking.com Cars</bdi> 710416950</div></div>
 <div class="card"><h3>🅿️ חניה</h3>הכפר ללא רכבים – חניה מקורה כ-<b>€100 לשבוע</b> (P0/P1). הרכב עומד כל השבוע. להזמין אונליין עד 7 ימים לפני.<div class="src"><a href="https://www.valthorens.com/en/sejour/venir-a-val-thorens/parkings/" target="_blank">valthorens.com</a></div></div>
 <div class="card"><h3>🚌 בלי רכב</h3>Altibus: מ-€47 מבוגר / €32.90 ילד 3–12, לכל כיוון (~3:20 ש׳+) · ל-5 נפשות (בן ה-15 במחיר מבוגר): מ-<b>€220.90 לכל כיוון</b><br>הסעה פרטית (V-Class עד 7): <b>CHF 977 לכל כיוון</b><div class="src"><a href="https://www.altibus.com/en/arriving-by-plane/geneva-airport/" target="_blank">altibus.com</a> · <a href="https://gvaairport.com/transfers/val-thorens/" target="_blank">gvaairport.com</a></div></div>
 </div>
-<div class="card warn" style="margin-top:14px">🛬 יום החזרה: <b>הרכב מוחזר ב-12.2 עד 08:00 ב-GGV</b>, ונסיעה של ~2:45 ש׳ מוואל טורנס – כלומר יציאה בסביבות 05:00, או לילה אחרון ליד ז׳נבה. צ׳ק-אאוט עד 10:00. הטיסה חזרה <b>LY346 ממריאה מ-GVA ב-09:55</b> (שעון ז׳נבה).</div>
+<div class="card warn" style="margin-top:14px">🛬 יום החזרה, ו׳ 12.2: <b>הרכב מוחזר ב-Sixt ב-GGV ב-07:00</b>, והטיסה <b>LY346 ממריאה מ-GVA ב-09:55</b> (שעון ז׳נבה) – כמעט 3 שעות אחרי ההחזרה. נסיעה של ~2:45 ש׳ מוואל טורנס, כלומר יציאה מוקדמת מאוד בבוקר, או לילה אחרון ליד ז׳נבה.</div>
 </div>
-</section>
-
-<!-- ============ COMPARISON ============ -->
-<section class="top" id="cmp" data-t="⚖️ השוואה">
-<p class="mut">כל ההזמנות <b>לאותם תאריכים</b> (7–12.2.2027). A, B ו-C פעילות – צריך לבטל שתיים. ירוק = יתרון בין A ל-B.</p>
-<div class="card tw"><table class="cmp">
-<tr><th></th><th><span class="pill a">A</span> Hotel Fortini · Madonna di Campiglio</th><th><span class="pill b">B</span> HelloCHALET · Breuil-Cervinia</th><th><span class="pill c">C</span> Mountain Hideaway · Val Thorens</th></tr>
-<tr><td>אישור Booking</td><td>6480885121</td><td>6969036688</td><td>6594931305</td></tr>
-<tr><td>תאריכים</td><td colspan="3" style="text-align:center">7–12.2.2027 · 5 לילות · כולן מוזמנות · <b>בכל האפשרויות בפועל 5 נפשות (3 מבוגרים + 2 ילדים 15, 12), 4 גולשים</b> · A ו-B הוזמנו ל-6, C ל-5</td></tr>
-<tr><td>מחיר לינה</td><td>€3,784.14 (כולל בוקר)</td><td class="win">€3,658 (לינה בלבד)</td><td>€3,959.32 (לינה בלבד, כולל ניקיון, דמי שירות ומס עיר)</td></tr>
-<tr><td>ללילה / לאדם</td><td>~€757 / ~€757 (5 נפשות)</td><td class="win">~€732 / ~€732 (5 נפשות)</td><td>~€792 / ~€792 (5 נפשות)</td></tr>
-<tr><td>תשלום</td><td>—</td><td>€0 היום · חיוב €3,598 ב-5.1 · פיקדון €500 מוחזר</td><td>חיוב אוטומטי ~29.1 (לפי הדף – לאמת) · פיקדון €400 בהגעה, מוחזר</td></tr>
-<tr><td>ארוחות</td><td class="win">ארוחת בוקר כלולה</td><td>ללא · מטבח מלא</td><td>ללא · מטבח</td></tr>
-<tr><td>חדרים ומיטות</td><td class="win">2 חדרים (לארבעה + זוגי/טווין)</td><td>דירה אחת ~48 מ״ר: קינג + קומותיים + ספה בסלון · חדר רחצה 1</td><td>דירה שלמה, 2 חדרי שינה (טווין + זוגית, זוגית) · מרפסת</td></tr>
-<tr><td>גישה לסקי</td><td>40 מ׳ מ-Fortini Express</td><td class="win">Ski-in/ski-out, 15 מ׳ מ-Cretaz · במרכז הכפר</td><td>Ski-in/ski-out</td></tr>
-<tr><td>אזור סקי</td><td>~155 ק״מ (Skiarea Campiglio)</td><td class="win">157 ק״מ איטלקי / 352 ק״מ עם צרמט</td><td>600 ק״מ (3 Vallées)</td></tr>
-<tr><td>גובה</td><td>852–2,504 מ׳</td><td class="win">עד 3,883 מ׳ (Klein Matterhorn)</td><td>Val Thorens 2,300 מ׳ – הכפר הגבוה באירופה</td></tr>
-<tr><td>כחול/אדום/שחור</td><td class="win">32% / 47% / 21% (יותר כחולים)</td><td>25% / 68% / 8% (בעיקר אדום)</td><td>50% ירוקים/כחולים</td></tr>
-<tr><td>סקיפס 5 ימים למבוגר</td><td>€383 (עונה גבוהה)</td><td class="win">€288 איטלקי / €396 בינלאומי</td><td>€421 (3 Vallées) / €367.50 (VT–Orelle)</td></tr>
-<tr><td>סקיפס 4 ימים · 4 גולשים</td><td>€1,082 (Skiarea, עונה גבוהה, 2 Junior)</td><td class="win">€754 איטלקי / €1,036 עם צרמט (מבוגר + Young + 2 Junior)</td><td>€1,069.60 VT–Orelle / €1,225.60 3 Vallées (2 ילד 5–17)</td></tr>
-<tr><td><b>לינה + סקיפס 4 ימים</b></td><td><b>€4,866.14</b> (כולל בוקר)</td><td class="win"><b>€4,412</b> (עם צרמט €4,694)</td><td><b>€5,028.92</b> (3 Vallées €5,184.92)</td></tr>
-<tr><td>🎿 ציוד 4 ימים · 4 גולשים (סקי, נעליים, מקלות, קסדה)</td><td>€538 · <bdi dir="ltr">Scuola Sci CCM</bdi>, ~300 מ׳ (זול: €471). הכי קרובה – <bdi dir="ltr">Alta Quota</bdi>, ~50 מ׳ – ללא מחירון</td><td>€591 · <bdi dir="ltr">Noleggio Cretaz</bdi>, ~20 מ׳ (זול: €507)</td><td class="win">€507.55 · <bdi dir="ltr">Skiset Goitschel Sport 3</bdi>, ~70 מ׳ (זול: €432.65)</td></tr>
-<tr><td><b>לינה + סקיפס + ציוד 4 ימים</b></td><td><b>€5,404.14</b> (כולל בוקר)</td><td class="win"><b>€5,003</b> (עם צרמט €5,285)</td><td><b>€5,536.47</b> (3 Vallées €5,692.47)</td></tr>
-<tr><td><b>לינה + סקיפס + ציוד + רכב</b></td><td><b>€5,404.14 + $227.71</b> (רכב מלפנסה)</td><td class="win"><b>€5,003 + $227.71</b> (רכב מלפנסה)</td><td><b>€5,973.38</b> (3 Vallées €6,129.38) · בלי טיסות (מחיר לא נמסר)</td></tr>
-<tr><td>תחבורה</td><td colspan="2">טיסות אל על לז׳נבה ZL8DSV (LY345 4.2 / LY346 12.2) – <b>מאושר</b> · רכב T-Roc 5 מקומות $227.71</td><td>טיסות אל על לז׳נבה ZL8DSV (LY345 4.2 / LY346 12.2) – <b>מאושר</b> · רכב Enterprise Peugeot 3008 (GGV) – <b>הוזמן</b>, ₪1,533 (~€436.91), השתתפות עצמית €0, ביטול חינם עד 5.2 12:00</td></tr>
-<tr><td>סנובורד לילד</td><td class="win">2 בתי ספר + Ursus Snowpark נבדקו</td><td>לא נבדק עדיין</td><td>לא נבדק</td></tr>
-<tr><td>ציון Booking</td><td class="win">8.7 (972 ביקורות)</td><td>10 (2 ביקורות בלבד)</td><td>10 (2 ביקורות בלבד)</td></tr>
-<tr><td>נסיעה ממלפנסה</td><td>~264 ק״מ · ~3:40 ש׳</td><td class="win">~181 ק״מ · ~2:20 ש׳</td><td>— טיסה לז׳נבה (ZL8DSV): GVA ~2:45 ש׳ · אגרות ~€24.60</td></tr>
-<tr><td>יציאה ב-12.2</td><td>~03:00 לפנות בוקר</td><td class="win">~04:30 לפנות בוקר</td><td>צ׳ק-אאוט עד 10:00 · רכב מוחזר ב-GGV עד 08:00 · טיסה LY346 מ-GVA 09:55</td></tr>
-<tr><td>חניה</td><td>€10 ליום במלון</td><td>גראז׳ בתשלום, ~500 מ׳</td><td>~€100 לשבוע (כפר ללא רכבים)</td></tr>
-<tr><td>ביטול חינם עד</td><td class="win">~2.2.2027</td><td>7.1.2027 23:59</td><td>30.1.2027 23:59</td></tr>
-</table></div>
-<div class="grid" style="margin-top:14px">
-<div class="card opt"><h3><span class="pill a">A</span> קמפיליו – בעד ונגד</h3><b>👍 בעד</b><ul class="pc"><li>ארוחת בוקר לחמישה ושני חדרים – יותר פרטיות ונוחות</li><li>מלון מבוסס: 8.7 על 972 ביקורות</li><li>יותר מסלולים כחולים; בתי ספר לסנובורד וסנופארק כבר נבדקו</li><li>ביטול גמיש עד ~2.2</li></ul><b>👎 נגד</b><ul class="pc"><li>יקר בכ-€126 בלינה מצ׳רביניה; סקיפס ל-4 €1,082 (יקר ב-€328 מצ׳רביניה); ההשכרה הצמודה (Alta Quota) בלי מחירון</li><li>נסיעה ארוכה ממלפנסה (~3:40), יציאה ~03:00 ביום החזרה</li><li>ייתכן רעש מהבר/כביש (ביקורות)</li></ul></div>
-<div class="card opt b"><h3><span class="pill b">B</span> צ׳רביניה – בעד ונגד</h3><b>👍 בעד</b><ul class="pc"><li>Ski-in/ski-out אמיתי במרכז הכפר</li><li>אזור סקי גבוה וגדול יותר, אפשרות ליום בצרמט</li><li>הזולה ביותר: לינה + סקיפס + ציוד 4 ימים ל-4 = €5,003; השכרה ממש מול הדירה</li><li>קרוב יותר למלפנסה (~2:20)</li></ul><b>👎 נגד</b><ul class="pc"><li>דירה קטנה (~48 מ״ר) לחמישה, חדר רחצה אחד, ספה בסלון</li><li>בלי ארוחות</li><li>רק 2 ביקורות</li><li>החלטה מוקדמת: חיוב 5.1, ביטול חינם עד 7.1</li><li>בתי ספר לסנובורד ומסעדות – עוד לא נבדקו</li></ul></div>
-</div>
-<div class="card opt c" style="margin-top:14px"><h3><span class="pill c">C</span> ואל טורנס – בעד ונגד</h3><b>👍 בעד</b><ul class="pc"><li>דירה שלמה עם 2 חדרי שינה ומרפסת, ski-in/ski-out</li><li>ביטול חינם עד 30.1 – גמיש יותר מצ׳רביניה</li><li>הכפר הגבוה באירופה (2,300 מ׳) – השלג הטוב ביותר</li><li>600 ק״מ ב-3 Vallées</li><li>הרבה מקומות ski-in/ski-out</li></ul><b>👎 נגד</b><ul class="pc"><li>השבוע הראשון של חופשת פריז – עומס</li><li>רכב עומד כל השבוע (חניה ~€100)</li><li>נסיעה ארוכה ביום העזיבה – אולי לילה ליד ז׳נבה</li><li>הלינה היקרה מבין השלוש (€3,959.32), בלי ארוחות; רק 2 ביקורות</li></ul><b>💶 עלויות נלוות</b><ul class="pc"><li>סקיפס זול יותר: רק 4 גולשים – €1,069.60–€1,225.60 ל-4 ימים</li><li>לינה + סקיפס 4 ימים ל-4: €5,028.92; עם ציוד €5,536.47 – היקרה מבין השלוש (אבל הציוד הכי זול: €507.55 אונליין)</li><li>רכב בז׳נבה הוזמן: ₪1,533 (~€436.91) → סה״כ כולל רכב €5,973.38</li><li>טיסות ז׳נבה אושרו: אל על ZL8DSV, הלוך ה׳ 4.2, חזור ו׳ 12.2 09:55</li></ul></div>
-<div class="card" style="margin-top:14px"><b>סיכום (5 נפשות, 4 גולשים, 4 ימי סקי):</b> לינה + סקיפס + ציוד – צ׳רביניה <b>€5,003</b>, קמפיליו <b>€5,404.14</b> (כולל בוקר), ואל טורנס <b>€5,536.47</b>, ועם הרכב בז׳נבה <b>€5,973.38</b> (+ טיסות ז׳נבה ZL8DSV – המחיר לא נמסר; ב-A/B יש להוסיף את רכב מלפנסה $227.71). צ׳רביניה נותנת ski-in/ski-out אמיתי, אזור סקי גדול וגבוה וסקיפס זול, אבל הדירה קטנה עם חדר רחצה אחד; פורטיני כולל ארוחת בוקר ושני חדרים. <b>ההחלטה על צ׳רביניה נדרשת עד 7.1.2027</b> (החיוב ב-5.1); ואל טורנס עד 30.1 23:59; פורטיני גמיש עד ~2.2. הטיסות לז׳נבה (ZL8DSV) והרכב בז׳נבה כבר הוזמנו (הרכב: ביטול חינם עד 5.2 12:00).</div>
-<h2 style="margin-top:20px">📝 ההתרשמויות שלי – זו לצד זו</h2>
-<div class="grid"><div class="card note"><h3><span class="pill a">A</span> קמפיליו<span class="saved" data-saved="A">✓ נשמר</span></h3><textarea data-note="A" placeholder="ההתרשמות שלי מ-קמפיליו..."></textarea></div><div class="card note b"><h3><span class="pill b">B</span> צ׳רביניה<span class="saved" data-saved="B">✓ נשמר</span></h3><textarea data-note="B" placeholder="ההתרשמות שלי מ-צ׳רביניה..."></textarea></div><div class="card note c"><h3><span class="pill c">C</span> ואל טורנס<span class="saved" data-saved="C">✓ נשמר</span></h3><textarea data-note="C" placeholder="ההתרשמות שלי מ-ואל טורנס..."></textarea></div></div>
 </section>
 
 <!-- ============ CAR & LOGISTICS ============ -->
 <section class="top" id="car" data-t="🚗 רכב ולוגיסטיקה">
-<div class="card bad" style="margin-bottom:14px">⚠️ <b>צריך לשנות את שעת החזרת הרכב.</b> ההשכרה רשומה להחזרה ב-<b>12.2.2027 11:30</b>, אבל הטיסה LY382 ממריאה ב-<b>09:45</b> – את הרכב צריך להחזיר עד <b>~07:00</b>. הנסיעה למלפנסה לפנות בוקר: מצ׳רביניה ~2:20 ש׳ (יציאה ~04:30), מקמפיליו ~3:40 ש׳ (יציאה ~03:00) – בלי פקקים ושלג. ✔️ האיסוף ב-7.2 ב-11:30 מתאים לנחיתה ב-09:45.</div>
-<div class="grid">
-<div class="card"><h3>🚗 ההזמנה · 750909865</h3>Italy Car Rent · <b>VW T-Roc</b> אוטומטית · כולל שרשראות שלג<br>איסוף בטרמינל, מילאנו מלפנסה<br>א׳ 7.2.2027 11:30 → ו׳ 12.2.2027 11:30 <span class="pill x">שעת החזרה לשינוי</span><br>סה״כ <b>$227.71</b> כולל הגנה מלאה דרך Rentalcover ($68.94)<br>רכב 5 מקומות<br><span class="mut">ציון הספק: 5.6</span></div>
-<div class="card"><h3>↩️ ביטול</h3>ביטול חינם לפני <b>5.2.2027</b> (05:29 שעון אינדיאנפוליס ≈ 12:29 שעון ישראל)</div>
-<div class="card"><h3>🪪 להביא באיסוף</h3>• רישיונות נהיגה<br>• דרכון<br>• כרטיס אשראי על שם הנהג<br>• ייתכן שנדרש רישיון נהיגה בינלאומי</div>
+<div class="card ok"><h3>🔑 השכרה · Sixt · מאושר</h3><bdi dir="ltr">Booking.com Cars</bdi> · הזמנה <b>710416950</b> · אסמכתת Sixt <b>9742378787</b><br><b><bdi dir="ltr">Peugeot 3008</bdi></b> או דומה · אוטומט · <b>כולל שרשראות שלג</b> ו-<bdi dir="ltr">Booking Full Protection</bdi><br>📍 איסוף: ה׳ 4.2.2027 10:00 · החזרה: ו׳ 12.2.2027 07:00 – נמל התעופה של ז׳נבה, <b>הצד הצרפתי (<bdi dir="ltr">Secteur France</bdi> / <bdi dir="ltr">GGV</bdi>)</b><br>💶 <b>₪2,057</b> שולם (<bdi dir="ltr">Mastercard ••8135</bdi>)<br>💳 פיקדון €300 (תפיסת מסגרת) באיסוף<br>✅ <b>ביטול חינם עד ג׳ 2.2.2027 10:00</b> שעון ז׳נבה (= 11:00 שעון ישראל)<br>🪪 להביא: רישיון נהיגה, דרכון, כרטיס אשראי על שם הנהג. לבדוק אם צריך רישיון נהיגה בינלאומי.<div class="src">אישור הזמנה <bdi dir="ltr">Booking.com Cars</bdi> 710416950</div></div>
+
+<div class="grid" style="margin-top:14px">
+<div class="card"><h3>✈️ 4.2 · הגעה</h3>נחיתה ב-GVA 08:50 · איסוף הרכב ב-GGV 10:00 · נסיעה לאח של אילון בצרפת</div>
+<div class="card"><h3>🚗 7.2 · לוואל טורנס</h3>נסיעה מאצל האח לוואל טורנס · צ׳ק-אין מ-16:00 · חניה מקורה כ-<b>€100 לשבוע</b> (כפר ללא רכבים) – להזמין מראש<div class="src"><a href="https://www.valthorens.com/en/sejour/venir-a-val-thorens/parkings/" target="_blank">valthorens.com</a></div></div>
+<div class="card"><h3>🛫 12.2 · חזרה</h3>החזרת הרכב ב-GGV ב-07:00 · LY346 ממריאה ב-09:55 → TLV 15:00 · נסיעה מוואל טורנס ~2:45 ש׳ · אגרות בצרפת ~€24.60 לכל כיוון<br><a href="https://www.google.com/maps/dir/Geneva+Airport+French+Sector/Val+Thorens" target="_blank">מסלול בגוגל מפות</a></div>
 </div>
-<h2 style="margin-top:20px">🛣️ נסיעות</h2>
-<div class="card tw"><table><tr><th></th><th><span class="pill a">A</span> Fortini</th><th><span class="pill b">B</span> Cervinia</th></tr>
-<tr><td>ממלפנסה</td><td>~264 ק״מ · ~3:40 ש׳</td><td>~181 ק״מ · ~2:20 ש׳</td></tr>
-<tr><td>7.2: רכב 11:30 → הגעה משוערת</td><td>~15:30 (לפני עצירות)</td><td>~14:00 (צ׳ק-אין 16:00–20:00)</td></tr>
-<tr><td>12.2: יציאה משוערת להחזרה עד 07:00</td><td>~03:00</td><td>~04:30 (לפני חלון הצ׳ק-אאוט 08:00–10:00 – לתאם)</td></tr>
-<tr><td>חניה</td><td>€10 ליום במלון</td><td>גראז׳ בתשלום ~500 מ׳</td></tr>
-<tr><td>מסלול</td><td><a href="https://www.google.com/maps/dir/Milano+Malpensa+Airport/Hotel+Fortini+Madonna+di+Campiglio" target="_blank">גוגל מפות</a></td><td><a href="https://www.google.com/maps/dir/Milano+Malpensa+Airport/Via+J.+B.+Bich+16+Breuil-Cervinia" target="_blank">גוגל מפות</a></td></tr>
-</table><p class="mut">זמני נסיעה לפי OSRM ללא פקקים ושלג – בחורף לתכנן מרווח. שעות הגעה/יציאה הן הערכה.</p></div>
-<div class="card warn" style="margin-top:14px"><h3><span class="pill c">C</span> רכב לוואל טורנס</h3><b>הוזמן: Booking.com Cars 791213871 · Enterprise Peugeot 3008 או דומה, אוטומט, 5 מקומות, 4 מזוודות · צד צרפתי של נמל התעופה בז׳נבה (GGV), בתוך הטרמינל.</b> סטטוס: ממתין לאישור Enterprise (עד 24 ש׳). איסוף 7.2 12:00 · החזרה 12.2 08:00 · <b>₪1,533 (~€436.91)</b> כולל השתתפות עצמית €0 · ביטול חינם עד <b>5.2.2027 12:00</b> · פיקדון €300 · בלי שרשראות – לבקש צמיגי חורף באיסוף (Loi Montagne) · אפשריים בדלפק: דמי ניהול עד €45.15 + דמי חורף (סכום לא ידוע) · שווייץ €55 לפי בקשה. הרכב ממלפנסה לא רלוונטי לאפשרות זו. נסיעה ~2:45 ש׳; חניה מקורה ~€100 לשבוע; החזרת הרכב 12.2 עד 08:00 (צ׳ק-אאוט עד 10:00); הטיסה חזרה LY346 ממריאה מ-GVA ב-12.2 ב-09:55. ראו לשונית ואל טורנס ← הגעה.</div>
-<div class="card ok" style="margin-top:14px">✅ הזמנות מרץ השגויות בוטלו: HelloCHALET 6100201391 (חינם) ורכב 762317234 (החזר ₪649.66, עד 7 ימי עסקים). אין הזמנות פעילות במרץ.</div>
-<h3>✅ צ׳קליסט משותף (נשמר בדפדפן)</h3><div class="card"><ul class="chk" id="chk"></ul></div>
+<h3>✅ צ׳קליסט (נשמר בדפדפן)</h3><div class="card"><ul class="chk" id="chk"></ul></div>
 <h3>📌 המנהלות שלי – ציוד ומשימות (טקסט חופשי)</h3><div class="card"><div class="myadd"><input id="myIn" type="text" placeholder="למשל: לקנות משקפי סקי לבן ה-12" enterkeyhint="done"><button class="btn2" id="myAdd" type="button">הוסף</button></div><ul class="my" id="myList"></ul><p class="mut" id="myEmpty">עוד אין פריטים. כתוב ולחץ "הוסף" או Enter. לחיצה על טקסט = עריכה · ☑ = בוצע · 🗑 = מחיקה.</p></div>
-<details id="xio" style="margin-top:14px"><summary>💾 גיבוי / העברה למכשיר אחר (ייצוא / ייבוא)</summary><div><p class="mut">ההתרשמויות, המנהלות שלי והצ׳קליסט נשמרים <b>בדפדפן הזה בלבד</b> (localStorage) ושורדים רענון ועדכוני אתר. כדי להעביר לטלפון/מחשב אחר: "העתק גיבוי" כאן ← "הדבק וייבא" שם.</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><button class="btn2" type="button" id="xExp">📋 העתק גיבוי</button><button class="btn2 l" type="button" id="xImp">📥 הדבק וייבא</button><span class="saved" id="xMsg"></span></div><textarea id="xTxt" placeholder="כאן יופיע/יודבק הגיבוי (JSON)"></textarea></div></details>
+<details id="xio" style="margin-top:14px"><summary>💾 גיבוי / העברה למכשיר אחר (ייצוא / ייבוא)</summary><div><p class="mut">ההתרשמות, המנהלות שלי והצ׳קליסט נשמרים <b>בדפדפן הזה בלבד</b> (localStorage) ושורדים רענון ועדכוני אתר. כדי להעביר לטלפון/מחשב אחר: "העתק גיבוי" כאן ← "הדבק וייבא" שם.</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><button class="btn2" type="button" id="xExp">📋 העתק גיבוי</button><button class="btn2 l" type="button" id="xImp">📥 הדבק וייבא</button><span class="saved" id="xMsg"></span></div><textarea id="xTxt" placeholder="כאן יופיע/יודבק הגיבוי (JSON)"></textarea></div></details>
 </section>
 </main>
 <div id="lb" onclick="this.className='';this.style.display='none'"><img id="lbi" src="" alt=""></div>
-<footer>נבנה ע״י Grok Bot · 27.10.2026 · איחוד הדשבורדים של <a href="https://eylonrosner-collab.github.io/ski-2027-campiglio/">קמפיליו</a> ו<a href="https://eylonrosner-collab.github.io/ski-2027-cervinia/">צ׳רביניה</a> · כל הנתונים עם קישור למקור; מה שלא אומת מסומן</footer>
+<footer>עודכן ע״י Grok Bot · 23.12.2026 · החופשה הסופית: ואל טורנס, 4–12.2.2027</footer>
 <script>
 const tops=[...document.querySelectorAll('section.top')],nav=document.getElementById('tabs'),maps={};
 tops.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s.dataset.t;b.onclick=()=>go(s.id);nav.appendChild(b);
  const sn=s.querySelector('.subnav');if(sn){[...s.querySelectorAll('.sub')].forEach(x=>{const c=document.createElement('button');c.textContent=x.dataset.t;c.onclick=()=>go(s.id,x.id);sn.appendChild(c)})}});
 function go(t,sub){const i=tops.findIndex(s=>s.id==t);tops.forEach((s,j)=>s.classList.toggle('on',i==j));[...nav.children].forEach((b,j)=>b.classList.toggle('on',i==j));
  const s=tops[i],subs=[...s.querySelectorAll('.sub')];let h=t;
- if(subs.length){let k=subs.findIndex(x=>x.id==sub);if(k<0)k=0;subs.forEach((x,j)=>x.classList.toggle('on',j==k));[...s.querySelector('.subnav').children].forEach((b,j)=>b.classList.toggle('on',j==k));h=subs[k].id;initMap(subs[k])}
+ if(subs.length){let k=subs.findIndex(x=>x.id==sub);if(k<0)k=0;subs.forEach((x,j)=>x.classList.toggle('on',j==k));[...s.querySelector('.subnav').children].forEach((b,j)=>b.classList.toggle('on',j==k));h=subs[k].id}
  nav.children[i].scrollIntoView({block:'nearest',inline:'nearest'});
  history.replaceState(null,'','#'+h);window.scrollTo({top:0})}
 function route(){const h=location.hash.slice(1);const sub=document.getElementById(h);if(sub&&sub.classList.contains('sub'))go(sub.closest('section').id,h);else go(tops.some(s=>s.id==h)?h:'ov')}
 const dd=t=>Math.ceil((new Date(t)-new Date())/864e5);
-const d=dd('2027-02-07');document.getElementById('cd').textContent=d>0?`עוד ${d} ימים`:'בחופשה!';
-const c=dd('2027-01-08');document.getElementById('cdd').textContent=c>0?`עוד ${c} ימים`:'עבר';document.getElementById('cdc').textContent=c>0?`(עוד ${c} ימים)`:'(עבר)';
+const d=dd('2027-02-04');document.getElementById('cd').textContent=d>0?`עוד ${d} ימים`:'בחופשה!';
 document.querySelectorAll('#tl li').forEach(li=>{if(dd(li.dataset.d)<0)li.classList.add('past')});
 function lb(e,big){const l=document.getElementById('lb');document.getElementById('lbi').src=e.src;l.className=big?'big':'fit';l.style.display=big?'block':'flex'}
-const MP={mapA:[[46.240,10.845],13,[["🏨 Hotel Fortini","Via Cima Tosa 25, Campo Carlo Magno",46.2455,10.8395,'#dc2626'],
-["🚡 Fortini Express","40 מ׳ מהמלון",46.2458,10.8402,'#2563eb'],["🚡 Grostè (תחנה תחתונה)","~250 מ׳",46.2468,10.8425,'#2563eb'],["🚡 Pradalago","~1.4 ק״מ",46.2335,10.8270,'#2563eb'],
-["🏫 Scuola Sci CCM","Via Zeledria 8",46.2450,10.8380,'#16a34a'],["🍽️ Rifugio Boch","תחנת אמצע גרוסטה, 2,085 מ׳ · מפגש Zebra",46.2470,10.8610,'#f59e0b'],
-["🍽️ Rifugio Graffer","2,260 מ׳",46.2440,10.8720,'#f59e0b'],["🍽️ Rifugio Stoppani","Passo Grostè ~2,500 מ׳",46.2380,10.8880,'#f59e0b'],["🍽️ Chalet Fiat","Monte Spinale",46.2330,10.8530,'#f59e0b'],
-["🏘️ מרכז העיירה","Madonna di Campiglio",46.2297,10.8268,'#7c3aed']]],
-mapB:[[45.938,7.638],14,[["🏠 HelloCHALET Front Row","Via J. B. Bich 16",45.9375,7.6315,'#dc2626'],
-["🚡 Cretaz","~15 מ׳ · ski-in/ski-out",45.9378,7.6309,'#2563eb'],["🚡 Breuil – Plan Maison / Plateau Rosà","~750 מ׳ / 6 דק׳ הליכה",45.9360,7.6335,'#2563eb'],
-["⛷️ Plan Maison","תחנת אמצע",45.9416,7.6548,'#2563eb'],["🇨🇭 Plateau Rosà","מעבר לצרמט",45.9345,7.7076,'#7c3aed'],["🏘️ מרכז Breuil-Cervinia","",45.9356,7.6304,'#16a34a']]]};
-function initMap(sub){const el=sub.querySelector('.map');if(!el||!window.L)return;const id=el.id;
- if(maps[id]){setTimeout(()=>maps[id].invalidateSize(),50);return}
- setTimeout(()=>{const [c,z,P]=MP[id];const m=L.map(id).setView(c,z);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap'}).addTo(m);
- P.forEach(p=>L.circleMarker([p[2],p[3]],{radius:9,color:p[4],fillOpacity:.85}).addTo(m).bindPopup(`<b>${p[0]}</b><br>${p[1]}<br><i>מיקום משוער</i>`));maps[id]=m},30)}
-const R=[["Rifugio Graffer","slope","casual","2,260 מ׳ ליד הגרוסטה. מטבח טרנטינו ביתי: קנדרלי, סטינקו ופולנטה, שטרודל. מרפסת פנורמית.","€€","https://graffer.com/Ristorante"],
-["Rifugio Stoppani","slope","fine","Passo Grostè ~2,500 מ׳. בר, סלף-סרוויס, פיצה ומסעדת גורמה. ממוצע €10–35. גם ארוחות ערב (סנואוקט).","€€–€€€","https://www.stoppanidolomiteslodge.it/ristorante-madonna-di-campiglio"],
-["Rifugio Boch","slope","casual","תחנת אמצע גרוסטה, 2,085 מ׳. אווירה צעירה, מרפסת עם DJ. נקודת מפגש מושלמת עם בר אחרי השיעור.","€€","https://www.campigliodolomiti.it/it/servizi/boch"],
-["Chalet Fiat","slope","casual","מונטה ספינאלה. סלף-סרוויס + מסעדה 12–15. ממוצע ~€40.","€€€","https://www.scattidigusto.it/madonna-di-campiglio-i-migliori-ristoranti"],
-["Rifugio Doss del Sabion","slope","casual","באזור פינצולו. נוף לברנטה ולאדמלו. ממוצע ~€30. ליום טיול.","€€","https://www.scattidigusto.it/madonna-di-campiglio-i-migliori-ristoranti"],
-["Cascina Zeledria","slope","casual","מסעדה על המסלולים של משפחת Artini, אזור Zeledria – קרוב למלון. פרטים נוספים לא אומתו.","?","https://www.scattidigusto.it/madonna-di-campiglio-i-migliori-ristoranti"],
-["Il Gallo Cedrone","town","fine","כוכב מישלן, Hotel Bertelli, Via Cima Tosa 80. תפריטי טעימות €109/€139 (2023). סגור בשני.","€€€€","https://www.scattidigusto.it/madonna-di-campiglio-i-migliori-ristoranti"],
-["Stube Hermitage","town","fine","כוכב מישלן (לפי המקור, 2023), Biohotel Hermitage. טעימות €90–180.","€€€€","https://www.scattidigusto.it/madonna-di-campiglio-i-migliori-ristoranti"],
-["Ristorante Artini","town","casual","מול גונדולת Pradalago. מטבח טרנטינו ובשר על הגריל, עיקריות €15–30. מומלץ להזמין.","€€","https://www.scattidigusto.it/madonna-di-campiglio-i-migliori-ristoranti"],
-["The Hungry Wolf","town","casual","פאב-מסעדה למרגלות המסלולים, פיצות, המבורגרים, בירות. ~€35–40. טוב לנוער.","€€","https://www.scattidigusto.it/madonna-di-campiglio-i-migliori-ristoranti"],
-["Home Stube","town","casual","מבשלת בירה במרכז, המבורגרים ומנות טרנטינו, עיקריות €15–30.","€€","https://www.scattidigusto.it/madonna-di-campiglio-i-migliori-ristoranti"]];
-const fl=document.getElementById('flA');function rf(f){fl.innerHTML=R.filter(r=>f=='all'||r[1]==f||r[2]==f).map(r=>`<div class="card"><h3>${r[0]}</h3><span class="tag">${r[1]=='slope'?'⛷️ על המסלול':'🏘️ בעיירה'}</span><span class="tag">${r[2]=='fine'?'גורמה':'קז׳ואל'}</span><span class="tag">${r[4]}</span><p>${r[3]}</p><a href="${r[5]}" target="_blank">מקור</a></div>`).join('')}rf('all');
-document.querySelectorAll('#ff button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#ff button').forEach(x=>x.classList.remove('on'));b.classList.add('on');rf(b.dataset.f)});
-const C=["🔔 להחליט בין A/B/C – צ׳רביניה עד 7.1.2027 (חיוב 5.1), ואל טורנס עד 30.1 23:59","לבטל את שתי ההזמנות שלא נבחרו (צ׳רביניה עד 7.1 / ואל טורנס עד 30.1 / פורטיני עד ~2.2 / רכב ז׳נבה עד 5.2 12:00)","🚗 לשנות את שעת החזרת הרכב ב-12.2 ל-~07:00 (במקום 11:30)","✈️ טיסות ז׳נבה ZL8DSV (LY345 ה׳ 4.2 / LY346 ו׳ 12.2) – מאושר; לבדוק תנאי ביטול","דרכונים/ת״ז לכולם + ביטוח נסיעות שכולל סקי","רישיונות נהיגה, כרטיס אשראי על שם הנהג, רישיון בינלאומי אם נדרש","הזמנת קורס סנובורד (אם רלוונטי)","קניית סקיפס אונליין ל-4 גולשים (4 ימים) – תעודות מזהות לילדים להנחת Junior","קסדות, משקפי סקי, קרם הגנה","שכבות תרמיות, כפפות, צווארונים","B: לוודא הגעה לפני 20:00, לשריין חניה, לתאם יציאה מוקדמת ב-12.2, כרטיס לפיקדון €500","B: קניות סופר לדירה בדרך","C: רכב 791213871 – לוודא אישור Enterprise; לבטל עד 5.2 12:00 אם לא בוחרים ב-C; לבקש צמיגי חורף באיסוף; פיקדון €300","C: טיסות לז׳נבה ZL8DSV – מאושר (הלוך 4.2, 3 ימים לפני הלינה ב-7.2)","C: סקיפס ל-4 גולשים (2+2) – לבדוק Family Flex","C: כרטיס לפיקדון €400 בהגעה; להזמין חניה מראש","A: לרשום שם אורח בחדר לארבעה; מזומן/כרטיס למס עיר (~€50) וחניה (€10/יום)","C: שיעורי סנובורד ESF 1387813 – עמרי ובר, 8–10.2 11:45–13:45 בגן Jardin Montana; ביטול חינם עד 6.2 11:45 שעון צרפת"];
-const st=JSON.parse(localStorage.getItem('chk27')||'{}');document.getElementById('chk').innerHTML=C.map((x,i)=>`<li><label><input type="checkbox" data-i="${i}" ${st[i]?'checked':''}>${x}</label></li>`).join('');
-document.querySelectorAll('#chk input').forEach(x=>x.onchange=()=>{st[x.dataset.i]=x.checked;localStorage.setItem('chk27',JSON.stringify(st))});
-if(window.Chart){new Chart(document.getElementById('pieA'),{type:'doughnut',data:{labels:['כחול 50','אדום 72','שחור 33'],datasets:[{data:[50,72,33],backgroundColor:['#2563eb','#dc2626','#111']}]}});
-new Chart(document.getElementById('wxc'),{type:'bar',data:{labels:['weatherapi','weather-atlas','easeweather','weather-and-climate*'],datasets:[{label:'מקס׳ °C',data:[1,0.8,2,1],backgroundColor:'#f59e0b'},{label:'מינ׳ °C',data:[-8,-7.5,-5,-10],backgroundColor:'#0ea5e9'}]},options:{plugins:{tooltip:{rtl:true}}}});
-new Chart(document.getElementById('pieB'),{type:'doughnut',data:{labels:['דירה ~$3,403','מע״מ ~$340','דמי שירות ~$279','מס עיר ~$67'],datasets:[{data:[3403,340,279,67],backgroundColor:['#1d4ed8','#0ea5e9','#f59e0b','#16a34a']}]}});
-new Chart(document.getElementById('pist'),{type:'doughnut',data:{labels:['כחול 39','אדום 107','שחור 12'],datasets:[{data:[39,107,12],backgroundColor:['#2563eb','#dc2626','#111']}]}})}
+const C=["✈️ טיסות אל על ZL8DSV (LY345 ה׳ 4.2 / LY346 ו׳ 12.2) – מאושר; לבדוק אם שרון מצטרף","🚗 Sixt 710416950 – רישיון נהיגה, דרכון וכרטיס אשראי על שם הנהג; פיקדון €300 באיסוף; לבדוק רישיון בינלאומי","🚗 לוודא שרשראות שלג ברכב באיסוף (כלולות בהזמנה)","🏔️ Mountain Hideaway 6594931305 – חיוב ~29.1; כרטיס לפיקדון €400 בהגעה; הוראות כניסה עם קוד","🏨 להזמין חניה מקורה בוואל טורנס מראש (~€100 לשבוע)","⛷️ קניית סקיפס אונליין ל-4 גולשים (4 ימים) – לבדוק Family Flex","🏂 שיעורי סנובורד ESF 1387813 – עמרי ובר, 8–10.2 11:45–13:45 בגן Jardin Montana; ביטול חינם עד 6.2 11:45 שעון צרפת","דרכונים/ת״ז לכולם + ביטוח נסיעות שכולל סקי","קסדות, משקפי סקי, קרם הגנה","שכבות תרמיות, כפפות, צווארונים","🛒 קניות לדירה (ללא ארוחות)","🛫 12.2: החזרת הרכב ב-GGV ב-07:00, טיסה LY346 ב-09:55"];
+const st=JSON.parse(localStorage.getItem('chk27vt')||'{}');document.getElementById('chk').innerHTML=C.map((x,i)=>`<li><label><input type="checkbox" data-i="${i}" ${st[i]?'checked':''}>${x}</label></li>`).join('');
+document.querySelectorAll('#chk input').forEach(x=>x.onchange=()=>{st[x.dataset.i]=x.checked;localStorage.setItem('chk27vt',JSON.stringify(st))});
 window.addEventListener('hashchange',route);route();
-
+</script>
+<script>
 // ===== cancellation timelines =====
 (function(){
 const D=x=>new Date(x),DAY=864e5,S=D('2026-10-25T00:00:00+02:00'),E=D('2027-02-14T00:00:00+02:00');
@@ -616,14 +266,8 @@ const ff=d=>d.toLocaleDateString('he-IL',{day:'numeric',month:'numeric',year:'nu
 function left(d){const now=new Date(),n=Math.ceil((d-now)/DAY);if(d<now)return['עבר','past'];if(n<=1)return[(d-now)<DAY?'היום/מחר':'עוד יום אחד','soon'];return['עוד '+n+' ימים',n<=7?'soon':'']}
 const FLY=[{n:'✈️ טיסות אל על ZL8DSV · ז׳נבה',segs:[['2027-02-04T05:15:00+02:00','2027-02-12T09:55:00+01:00','stay','בין הטיסות']],
  m:[['2027-02-04T05:15:00+02:00','4.2 LY345','f','LY345 TLV 05:15 → GVA 08:50 (שעות מקומיות)',1],['2027-02-12T09:55:00+01:00','12.2 LY346','f','LY346 GVA 09:55 → TLV 15:00 (שעון ז׳נבה; 10:55 שעון ישראל)',1]]}];
-const A={n:'🅰️ Hotel Fortini · 6480885121',segs:[['2026-10-25T00:00:00+02:00','2027-02-02T23:59:00+02:00','ok','ביטול חינם'],['2027-02-02T23:59:00+02:00','2027-02-07T16:00:00+02:00','bad','דמי ביטול'],['2027-02-07T16:00:00+02:00','2027-02-12T10:00:00+02:00','stay','שהייה']],
- m:[['2027-02-02T23:59:00+02:00','~2.2','r','סוף ביטול חינם (בערך 2.2.2027 – לאמת ב-Booking)',1],['2027-02-07T12:00:00+02:00','7.2 צ׳ק-אין','f','צ׳ק-אין',1]]};
-const B={n:'🅱️ HelloCHALET · 6969036688',segs:[['2026-10-25T00:00:00+02:00','2027-01-07T23:59:00+02:00','ok','ביטול חינם · €0 עד 5.1'],['2027-01-07T23:59:00+02:00','2027-02-07T16:00:00+02:00','bad','ביטול בתשלום (~US$3,742)'],['2027-02-07T16:00:00+02:00','2027-02-12T10:00:00+02:00','stay','שהייה']],
- m:[['2027-01-05T12:00:00+02:00','5.1 חיוב','g','Booking מחייב €3,598 ל-Mastercard ••8135 (עדיין ניתן לבטל בחינם)',1],['2027-01-07T23:59:00+02:00','7.1 23:59','r','סוף ביטול חינם'],['2027-02-07T16:00:00+02:00','7.2 צ׳ק-אין','f','צ׳ק-אין 16:00–20:00']]};
 const C={n:'🅲 Mountain Hideaway · 6594931305',segs:[['2026-10-25T00:00:00+02:00','2027-01-30T23:59:00+02:00','ok','ביטול חינם'],['2027-01-30T23:59:00+02:00','2027-02-07T16:00:00+02:00','bad','דמי ביטול = המחיר המלא'],['2027-02-07T16:00:00+02:00','2027-02-12T10:00:00+02:00','stay','שהייה']],
  m:[['2027-01-29T12:00:00+02:00','~29.1 חיוב','g','חיוב צפוי €3,959.32 (לפי הדף – לאמת)',1],['2027-01-30T23:59:00+02:00','30.1 23:59','r','סוף ביטול חינם; מ-31.1 00:00 דמי הביטול = המחיר המלא'],['2027-02-07T16:00:00+02:00','7.2 צ׳ק-אין','f','צ׳ק-אין מ-16:00']]};
-const CAR={n:'🚗 רכב מלפנסה · 750909865',segs:[['2026-10-25T00:00:00+02:00','2027-02-05T12:29:00+02:00','ok','ביטול חינם'],['2027-02-05T12:29:00+02:00','2027-02-07T11:30:00+02:00','bad','ללא ביטול חינם'],['2027-02-07T11:30:00+02:00','2027-02-12T11:30:00+02:00','stay','השכרה']],
- m:[['2027-02-05T12:29:00+02:00','5.2 ~12:29','r','סוף ביטול חינם של הרכב (05:29 שעון אינדיאנפוליס)'],['2027-02-07T11:30:00+02:00','7.2 איסוף','f','איסוף במלפנסה 11:30']]};
 function render(id,lanes,legend){const el=document.getElementById(id);if(!el)return;const now=new Date();
  let h='<div class="tlx-in">';
  lanes.forEach(L=>{h+=`<div class="tlx-name">${L.n}</div><div class="tlx-lane"><div class="tlx-marks">`;
@@ -637,11 +281,11 @@ function render(id,lanes,legend){const el=document.getElementById(id);if(!el)ret
  const items=[];lanes.forEach(L=>L.m.forEach(m=>items.push([D(m[0]),m[3],lanes.length>1?L.n:'',m[4]])));items.sort((a,b)=>a[0]-b[0]);
  h+='<ul class="tlx-leg">'+items.map(([d,t,n,nt])=>{const [l,c]=left(d);return `<li><span class="dl" dir="ltr">${ff(d)}${nt?'':' '+d.toLocaleTimeString('he-IL',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Jerusalem'})}</span><span>${n?n+' – ':''}${t}</span><span class="left ${c}">${l}</span></li>`}).join('')+'</ul>';
  el.innerHTML=h}
-const CARG={n:'🚗 רכב ז׳נבה · 791213871',segs:[['2026-10-25T00:00:00+02:00','2027-02-05T12:00:00+01:00','ok','ביטול חינם'],['2027-02-05T12:00:00+01:00','2027-02-07T12:00:00+01:00','bad','ללא ביטול חינם'],['2027-02-07T12:00:00+01:00','2027-02-12T08:00:00+01:00','stay','השכרה']],
- m:[['2027-02-05T12:00:00+01:00','5.2 12:00 ז׳נבה','r','סוף ביטול חינם של הרכב בז׳נבה (12:00 שעון ז׳נבה, 48 ש׳ לפני האיסוף)'],['2027-02-07T12:00:00+01:00','7.2 איסוף','f','איסוף ב-GGV 12:00 שעון ז׳נבה'],['2027-02-12T08:00:00+01:00','12.2 החזרה','f','החזרה ב-GGV עד 08:00 שעון ז׳נבה']]};
 const ESF={n:'🏂 שיעורי סנובורד ESF · 1387813',segs:[['2026-10-25T00:00:00+02:00','2027-02-06T11:45:00+01:00','ok','ביטול חינם'],['2027-02-06T11:45:00+01:00','2027-02-08T11:45:00+01:00','bad','ללא ביטול חינם'],['2027-02-08T11:45:00+01:00','2027-02-10T13:45:00+01:00','stay','שיעורים']],
  m:[['2027-02-06T11:45:00+01:00','6.2 11:45 צרפת','r','סוף ביטול חינם של שיעורי הסנובורד (11:45 שעון צרפת, 48 ש׳ לפני השיעור הראשון)'],['2027-02-08T11:45:00+01:00','8.2 שיעור','f','שיעור פרטי 11:45–13:45, גן Jardin Montana – עמרי ובר'],['2027-02-09T11:45:00+01:00','9.2 שיעור','f','שיעור פרטי 11:45–13:45, גן Jardin Montana – עמרי ובר'],['2027-02-10T11:45:00+01:00','10.2 שיעור','f','שיעור פרטי 11:45–13:45, גן Jardin Montana – עמרי ובר']]};
-render('tl-fly',FLY);render('tl-a',[A]);render('tl-b',[B]);render('tl-c',[C,CARG,ESF]);render('tl-all',[FLY[0],B,C,CARG,ESF,A,CAR]);
+const SIXT={n:'🚗 רכב Sixt ז׳נבה · 710416950',segs:[['2026-10-25T00:00:00+02:00','2027-02-02T10:00:00+01:00','ok','ביטול חינם'],['2027-02-02T10:00:00+01:00','2027-02-04T10:00:00+01:00','bad','ללא ביטול חינם'],['2027-02-04T10:00:00+01:00','2027-02-12T07:00:00+01:00','stay','השכרה']],
+ m:[['2027-02-02T10:00:00+01:00','2.2 10:00 ז׳נבה','r','סוף ביטול חינם של רכב Sixt (10:00 שעון ז׳נבה = 11:00 שעון ישראל)',1],['2027-02-04T10:00:00+01:00','4.2 איסוף','f','איסוף ב-GGV 10:00 שעון ז׳נבה',1],['2027-02-12T07:00:00+01:00','12.2 החזרה','f','החזרה ב-GGV 07:00 שעון ז׳נבה',1]]};
+render('tl-fly',FLY);render('tl-c',[FLY[0],C,SIXT,ESF]);render('tl-all',[FLY[0],C,SIXT,ESF]);
 })();
 </script>
 <script>
@@ -672,11 +316,11 @@ if(list){document.getElementById('myAdd').onclick=add;inp.addEventListener('keyd
   else if(e.target.closest('button.e')||e.target.matches('.tx'))edit(li)});draw()}
 // export / import
 const xT=document.getElementById('xTxt'),xM=document.getElementById('xMsg');const msg=m=>{xM.textContent=m;xM.classList.add('on');setTimeout(()=>xM.classList.remove('on'),2500)};
-if(xT){document.getElementById('xExp').onclick=()=>{const d={v:1,exported:new Date().toISOString(),notes:{A:LS.get(NK('A'),''),B:LS.get(NK('B'),''),C:LS.get(NK('C'),'')},admin:items,chk27:JSON.parse(LS.get('chk27','{}')||'{}')};xT.value=JSON.stringify(d,null,1);xT.select();
+if(xT){document.getElementById('xExp').onclick=()=>{const d={v:1,exported:new Date().toISOString(),notes:{A:LS.get(NK('A'),''),B:LS.get(NK('B'),''),C:LS.get(NK('C'),'')},admin:items,chk27vt:JSON.parse(LS.get('chk27vt','{}')||'{}'),chk27:JSON.parse(LS.get('chk27','{}')||'{}')};xT.value=JSON.stringify(d,null,1);xT.select();
   (navigator.clipboard?navigator.clipboard.writeText(xT.value):Promise.reject()).then(()=>msg('✓ הועתק ללוח'),()=>{try{document.execCommand('copy');msg('✓ הועתק')}catch(e){msg('סמן והעתק ידנית')}})};
  document.getElementById('xImp').onclick=()=>{let d;try{d=JSON.parse(xT.value)}catch(e){msg('⚠️ JSON לא תקין');return}if(!d||typeof d!=='object'){msg('⚠️ לא תקין');return}
   if(!confirm('הייבוא יחליף את ההתרשמויות, המנהלות והצ׳קליסט בדפדפן הזה. להמשיך?'))return;
-  if(d.notes)['A','B','C'].forEach(o=>{if(typeof d.notes[o]==='string')LS.set(NK(o),d.notes[o])});if(Array.isArray(d.admin)){items=d.admin.filter(x=>x&&typeof x.t==='string');save()}if(d.chk27&&typeof d.chk27==='object')LS.set('chk27',JSON.stringify(d.chk27));
+  if(d.notes)['A','B','C'].forEach(o=>{if(typeof d.notes[o]==='string')LS.set(NK(o),d.notes[o])});if(Array.isArray(d.admin)){items=d.admin.filter(x=>x&&typeof x.t==='string');save()}if(d.chk27vt&&typeof d.chk27vt==='object')LS.set('chk27vt',JSON.stringify(d.chk27vt));
   msg('✓ יובא – טוען מחדש');setTimeout(()=>location.reload(),700)}}
 loadNotes();reGrow();
 })();
