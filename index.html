@@ -75,6 +75,18 @@ ul.my li input[type=checkbox]{transform:scale(1.2);flex:0 0 auto}ul.my li .tx{fl
 ul.my li input.ed{flex:1;border:1px solid #c7d2fe;border-radius:8px;padding:5px 8px;font:inherit}
 ul.my li button{border:0;background:none;cursor:pointer;font-size:1rem;padding:2px 6px;border-radius:6px}ul.my li button:hover{background:#eef2ff}
 #xio textarea{width:100%;min-height:90px;border:1px solid #c7d2fe;border-radius:10px;padding:8px;font-family:monospace;font-size:.8rem;direction:ltr}
+.k2{font-size:1.2rem;font-weight:700;color:var(--mut)}
+.fin-kpi .card{border-top:6px solid #16a34a}.fin-kpi .card:nth-child(2){border-top-color:var(--pri)}.fin-kpi .card:nth-child(3){border-top-color:#0f766e}
+.fin-tog{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8px}.fin-tog button{border:1px solid #99f6e4;background:#fff;color:#0f766e;border-radius:99px;padding:5px 12px;font-weight:600;cursor:pointer;font-size:.85rem}
+.fin-tog button.on{background:#0f766e;color:#fff}
+#money[data-skip="vt"] .sk-v3,#money[data-skip="v3"] .sk-vt{display:none}
+table.fin td.num,table.fin th.num{white-space:nowrap}td.num{font-variant-numeric:tabular-nums}
+table.fin tr.grp td{background:#f1f5f9;font-weight:800}
+table.fin tr.sum td{font-weight:800;background:#f8faff;border-top:2px solid #c7d2fe}
+table.fin tr.fsub td{color:var(--mut);font-size:.88rem;border-bottom-style:dashed}
+table.fin td:first-child{font-weight:600}
+@media(max-width:600px){table.fin td,table.fin th{padding:6px 4px;font-size:.84rem}table.fin td:nth-child(2){font-size:.8rem}}
+.fin-ov .k{font-size:1.45rem}
 </style></head><body>
 <header><h1>🏔️ סקי 2027 · משפחת רוזנר</h1><p>🏂 ואל טורנס, צרפת · <bdi dir="ltr">Mountain Hideaway</bdi><br>ה׳ 4.2 – ו׳ 12.2.2027 · 8 לילות</p>
 <div class="chips"><span class="chip">📅 ה׳ 4.2 – ו׳ 12.2.2027 · 8 לילות</span><span class="chip">🏠 4–7.2 אצל אח של אילון בצרפת · ⛷️ 7–12.2 סקי בוואל טורנס (5 לילות)</span><span class="chip">👨‍👩‍👦 5 נפשות · 4 גולשים</span><span class="chip">✈️ <bdi dir="ltr">LY345 / LY346</bdi> · ז׳נבה</span><span class="chip">⏳ ליציאה (4.2): <span id="cd"></span></span></div></header>
@@ -82,6 +94,12 @@ ul.my li button{border:0;background:none;cursor:pointer;font-size:1rem;padding:2
 <!-- ============ OVERVIEW ============ -->
 <section class="top" id="ov" data-t="🏠 סקירה">
 <div class="card ok" style="margin-bottom:14px">✅ <b>החופשה סגורה: ואל טורנס.</b> החלופות באיטליה (קמפיליו וצ׳רביניה) בוטלו ב-23.12.2026. יציאה ה׳ 4.2.2027, חזרה ו׳ 12.2.2027.</div>
+<div class="card fin-ov" style="margin-bottom:14px"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h3 style="margin:0">💰 סיכום כספי של הנסיעה</h3><a class="btn" style="margin:0" href="#money" onclick="go('money');return false">לסיכום המלא ←</a></div>
+<div class="grid" style="margin-top:10px">
+<div><div class="mut">✅ שולם עד כה</div><div class="k">€1,098.36</div><div class="mut">₪3,879.62</div></div>
+<div><div class="mut">📌 הוזמן (שולם + מתוכנן לחיוב)</div><div class="k">€5,057.68</div><div class="mut">₪17,864.73</div></div>
+<div><div class="mut">🧮 משוער כולל סקיפס וציוד (חניה €0)</div><div class="k" style="direction:ltr;text-align:right">€6,634.83 – €6,790.83</div><div class="mut"><bdi dir="ltr">₪23,435.53 – ₪23,986.56</bdi> · ואל טורנס / 3 Vallées</div></div>
+</div></div>
 <div class="grid">
 <div class="card"><h3>✈️ טיסות אל על · ZL8DSV</h3><b>הלוך:</b> ה׳ 4.2.2027 · <bdi dir="ltr">LY345 · TLV 05:15 → GVA 08:50</bdi><br><b>חזור:</b> ו׳ 12.2.2027 · <bdi dir="ltr">LY346 · GVA 09:55 → TLV 15:00</bdi><br><span class="mut">שעות מקומיות</span><br>4 נוסעים: בר, אילון, יהלי ועומרי <span class="mut">(שרון, אשתו של אילון, אולי תצטרף ברגע האחרון)</span><br><button class="btn" onclick="go('fly')">לטיסות ←</button></div>
 <div class="card"><h3>🚗 רכב · Sixt ז׳נבה</h3><bdi dir="ltr">Booking.com Cars</bdi> <b>710416950</b> · אסמכתת Sixt <b>9742378787</b><br><bdi dir="ltr">Peugeot 3008</bdi> או דומה · אוטומט · כולל שרשראות שלג ו-<bdi dir="ltr">Booking Full Protection</bdi><br>נמל התעופה של ז׳נבה, הצד הצרפתי (<bdi dir="ltr">GGV</bdi>)<br>איסוף: ה׳ 4.2 10:00 · החזרה: ו׳ 12.2 07:00<br><b>₪2,057</b> שולם (<bdi dir="ltr">Mastercard ••8135</bdi>)<br><span class="mut">ביטול חינם עד ג׳ 2.2.2027 10:00 שעון ז׳נבה (11:00 שעון ישראל)</span><br><button class="btn" onclick="go('car')">לרכב ולוגיסטיקה ←</button></div>
@@ -229,6 +247,68 @@ ul.my li button{border:0;background:none;cursor:pointer;font-size:1rem;padding:2
 </div>
 </section>
 
+<!-- ============ FINANCIAL SUMMARY ============ -->
+<section class="top" id="money" data-t="💰 סיכום כספי" data-skip="vt">
+<h2>💰 סיכום כספי של הנסיעה</h2>
+<p class="mut" style="margin-top:-6px">המרות לפי השער היציג של בנק ישראל: <b>1€ = 3.5322 ₪</b>, נכון ל-23.12.2026 (השער האחרון שפורסם). סכומים ששולמו ב-₪ מוצגים כפי ששולמו.</p>
+<div class="grid fin-kpi">
+<div class="card"><h3>✅ שולם עד כה</h3><div class="k">€1,098.36</div><div class="k2">₪3,879.62</div><p class="mut">רכב Sixt ₪2,057 + שיעורי ESF €516. טיסות אל על – כרטיסי הטבת עובד, הסכום לא נמסר.</p></div>
+<div class="card"><h3>📌 הוזמן: שולם + מתוכנן לחיוב</h3><div class="k">€5,057.68</div><div class="k2">₪17,864.73</div><p class="mut">שולם עד כה + דירה Mountain Hideaway €3,959.32 (חיוב אוטומטי צפוי ~29.1.2027).</p></div>
+<div class="card opt c"><h3>🧮 משוער כולל סקיפס, ציוד וחניה</h3>
+<div class="fin-tog" role="group" aria-label="בחירת סקיפס"><button type="button" class="on" data-skip="vt" onclick="finSkip('vt')">סקיפס ואל טורנס</button><button type="button" data-skip="v3" onclick="finSkip('v3')">סקיפס 3 Vallées</button></div>
+<div class="k"><span class="sk-vt">€6,634.83</span><span class="sk-v3">€6,790.83</span></div>
+<div class="k2"><span class="sk-vt">₪23,435.53</span><span class="sk-v3">₪23,986.56</span></div>
+<p class="mut">עם חניה כלולה בדירה (€0) · <span class="sk-vt">סקיפס ואל טורנס ~€1,069.60</span><span class="sk-v3">סקיפס 3 Vallées ~€1,225.60</span> + ציוד ~€507.55.<br>עם חניון מקורה ~€100: <span class="sk-vt"><b>€6,734.83</b> (₪23,788.75)</span><span class="sk-v3"><b>€6,890.83</b> (₪24,339.78)</span></p></div>
+</div>
+
+<h2 style="margin-top:22px">🧾 פירוט</h2>
+<div class="card tw"><table class="fin">
+<tr><th>פריט</th><th>פרטים</th><th class="num">€</th><th class="num">₪</th></tr>
+<tr class="grp"><td colspan="4">✅ שולם בפועל</td></tr>
+<tr><td>🚗 רכב Sixt בז׳נבה</td><td><bdi dir="ltr">710416950</bdi> · שולם 6.12.2026 (<bdi dir="ltr">Mastercard ••8135</bdi>)</td><td class="num">€582.36</td><td class="num"><b>₪2,057</b></td></tr>
+<tr><td>🏂 שיעורי סנובורד פרטיים · ESF Val Thorens</td><td><bdi dir="ltr">#1387813</bdi> · עמרי ובר · שולם 7.12.2026</td><td class="num"><b>€516</b></td><td class="num">₪1,822.62</td></tr>
+<tr><td>✈️ טיסות אל על · 4 נוסעים</td><td><bdi dir="ltr">ZL8DSV</bdi> · כרטיסי הטבת עובד (מקום בטוח) · סכום/מיסים לא נמסרו</td><td class="num mut">לא נספר</td><td class="num mut">לא נספר</td></tr>
+<tr class="sum"><td colspan="2">סה״כ שולם עד כה</td><td class="num">€1,098.36</td><td class="num">₪3,879.62</td></tr>
+<tr class="grp"><td colspan="4">📌 הוזמן – מתוכנן לחיוב</td></tr>
+<tr><td>🏔️ דירה Mountain Hideaway · ואל טורנס</td><td><bdi dir="ltr">6594931305</bdi> · 7–12.2.2027 · 5 לילות · חיוב אוטומטי צפוי ~29.1.2027</td><td class="num"><b>€3,959.32</b></td><td class="num">₪13,985.11</td></tr>
+<tr class="fsub"><td></td><td>↳ לינה</td><td class="num">€3,566.80</td><td class="num"></td></tr>
+<tr class="fsub"><td></td><td>↳ מס עירוני</td><td class="num">€80.85</td><td class="num"></td></tr>
+<tr class="fsub"><td></td><td>↳ ניקיון</td><td class="num">€169.00</td><td class="num"></td></tr>
+<tr class="fsub"><td></td><td>↳ דמי שירות</td><td class="num">€142.67</td><td class="num"></td></tr>
+<tr class="sum"><td colspan="2">סה״כ הוזמן (שולם + מתוכנן לחיוב)</td><td class="num">€5,057.68</td><td class="num">₪17,864.73</td></tr>
+<tr class="grp"><td colspan="4">🧮 הערכות – טרם הוזמן</td></tr>
+<tr class="sk-vt"><td>🎟️ סקיפס 4 ימים · 4 גולשים · ואל טורנס</td><td>Val Thorens–Orelle · הערכה לפי המחירון באתר</td><td class="num">~€1,069.60</td><td class="num">~₪3,778.04</td></tr>
+<tr class="sk-v3"><td>🎟️ סקיפס 4 ימים · 4 גולשים · 3 Vallées</td><td>הערכה לפי המחירון באתר</td><td class="num">~€1,225.60</td><td class="num">~₪4,329.06</td></tr>
+<tr><td>🎿 השכרת ציוד 4 ימים · 4 גולשים</td><td>Skiset, חבילה בינונית כולל קסדות · הערכה</td><td class="num">~€507.55</td><td class="num">~₪1,792.77</td></tr>
+<tr><td>🅿️ חניה בואל טורנס</td><td>€0 אם כלולה בדירה (נשלחה שאלה למארח), או ~€100 לחניון מקורה · לא נכלל בסכומים למטה</td><td class="num">€0 – ~€100</td><td class="num">₪0 – ~₪353.22</td></tr>
+<tr class="sum sk-vt"><td colspan="2">סה״כ משוער (סקיפס ואל טורנס, חניה €0)</td><td class="num">€6,634.83</td><td class="num">₪23,435.53</td></tr>
+<tr class="sum sk-v3"><td colspan="2">סה״כ משוער (סקיפס 3 Vallées, חניה €0)</td><td class="num">€6,790.83</td><td class="num">₪23,986.56</td></tr>
+<tr class="fsub sk-vt"><td colspan="2">עם חניון מקורה ~€100</td><td class="num">€6,734.83</td><td class="num">₪23,788.75</td></tr>
+<tr class="fsub sk-v3"><td colspan="2">עם חניון מקורה ~€100</td><td class="num">€6,890.83</td><td class="num">₪24,339.78</td></tr>
+</table>
+<p class="mut">לא כלול בסיכום: אוכל ומסעדות, דלק ואגרות כביש, וכרטיס טיסה לשרון (אשתו של אילון) אם תצטרף ברגע האחרון. פיקדונות והחזרים מהזמנות שבוטלו אינם חלק מעלות הנסיעה.</p></div>
+
+<div class="grid" style="margin-top:14px">
+<div class="card"><h3>🔒 פיקדונות מוחזרים</h3>
+<table>
+<tr><td>🏔️ דירה Mountain Hideaway</td><td class="num"><b>€400</b></td></tr>
+<tr><td colspan="2" class="mut" style="border-bottom:1px solid #e5e9f2">בהגעה, מוחזר עד 7 ימים מהצ׳ק-אאוט</td></tr>
+<tr><td>🚗 רכב Sixt בז׳נבה</td><td class="num"><b>€300</b></td></tr>
+<tr><td colspan="2" class="mut">מסגרת פיקדון באיסוף</td></tr>
+<tr class="sum"><td>סה״כ מסגרות פיקדון</td><td class="num">€700</td></tr>
+</table>
+<p class="mut">פיקדונות מוחזרים – לא נכללים בעלות הנסיעה.</p></div>
+<div class="card"><h3>↩️ החזרים מהזמנות שבוטלו</h3>
+<table>
+<tr><td>🚗 Enterprise ז׳נבה · <bdi dir="ltr">791213871</bdi><br><span class="mut">בוטל 6.12.2026</span></td><td class="num">החזר <b>€436.79</b></td></tr>
+<tr><td>🚗 Italy Car Rent מילאנו · <bdi dir="ltr">750909865</bdi><br><span class="mut">בוטל 23.12.2026</span></td><td class="num">החזר <b>$155.32</b><br><span class="mut">תוך עד 7 ימי עסקים</span></td></tr>
+<tr><td>🏨 Hotel Fortini · <bdi dir="ltr">6480885121</bdi><br><span class="mut">בוטל 23.12.2026</span></td><td class="num">€0 דמי ביטול<br><span class="mut">אם חויבה מקדמה €5.33 – החזר תוך 7–12 ימים</span></td></tr>
+<tr><td>🏠 HelloCHALET צ׳רביניה · <bdi dir="ltr">6969036688</bdi><br><span class="mut">בוטל 23.12.2026</span></td><td class="num">€0 דמי ביטול</td></tr>
+</table>
+<p class="mut">למעקב בלבד – לא חלק מעלות הנסיעה.</p></div>
+</div>
+</section>
+
 <!-- ============ CAR & LOGISTICS ============ -->
 <section class="top" id="car" data-t="🚗 רכב ולוגיסטיקה">
 <div class="card ok"><h3>🔑 השכרה · Sixt · מאושר</h3><bdi dir="ltr">Booking.com Cars</bdi> · הזמנה <b>710416950</b> · אסמכתת Sixt <b>9742378787</b><br><b><bdi dir="ltr">Peugeot 3008</bdi></b> או דומה · אוטומט · <b>כולל שרשראות שלג</b> ו-<bdi dir="ltr">Booking Full Protection</bdi><br>📍 איסוף: ה׳ 4.2.2027 10:00 · החזרה: ו׳ 12.2.2027 07:00 – נמל התעופה של ז׳נבה, <b>הצד הצרפתי (<bdi dir="ltr">Secteur France</bdi> / <bdi dir="ltr">GGV</bdi>)</b><br>💶 <b>₪2,057</b> שולם (<bdi dir="ltr">Mastercard ••8135</bdi>)<br>💳 פיקדון €300 (תפיסת מסגרת) באיסוף<br>✅ <b>ביטול חינם עד ג׳ 2.2.2027 10:00</b> שעון ז׳נבה (= 11:00 שעון ישראל)<br>🪪 להביא: רישיון נהיגה, דרכון, כרטיס אשראי על שם הנהג. לבדוק אם צריך רישיון נהיגה בינלאומי.<div class="src">אישור הזמנה <bdi dir="ltr">Booking.com Cars</bdi> 710416950</div></div>
@@ -333,5 +413,8 @@ if(xT){document.getElementById('xExp').onclick=()=>{const d={v:1,exported:new Da
   msg('✓ יובא – טוען מחדש');setTimeout(()=>location.reload(),700)}}
 loadNotes();reGrow();
 })();
+</script>
+<script>
+function finSkip(k){const s=document.getElementById('money');s.dataset.skip=k;s.querySelectorAll('.fin-tog button').forEach(b=>b.classList.toggle('on',b.dataset.skip==k))}
 </script>
 </body></html>
