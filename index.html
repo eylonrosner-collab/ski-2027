@@ -87,35 +87,40 @@ table.fin tr.fsub td{color:var(--mut);font-size:.88rem;border-bottom-style:dashe
 table.fin td:first-child{font-weight:600}
 @media(max-width:600px){table.fin td,table.fin th{padding:6px 4px;font-size:.84rem}table.fin td:nth-child(2){font-size:.8rem}}
 .fin-ov .k{font-size:1.45rem}
+.cmp-cards .pp{font-size:1.55rem;font-weight:800;color:var(--pri);margin-top:6px}.cmp-cards .opt.c .pp{color:#0f766e}.cmp-cards .pp small{font-size:.8rem;font-weight:600;color:var(--mut)}
+table.cmp4{min-width:980px}table.cmp4 th{background:#f1f5f9}table.cmp4 th.ours{background:#ccfbf1;color:#0f766e}
+table.cmp4 td:first-child{white-space:normal;min-width:120px}
+table.cmp4 tr.hl td{background:#fffbeb;font-size:1.02rem}table.cmp4 tr.hl td b{font-size:1.2rem}
+.rng{display:inline-block;white-space:nowrap}
 </style></head><body>
 <header><h1>🏔️ סקי 2027 · משפחת רוזנר</h1><p>🏂 ואל טורנס, צרפת · <bdi dir="ltr">Mountain Hideaway</bdi><br>ה׳ 4.2 – ו׳ 12.2.2027 · 8 לילות</p>
-<div class="chips"><span class="chip">📅 ה׳ 4.2 – ו׳ 12.2.2027 · 8 לילות</span><span class="chip">🏠 4–7.2 אצל אח של אילון בצרפת · ⛷️ 7–12.2 סקי בוואל טורנס (5 לילות)</span><span class="chip">👨‍👩‍👦 5 נפשות · 4 גולשים</span><span class="chip">✈️ <bdi dir="ltr">LY345 / LY346</bdi> · ז׳נבה</span><span class="chip">⏳ ליציאה (4.2): <span id="cd"></span></span></div></header>
+<div class="chips"><span class="chip">📅 ה׳ 4.2 – ו׳ 12.2.2027 · 8 לילות</span><span class="chip">🏠 4–7.2 אצל אח של אילון בצרפת · ⛷️ 7–12.2 סקי בוואל טורנס (5 לילות)</span><span class="chip">👨‍👩‍👦 3 נוסעים · 3 גולשים: אילון, עומרי ובר</span><span class="chip">✈️ <bdi dir="ltr">LY345 / LY346</bdi> · ז׳נבה</span><span class="chip">⏳ ליציאה (4.2): <span id="cd"></span></span></div></header>
 <nav id="tabs"></nav><main>
 <!-- ============ OVERVIEW ============ -->
 <section class="top" id="ov" data-t="🏠 סקירה">
 <div class="card ok" style="margin-bottom:14px">✅ <b>החופשה סגורה: ואל טורנס.</b> החלופות באיטליה (קמפיליו וצ׳רביניה) בוטלו ב-23.12.2026. יציאה ה׳ 4.2.2027, חזרה ו׳ 12.2.2027.</div>
-<div class="card fin-ov" style="margin-bottom:14px"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h3 style="margin:0">💰 סיכום כספי של הנסיעה</h3><a class="btn" style="margin:0" href="#money" onclick="go('money');return false">לסיכום המלא ←</a></div>
+<div class="card fin-ov" style="margin-bottom:14px"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h3 style="margin:0">💰 סיכום כספי של הנסיעה</h3><span style="display:flex;gap:6px;flex-wrap:wrap"><a class="btn" style="margin:0" href="#money" onclick="go('money');return false">לסיכום המלא ←</a><a class="btn" style="margin:0;background:#0f766e" href="#cmp" onclick="go('cmp');return false">⚖️ השוואה לסקידיל ←</a></span></div>
 <div class="grid" style="margin-top:10px">
 <div><div class="mut">✅ שולם עד כה</div><div class="k">€1,098.36</div><div class="mut">₪3,879.62</div></div>
 <div><div class="mut">📌 הוזמן (שולם + מתוכנן לחיוב)</div><div class="k">€5,057.68</div><div class="mut">₪17,864.73</div></div>
-<div><div class="mut">🧮 משוער כולל סקיפס וציוד (חניה €0)</div><div class="k" style="direction:ltr;text-align:right">€6,634.83 – €6,790.83</div><div class="mut"><bdi dir="ltr">₪23,435.53 – ₪23,986.56</bdi> · ואל טורנס / 3 Vallées</div></div>
+<div><div class="mut">🧮 משוער כולל סקיפס וציוד (חניה €0)</div><div class="k" style="direction:ltr;text-align:right">€6,188.03 – €6,301.23</div><div class="mut">מ-<bdi dir="ltr">₪21,857.35</bdi> עד <bdi dir="ltr">₪22,257.19</bdi> · ואל טורנס / 3 Vallées · 3 נוסעים</div><div class="mut">לאדם: ואל טורנס <bdi dir="ltr">€2,062.68</bdi> (<bdi dir="ltr">₪7,285.78</bdi>) · <bdi dir="ltr">3 Vallées</bdi> <bdi dir="ltr">€2,100.41</bdi> (<bdi dir="ltr">₪7,419.06</bdi>)</div></div>
 </div></div>
 <div class="grid">
-<div class="card"><h3>✈️ טיסות אל על · ZL8DSV</h3><b>הלוך:</b> ה׳ 4.2.2027 · <bdi dir="ltr">LY345 · TLV 05:15 → GVA 08:50</bdi><br><b>חזור:</b> ו׳ 12.2.2027 · <bdi dir="ltr">LY346 · GVA 09:55 → TLV 15:00</bdi><br><span class="mut">שעות מקומיות</span><br>4 נוסעים: בר, אילון, יהלי ועומרי <span class="mut">(שרון, אשתו של אילון, אולי תצטרף ברגע האחרון)</span><br><button class="btn" onclick="go('fly')">לטיסות ←</button></div>
+<div class="card"><h3>✈️ טיסות אל על · ZL8DSV</h3><b>הלוך:</b> ה׳ 4.2.2027 · <bdi dir="ltr">LY345 · TLV 05:15 → GVA 08:50</bdi><br><b>חזור:</b> ו׳ 12.2.2027 · <bdi dir="ltr">LY346 · GVA 09:55 → TLV 15:00</bdi><br><span class="mut">שעות מקומיות</span><br>3 נוסעים: אילון, עומרי ובר<br><span class="mut">יהלי כבר לא מצטרף – לבטל את כרטיס ההטבה שלו בפורטל אל על, תחת "כרטיסי טיסה", עד 28.1.2027 (7 ימים לפני היציאה), כדי שההטבה תוחזר תוך שעתיים.</span><br><button class="btn" onclick="go('fly')">לטיסות ←</button></div>
 <div class="card"><h3>🚗 רכב · Sixt ז׳נבה</h3><bdi dir="ltr">Booking.com Cars</bdi> <b>710416950</b> · אסמכתת Sixt <b>9742378787</b><br><bdi dir="ltr">Peugeot 3008</bdi> או דומה · אוטומט · כולל שרשראות שלג ו-<bdi dir="ltr">Booking Full Protection</bdi><br>נמל התעופה של ז׳נבה, הצד הצרפתי (<bdi dir="ltr">GGV</bdi>)<br>איסוף: ה׳ 4.2 10:00 · החזרה: ו׳ 12.2 07:00<br><b>₪2,057</b> שולם (<bdi dir="ltr">Mastercard ••8135</bdi>)<br><span class="mut">ביטול חינם עד ג׳ 2.2.2027 10:00 שעון ז׳נבה (11:00 שעון ישראל)</span><br><button class="btn" onclick="go('car')">לרכב ולוגיסטיקה ←</button></div>
 <div class="card"><h3>🏡 4–7.2 · 3 לילות</h3>אצל <b>אח של אילון בצרפת</b><br><span class="mut">בלי הזמנת מלון</span></div>
-<div class="card opt c"><h3>🏔️ 7–12.2 · 5 לילות · Mountain Hideaway</h3>דירה שלמה · 2 חדרי שינה · מטבח · ללא ארוחות · ski-in/ski-out<br><bdi dir="ltr">Rue du Soleil</bdi>, Val Thorens<br>3 מבוגרים + 2 ילדים (15, 12)<br>סה״כ <b>€3,959.32</b> · אישור Booking <b>6594931305</b><br><span class="mut">חיוב אוטומטי ~29.1 · ביטול חינם עד ש׳ 30.1.2027 23:59 · פיקדון נזקים €400 בהגעה</span><br><button class="btn" onclick="go('optC')">לפרטי הדירה ←</button></div>
+<div class="card opt c"><h3>🏔️ 7–12.2 · 5 לילות · Mountain Hideaway</h3>דירה שלמה · 2 חדרי שינה · מטבח · ללא ארוחות · ski-in/ski-out<br><bdi dir="ltr">Rue du Soleil</bdi>, Val Thorens<br>הוזמן עבור 3 מבוגרים + 2 ילדים · עכשיו 3 נוסעים: אילון, עומרי ובר<br>סה״כ <b>€3,959.32</b> · אישור Booking <b>6594931305</b><br><span class="mut">חיוב אוטומטי ~29.1 · ביטול חינם עד ש׳ 30.1.2027 23:59 · פיקדון נזקים €400 בהגעה</span><br><button class="btn" onclick="go('optC')">לפרטי הדירה ←</button></div>
 <div class="card"><h3>🏂 שיעורי סנובורד · ESF</h3><bdi dir="ltr">ESF Val Thorens</bdi> · בקשה <b>1387813</b><br>פרטיים, שעתיים, עמרי ובר יחד<br>ב׳–ד׳ 8–10.2.2027 · 11:45–13:45<br>מפגש: גן <bdi dir="ltr">Jardin Montana</bdi><br>שולם <b>€516</b> (7.12.2026)<br><span class="mut">החזר מלא בביטול עד 6.2.2027 11:45 שעון צרפת (12:45 שעון ישראל)</span></div>
-<div class="card"><h3>👨‍👩‍👦 ההרכב</h3><b>5 נפשות:</b> 3 מבוגרים + 2 ילדים (15, 12)<br><b>4 גולשים:</b> 2 מבוגרים + 2 ילדים (15, 12)<br><span class="mut">טיסות: 4 נוסעים – בר, אילון, יהלי ועומרי (שרון, אשתו של אילון, אולי תצטרף ברגע האחרון)</span></div>
+<div class="card"><h3>👨‍👩‍👦 ההרכב</h3><b>3 נוסעים:</b> אילון (50, מבוגר), עומרי (15, ילד) ובר (12, ילד)<br><b>3 גולשים:</b> מבוגר אחד + 2 ילדים<br><span class="mut">יהלי ושרון לא מצטרפים.</span></div>
 </div>
 
 <h2 style="margin-top:22px">📋 כל ההזמנות</h2>
 <div class="card tw"><table>
 <tr><th>מה</th><th>אישור</th><th>תאריכים</th><th>סכום</th><th>ביטול חינם עד</th><th>סטטוס</th></tr>
-<tr><td>✈️ טיסות אל על LY345/LY346 · ת״א ↔ ז׳נבה · בר, אילון, יהלי ועומרי</td><td>ZL8DSV</td><td>ה׳ 4.2.2027 → ו׳ 12.2.2027</td><td>כרטיסי הטבה (מקום בטוח)</td><td>עד 28.1.2027 (7 ימים לפני, עצמאית בפורטל)</td><td><span class="pill s">מאושר</span></td></tr>
+<tr><td>✈️ טיסות אל על LY345/LY346 · ת״א ↔ ז׳נבה · אילון, עומרי ובר</td><td>ZL8DSV</td><td>ה׳ 4.2.2027 → ו׳ 12.2.2027</td><td>כרטיסי הטבה (מקום בטוח)</td><td>עד 28.1.2027 (7 ימים לפני, עצמאית בפורטל)</td><td><span class="pill s">מאושר</span></td></tr>
 <tr><td>🚗 רכב Sixt · Peugeot 3008 או דומה · ז׳נבה GGV</td><td>710416950<br><span class="mut">Sixt 9742378787</span></td><td>4.2 10:00 – 12.2 07:00</td><td>₪2,057 (שולם)</td><td>2.2.2027 10:00 שעון ז׳נבה</td><td><span class="pill s">פעיל · שולם</span></td></tr>
 <tr><td>🏡 לינה אצל אח של אילון בצרפת</td><td>—</td><td>4–7.2.2027 · 3 לילות</td><td>—</td><td>—</td><td><span class="pill s">ללא הזמנה</span></td></tr>
-<tr><td>🏔️ Mountain Hideaway · Val Thorens · 3 מבוגרים + 2 ילדים</td><td>6594931305</td><td>7–12.2.2027 · 5 לילות</td><td>€3,959.32 (חיוב ~29.1)</td><td>30.1.2027 23:59</td><td><span class="pill c">פעיל · הוזמן</span></td></tr>
+<tr><td>🏔️ Mountain Hideaway · Val Thorens · הוזמן ל-3 מבוגרים + 2 ילדים</td><td>6594931305</td><td>7–12.2.2027 · 5 לילות</td><td>€3,959.32 (חיוב ~29.1)</td><td>30.1.2027 23:59</td><td><span class="pill c">פעיל · הוזמן</span></td></tr>
 <tr><td>🏂 שיעורי סנובורד פרטיים · <bdi dir="ltr">ESF Val Thorens</bdi> · עמרי ובר יחד</td><td>1387813</td><td>8–10.2.2027 11:45–13:45</td><td>€516 (שולם 7.12.2026)</td><td>6.2.2027 11:45</td><td><span class="pill c">שולם · הוזמן</span></td></tr>
 <tr class="mut"><td>🏠 HelloCHALET Cervinia</td><td>6969036688</td><td>7–12.2.2027</td><td>€3,658</td><td>—</td><td><span class="pill x">בוטל בחינם · 23.12.2026 · ₪0</span></td></tr>
 <tr class="mut"><td>🏨 Hotel Fortini · Madonna di Campiglio</td><td>6480885121</td><td>7–12.2.2027</td><td>€3,784.14</td><td>—</td><td><span class="pill x">בוטל בחינם · 23.12.2026 · ₪0</span></td></tr>
@@ -131,7 +136,7 @@ table.fin td:first-child{font-weight:600}
 
 <h2 style="margin-top:22px">🗓️ לוח זמנים לחופשה</h2>
 <ul class="tl" id="tl">
-<li class="r" data-d="2027-01-28"><b class="d">28.1.2027</b> ✈️ <b>יום אחרון לביטול עצמאי בחינם של טיסות אל על</b> (ZL8DSV) – עד 7 ימים לפני היציאה, בפורטל תחת "כרטיסי טיסה", ההטבה מוחזרת תוך שעתיים; מ-29.1 אין החזר הטבה</li>
+<li class="r" data-d="2027-01-28"><b class="d">28.1.2027</b> ✈️ <b>יום אחרון לביטול עצמאי בחינם של טיסות אל על</b> (ZL8DSV) – עד 7 ימים לפני היציאה, בפורטל תחת "כרטיסי טיסה", ההטבה מוחזרת תוך שעתיים; מ-29.1 אין החזר הטבה · <b>כולל ביטול כרטיס ההטבה של יהלי</b>, שכבר לא מצטרף</li>
 <li data-d="2027-01-29"><b class="d">~29.1.2027</b> 💳 חיוב אוטומטי צפוי של Mountain Hideaway (€3,959.32) – לפי דף הנכס, לאמת</li>
 <li class="r" data-d="2027-01-30"><b class="d">30.1.2027 23:59</b> 🏔️ <b>מועד אחרון לביטול חינם של Mountain Hideaway</b> (6594931305)</li>
 <li class="r" data-d="2027-02-02"><b class="d">2.2.2027 10:00</b> 🚗 <b>מועד אחרון לביטול חינם של רכב Sixt</b> (710416950) – 10:00 שעון ז׳נבה = 11:00 שעון ישראל</li>
@@ -149,7 +154,7 @@ table.fin td:first-child{font-weight:600}
 <!-- ============ FLIGHTS ============ -->
 <section class="top" id="fly" data-t="✈️ טיסות">
 <div class="grid">
-<div class="card"><h3>🧾 ההזמנה · מאושרת</h3>אל על · קוד הזמנה <b>ZL8DSV</b><br>4 נוסעים: בר, אילון, יהלי ועומרי <span class="mut">(שרון, אשתו של אילון, אולי תצטרף ברגע האחרון)</span><br>סוג כרטיס: <b>הטבת כרטיס חינם – מקום בטוח</b><br><span class="mut">✅ ביטול עצמאי בפורטל עם החזר ההטבה עד 28.1.2027 (7 ימים לפני היציאה); מ-29.1 אין החזר הטבה.</span></div>
+<div class="card"><h3>🧾 ההזמנה · מאושרת</h3>אל על · קוד הזמנה <b>ZL8DSV</b><br>3 נוסעים: אילון, עומרי ובר<br><span class="mut">יהלי כבר לא מצטרף – לבטל את כרטיס ההטבה שלו בפורטל אל על, תחת "כרטיסי טיסה", עד 28.1.2027 (7 ימים לפני היציאה), כדי שההטבה תוחזר תוך שעתיים.</span><br>סוג כרטיס: <b>הטבת כרטיס חינם – מקום בטוח</b><br><span class="mut">✅ ביטול עצמאי בפורטל עם החזר ההטבה עד 28.1.2027 (7 ימים לפני היציאה); מ-29.1 אין החזר הטבה.</span></div>
 <div class="card"><h3>🛫 הלוך · <bdi dir="ltr">LY345</bdi> · ה׳ 4.2.2027</h3><div class="fl"><div><div class="t">05:15</div>TLV · נתב״ג</div><div class="ar"></div><div class="mut">4:35 ש׳</div><div class="ar"></div><div><div class="t">08:50</div>GVA · ז׳נבה</div></div><p class="mut">שעות מקומיות (ישראל / ז׳נבה). 🚗 איסוף רכב Sixt בצד הצרפתי (GGV) ב-10:00, ואז נסיעה לאח של אילון בצרפת.</p></div>
 <div class="card"><h3>🛬 חזור · <bdi dir="ltr">LY346</bdi> · ו׳ 12.2.2027</h3><div class="fl"><div><div class="t">09:55</div>GVA · ז׳נבה</div><div class="ar"></div><div class="mut">4:05 ש׳</div><div class="ar"></div><div><div class="t">15:00</div>TLV · נתב״ג</div></div><p class="mut">שעות מקומיות. 🚗 רכב Sixt מוחזר ב-GGV ב-12.2 ב-07:00 – כמעט 3 שעות לפני הטיסה.</p></div>
 </div>
@@ -170,12 +175,12 @@ table.fin td:first-child{font-weight:600}
 <div class="subnav"></div>
 <div class="sub" id="c-ov" data-t="סקירה">
 <div class="card ok" style="margin-bottom:14px">✅ <b>הוזמן:</b> Mountain Hideaway with Ski-In and Ski Out, Val Thorens · אישור <b>6594931305</b>. סקיפס 3 Vallées תקף בכל שלושת הכפרים.</div>
-<div class="card" style="margin-bottom:14px">👨‍👩‍👦 <b>5 נפשות</b> – 3 מבוגרים + 2 ילדים (15, 12), כפי שרשום בהזמנה. <b>4 גולשים:</b> 2 מבוגרים + 2 ילדים (15, 12).</div>
+<div class="card" style="margin-bottom:14px">👨‍👩‍👦 <b>3 נוסעים:</b> אילון (50, מבוגר), עומרי (15, ילד) ובר (12, ילד) · <b>3 גולשים</b>. <span class="mut">הדירה הוזמנה עבור 3 מבוגרים + 2 ילדים.</span></div>
 <div class="card" style="margin-bottom:14px">🗓️ <b>4–7.2:</b> 3 לילות אצל אח של אילון בצרפת · <b>7–12.2:</b> 5 לילות בוואל טורנס. ⚠️ 7–12.2.2027 הוא השבוע הראשון של חופשת החורף בפריז (Zone C, 6–22.2) – צפוי עומס.</div>
 <div class="grid">
 <div class="card"><div class="k" style="color:#0f766e">2,300 מ׳</div>הכפר הגבוה באירופה · שלג מהטובים באלפים<div class="src"><a href="https://ski.valthorens.com/en/6-days-3-valley-pass/" target="_blank">ski.valthorens.com</a></div></div>
 <div class="card"><div class="k" style="color:#0f766e">600 ק״מ</div>3 Vallées · 328 מסלולים · 162 מעליות · 50% ירוקים/כחולים<div class="src"><a href="https://ski.valthorens.com/en/6-days-3-valley-pass/" target="_blank">ski.valthorens.com</a></div></div>
-<div class="card"><h3>✈️ טיסות · מאושר</h3>אל על <b>ZL8DSV</b> · בר, אילון, יהלי ועומרי<br><b>הלוך:</b> ה׳ 4.2 · <bdi dir="ltr">LY345 · TLV 05:15 → GVA 08:50</bdi><br><b>חזור:</b> ו׳ 12.2 · <bdi dir="ltr">LY346 · GVA 09:55 → TLV 15:00</bdi><br><span class="mut">שעות מקומיות.</span></div>
+<div class="card"><h3>✈️ טיסות · מאושר</h3>אל על <b>ZL8DSV</b> · אילון, עומרי ובר<br><b>הלוך:</b> ה׳ 4.2 · <bdi dir="ltr">LY345 · TLV 05:15 → GVA 08:50</bdi><br><b>חזור:</b> ו׳ 12.2 · <bdi dir="ltr">LY346 · GVA 09:55 → TLV 15:00</bdi><br><span class="mut">שעות מקומיות.</span></div>
 <div class="card"><h3>🏂 שיעורי סנובורד · הוזמן</h3><b><bdi dir="ltr">ESF Val Thorens</bdi></b> · בקשה <b>1387813</b><br>פרטי, שעתיים, עמרי ובר יחד<br>ב׳–ד׳ 8–10.2.2027 · 11:45–13:45<br>מפגש: גן <bdi dir="ltr">Jardin Montana</bdi><br>שולם <b>€516</b> (7.12.2026) · ביטול חינם עד <b>6.2.2027 11:45</b></div>
 <div class="card"><h3>👍 / 👎</h3><b>בעד:</b> הכפר הגבוה באירופה, השלג הטוב ביותר, 600 ק״מ, הרבה מקומות ski-in/out.<br><b>נגד:</b> עומס חופשות, הרכב חונה כל השבוע, יציאה מוקדמת ביום החזרה.</div>
 </div>
@@ -187,7 +192,7 @@ table.fin td:first-child{font-weight:600}
 <div class="card"><h3>🏔️ Mountain Hideaway with Ski-In and Ski Out</h3>Rue du Soleil 382, 73440 Val Thorens<br>☎ <a href="tel:+33665193718"><bdi dir="ltr">+33 6 65 19 37 18</bdi></a><br>אישור Booking: <b>6594931305</b><br><a href="https://www.booking.com/hotel/fr/mountain-hideaway-with-ski-in-and-ski-out.html" target="_blank">דף הנכס ב-Booking</a> · <a href="https://www.google.com/maps/search/?api=1&query=Rue+du+Soleil+382+73440+Val+Thorens" target="_blank">מפה</a></div>
 <div class="card"><h3>🏠 הדירה</h3>דירה שלמה · מטבח · מרפסת · נוף להרים<br>2 חדרי שינה (לפי הדף): טווין + זוגית, זוגית<br>ski-in/ski-out · ללא ארוחות<br><span class="mut">ציון 10 (2 ביקורות) · 42 מ״ר (לפי החיפוש)</span></div>
 <div class="card"><h3>🕓 צ׳ק-אין / צ׳ק-אאוט</h3>צ׳ק-אין: א׳ 7.2.2027 <b>מ-16:00</b><br>צ׳ק-אאוט: ו׳ 12.2.2027 <b>עד 10:00</b><br>כניסה עם קוד דלת – ההוראות נשלחות בהגעה</div>
-<div class="card ok"><h3>👨‍👩‍👦 אורחים</h3>3 מבוגרים + 2 ילדים (15, 12) – <b>תואם להזמנה</b><br>גולשים: 2 מבוגרים + 2 ילדים</div>
+<div class="card ok"><h3>👨‍👩‍👦 אורחים</h3>הוזמן עבור 3 מבוגרים + 2 ילדים (15, 12)<br>עכשיו: <b>3 אורחים</b> – אילון (50), עומרי (15) ובר (12)<br>גולשים: מבוגר אחד + 2 ילדים</div>
 </div>
 <h2 style="margin-top:20px">🗓️ ציר זמן – מועדי ביטול ונסיעה</h2>
 <div class="card"><div class="tlx" id="tl-c"></div></div>
@@ -198,29 +203,29 @@ table.fin td:first-child{font-weight:600}
 <tr><td>ניקיון</td><td>€169.00</td></tr>
 <tr><td>מס עיר</td><td>€80.85</td></tr>
 <tr><th>סה״כ</th><th>€3,959.32</th></tr>
-</table><p class="mut">~€792 ללילה · ~€792 לאדם (5 נפשות: €3,959.32 / 5 = €791.86).</p></div>
+</table><p class="mut">~€792 ללילה · ~€1,319.77 לאדם (3 נוסעים: €3,959.32 / 3).</p></div>
 <div class="card"><h3>💳 תשלום וביטול</h3>• Booking מחייב את הכרטיס אוטומטית – לפי דף הנכס אין תשלום עד <b>~29.1.2027</b> (לאמת)<br>• <b>ביטול חינם עד 30.1.2027 23:59</b><br>• מ-31.1.2027 00:00 – דמי ביטול = המחיר המלא<br>• פיקדון נזקים <b>€400</b> בכרטיס בהגעה, מוחזר תוך 7 ימים</div></div>
 </div>
 
 <div class="sub" id="c-ski" data-t="סקיפס וציוד">
-<h2>🎟️ סקיפס 2026/27 · עונה גבוהה · 4 גולשים (2 מבוגרים + 2 ילדים)</h2>
+<h2>🎟️ סקיפס 2026/27 · עונה גבוהה · 3 גולשים (מבוגר + 2 ילדים)</h2>
 <div class="card ok" style="margin-bottom:10px">קטגוריות: <b>מבוגר 18–74</b> · <b>ילד 5–17</b>. שני הילדים (15 ו-12) נכנסים ל<b>קטגוריית ילד</b>. פס 3 Vallées תקף גם במריבל ובקורשבל; פס Val Thorens–Orelle רק בוואל טורנס/אורל. ימי סקי: 8–11.2 (4 ימים); 7.2 ו-12.2 ימי נסיעה.</div>
-<div class="card tw"><table><tr><th>פס</th><th>מבוגר 18–74</th><th>ילד 5–17</th><th>סה״כ ל-4 (2+2)</th></tr>
-<tr><td>3 Vallées · 4 ימים</td><td>€336.80</td><td>€276</td><td><b>€1,225.60</b></td></tr>
-<tr><td>Val Thorens–Orelle · 4 ימים</td><td>€294</td><td>€240.80</td><td><b>€1,069.60</b></td></tr>
-<tr><td>3 Vallées · 5 ימים</td><td>€421</td><td>€345</td><td><b>€1,532</b></td></tr>
-<tr><td>Val Thorens–Orelle · 5 ימים</td><td>€367.50</td><td>€301</td><td><b>€1,337</b></td></tr>
-<tr><td>הרחבה ל-3 Vallées · יום 1</td><td>€51</td><td>€41.80</td><td>€185.60</td></tr>
-</table><p class="mut">💡 <b>Family Flex</b> (כולם משלמים מחיר ילד): מינימום 3 אנשים, מקסימום 2 מבוגרים, לפחות ילד אחד – <b>הקבוצה של 2+2 עומדת בתנאים</b>. הפס צריך להיות של 6 ימים ומעלה לפי valthorens.com (5–21 ימים לפי les3vallees.com). פס 3 Vallées של 5 ימים עולה כמו 6 ימים, כך ש-4 × €345 = <b>€1,380</b> – זול מ-5 ימים רגיל (€1,532) ויקר ב-€154.40 מ-4 ימים רגיל (€1,225.60). לפי המחירון הרשמי Family Flex חל "מ-6 ימים" (5 ימים + 1 חינם); ב-Val Thorens–Orelle: 4 × €301 = €1,204.</p>
+<div class="card tw"><table><tr><th>פס</th><th>מבוגר 18–74</th><th>ילד 5–17</th><th>סה״כ ל-3 (1+2)</th></tr>
+<tr><td>3 Vallées · 4 ימים</td><td>€336.80</td><td>€276</td><td><b>€888.80</b> <span class="mut">(₪3,139.42)</span></td></tr>
+<tr><td>Val Thorens–Orelle · 4 ימים</td><td>€294</td><td>€240.80</td><td><b>€775.60</b> <span class="mut">(₪2,739.57)</span></td></tr>
+<tr><td>3 Vallées · 5 ימים</td><td>€421</td><td>€345</td><td><b>€1,111</b></td></tr>
+<tr><td>Val Thorens–Orelle · 5 ימים</td><td>€367.50</td><td>€301</td><td><b>€969.50</b></td></tr>
+<tr><td>הרחבה ל-3 Vallées · יום 1</td><td>€51</td><td>€41.80</td><td>€134.60</td></tr>
+</table><p class="mut">💡 <b>Family Flex</b> (כולם משלמים מחיר ילד): מינימום 3 אנשים, מקסימום 2 מבוגרים, לפחות ילד אחד – <b>ההרכב של מבוגר + 2 ילדים עומד בתנאים</b>. הפס צריך להיות של 6 ימים ומעלה לפי valthorens.com (5–21 ימים לפי les3vallees.com). פס 3 Vallées של 5 ימים עולה כמו 6 ימים, כך ש-3 × €345 = <b>€1,035</b> – זול מ-5 ימים רגיל (€1,111) ויקר ב-€146.20 מ-4 ימים רגיל (€888.80). לפי המחירון הרשמי Family Flex חל "מ-6 ימים" (5 ימים + 1 חינם); ב-Val Thorens–Orelle: 3 × €301 = <b>€903</b>.</p>
 <div class="src"><a href="https://ski.valthorens.com/wp-content/uploads/2026/08/TARIFS-HIVER-20262027-2.pdf" target="_blank">מחירון רשמי 2026/27 (PDF)</a></div></div>
-<h2>🎿 ציוד · ההשכרה הקרובה לדירה · 4 גולשים (12, 15, 21, 50)</h2>
+<h2>🎿 ציוד · ההשכרה הקרובה לדירה · 3 גולשים (50, 15, 12)</h2>
 <div class="card tw"><b><bdi dir="ltr">Skiset – Goitschel Sport 3</bdi></b> – <bdi dir="ltr">Rue du Soleil</bdi>, ליד <bdi dir="ltr">Hotel Marielle</bdi>, <b>~70 מ׳ מהדירה (דקה הליכה)</b>. חלופות קרובות (לא תומחרו): <bdi dir="ltr">Intersport Soleil – Le Cheval Blanc</bdi> (~135 מ׳), <bdi dir="ltr">Eskiador</bdi> ב-<bdi dir="ltr">Temples du Soleil</bdi> (~185 מ׳).
 <table><tr><th>גולש</th><th>קטגוריה</th><th>בינוני · 4 ימים</th><th>זול · 4 ימים</th><th>5 ימים (בינוני / זול)</th></tr>
-<tr><td>50 · 21</td><td>מבוגר · סקי + נעליים + מקלות</td><td>€132 (<bdi dir="ltr">Sensation</bdi>; בחנות €165)</td><td>€104.25 (<bdi dir="ltr">Découverte</bdi>; בחנות €139)</td><td>€163.20 / €128.25</td></tr>
+<tr><td>50</td><td>מבוגר · סקי + נעליים + מקלות</td><td>€132 (<bdi dir="ltr">Sensation</bdi>; בחנות €165)</td><td>€104.25 (<bdi dir="ltr">Découverte</bdi>; בחנות €139)</td><td>€163.20 / €128.25</td></tr>
 <tr><td>15</td><td><bdi dir="ltr">Ado</bdi> 14–17</td><td>€102.40 (<bdi dir="ltr">Sensation</bdi>)</td><td>€85.60 (<bdi dir="ltr">Découverte</bdi>)</td><td>€126.40 / €105.60</td></tr>
 <tr><td>12</td><td><bdi dir="ltr">Rider Junior</bdi> 8–13</td><td>€64.50</td><td>€64.50</td><td>€78.75</td></tr>
-<tr><td>קסדה</td><td>תוספת, לא כלולה</td><td>€20.80 ×3 + €14.25 = €76.65</td><td>€19.50 ×2 + €20.80 + €14.25 = €74.05</td><td>€94.05 / €90.85</td></tr>
-<tr><td><b>סה״כ ל-4</b></td><td></td><td><b>€507.55</b></td><td><b>€432.65</b></td><td><b>€625.60 / €531.70</b></td></tr></table>
+<tr><td>קסדה</td><td>תוספת, לא כלולה</td><td>€20.80 ×2 + €14.25 = €55.85</td><td>€19.50 + €20.80 + €14.25 = €54.55</td><td>€25.60 ×2 + €17.25 = €68.45 / €24 + €25.60 + €17.25 = €66.85</td></tr>
+<tr><td><b>סה״כ ל-3</b></td><td></td><td><b>€354.75</b> <span class="mut">(₪1,253.05)</span></td><td><b>€308.90</b> <span class="mut">(₪1,091.10)</span></td><td><b>€436.80 / €379.45</b> <span class="mut">(₪1,542.86 / ₪1,340.29)</span></td></tr></table>
 <p class="mut">💡 מחירי אונליין ב-skiset.com ל-8–11.2.2027 (ול-8–12.2 ל-5 ימים): <b>20%–25% פחות</b> ממחיר החנות. <bdi dir="ltr">Eco</bdi> למבוגר זול עוד יותר (€78.75 ל-4 ימים). אפשר לאסוף את הציוד ערב קודם מ-16:00. ביטול: <b>חינם והחזר מלא עד 24 שעות לפני יום הסקי הראשון</b> (עד 6.2 בלילה). ציוד שלא נאסף לא מוחזר. ההנחה הזו מחליפה את ההערכה הקודמת (€235–335).</p>
 <div class="src"><a href="https://www.skiset.com/station-ski/val-thorens" target="_blank">skiset.com – Val Thorens</a> (מחיר ומבצע ל-Goitschel Sport 3) · <a href="https://www.skiset.com/infos/conditions-generales" target="_blank">תנאים כלליים</a> · <a href="https://www.skiset.com/faq.html" target="_blank">FAQ</a> · נבדק 28.10.2026</div></div>
 <h2>🏂 שיעורי סנובורד · ESF Val Thorens · הוזמן</h2>
@@ -241,7 +246,7 @@ table.fin td:first-child{font-weight:600}
 <div class="card"><h3>🚗 GVA → 3 Vallées</h3><b>Val Thorens:</b> ~200 ק״מ · ~2:45 ש׳ (יותר בשלג/בשבת)<br>A41 → A430 → N90 → D117<br>אגרות בצרפת: ~€24.60 לכל כיוון<br>וויניטה שווייצרית: CHF 40 (כלולה בדרך כלל ברכב מהצד השווייצרי)<div class="src"><a href="https://gvaairport.com/transfers/val-thorens/" target="_blank">gvaairport.com</a> · <a href="https://cerfrejus.fr/autoroute-a41-entre-geneve-et-grenoble-tarifs-et-conseils" target="_blank">cerfrejus.fr</a></div></div>
 <div class="card"><h3>🔑 השכרה · Sixt · מאושר</h3><bdi dir="ltr">Booking.com Cars</bdi> · הזמנה <b>710416950</b> · אסמכתת Sixt <b>9742378787</b><br><b><bdi dir="ltr">Peugeot 3008</bdi></b> או דומה · אוטומט · <b>כולל שרשראות שלג</b> ו-<bdi dir="ltr">Booking Full Protection</bdi><br>📍 איסוף: ה׳ 4.2.2027 10:00 · החזרה: ו׳ 12.2.2027 07:00 – נמל התעופה של ז׳נבה, <b>הצד הצרפתי (<bdi dir="ltr">Secteur France</bdi> / <bdi dir="ltr">GGV</bdi>)</b><br>💶 <b>₪2,057</b> שולם (<bdi dir="ltr">Mastercard ••8135</bdi>)<br>💳 פיקדון €300 (תפיסת מסגרת) באיסוף<br>✅ <b>ביטול חינם עד ג׳ 2.2.2027 10:00</b> שעון ז׳נבה (= 11:00 שעון ישראל)<br>🪪 להביא: רישיון נהיגה, דרכון, כרטיס אשראי על שם הנהג. לבדוק אם צריך רישיון נהיגה בינלאומי.<div class="src">אישור הזמנה <bdi dir="ltr">Booking.com Cars</bdi> 710416950</div></div>
 <div class="card"><h3>🅿️ חניה</h3>הכפר ללא רכבים – חניה מקורה כ-<b>€100 לשבוע</b> (P0/P1). הרכב עומד כל השבוע. להזמין אונליין עד 7 ימים לפני.<div class="src"><a href="https://www.valthorens.com/en/sejour/venir-a-val-thorens/parkings/" target="_blank">valthorens.com</a></div></div>
-<div class="card"><h3>🚌 בלי רכב</h3>Altibus: מ-€47 מבוגר / €32.90 ילד 3–12, לכל כיוון (~3:20 ש׳+) · ל-5 נפשות (בן ה-15 במחיר מבוגר): מ-<b>€220.90 לכל כיוון</b><br>הסעה פרטית (V-Class עד 7): <b>CHF 977 לכל כיוון</b><div class="src"><a href="https://www.altibus.com/en/arriving-by-plane/geneva-airport/" target="_blank">altibus.com</a> · <a href="https://gvaairport.com/transfers/val-thorens/" target="_blank">gvaairport.com</a></div></div>
+<div class="card"><h3>🚌 בלי רכב</h3>Altibus: מ-€47 מבוגר / €32.90 ילד 3–12, לכל כיוון (~3:20 ש׳+) · ל-3 נוסעים (בן ה-15 במחיר מבוגר): מ-<b>€126.90 לכל כיוון</b><br>הסעה פרטית (V-Class עד 7): <b>CHF 977 לכל כיוון</b><div class="src"><a href="https://www.altibus.com/en/arriving-by-plane/geneva-airport/" target="_blank">altibus.com</a> · <a href="https://gvaairport.com/transfers/val-thorens/" target="_blank">gvaairport.com</a></div></div>
 </div>
 <div class="card warn" style="margin-top:14px">🛬 יום החזרה, ו׳ 12.2: <b>הרכב מוחזר ב-Sixt ב-GGV ב-07:00</b>, והטיסה <b>LY346 ממריאה מ-GVA ב-09:55</b> (שעון ז׳נבה) – כמעט 3 שעות אחרי ההחזרה. נסיעה של ~2:45 ש׳ מוואל טורנס, כלומר יציאה מוקדמת מאוד בבוקר, או לילה אחרון ליד ז׳נבה.</div>
 </div>
@@ -249,16 +254,17 @@ table.fin td:first-child{font-weight:600}
 
 <!-- ============ FINANCIAL SUMMARY ============ -->
 <section class="top" id="money" data-t="💰 סיכום כספי" data-skip="vt">
-<h2>💰 סיכום כספי של הנסיעה</h2>
+<h2>💰 סיכום כספי של הנסיעה · 3 נוסעים (אילון, עומרי ובר)</h2>
 <p class="mut" style="margin-top:-6px">המרות לפי השער היציג של בנק ישראל: <b>1€ = 3.5322 ₪</b>, נכון ל-23.12.2026 (השער האחרון שפורסם). סכומים ששולמו ב-₪ מוצגים כפי ששולמו.</p>
 <div class="grid fin-kpi">
 <div class="card"><h3>✅ שולם עד כה</h3><div class="k">€1,098.36</div><div class="k2">₪3,879.62</div><p class="mut">רכב Sixt ₪2,057 + שיעורי ESF €516. טיסות אל על – כרטיסי הטבת עובד, הסכום לא נמסר.</p></div>
 <div class="card"><h3>📌 הוזמן: שולם + מתוכנן לחיוב</h3><div class="k">€5,057.68</div><div class="k2">₪17,864.73</div><p class="mut">שולם עד כה + דירה Mountain Hideaway €3,959.32 (חיוב אוטומטי צפוי ~29.1.2027).</p></div>
 <div class="card opt c"><h3>🧮 משוער כולל סקיפס, ציוד וחניה</h3>
 <div class="fin-tog" role="group" aria-label="בחירת סקיפס"><button type="button" class="on" data-skip="vt" onclick="finSkip('vt')">סקיפס ואל טורנס</button><button type="button" data-skip="v3" onclick="finSkip('v3')">סקיפס 3 Vallées</button></div>
-<div class="k"><span class="sk-vt">€6,634.83</span><span class="sk-v3">€6,790.83</span></div>
-<div class="k2"><span class="sk-vt">₪23,435.53</span><span class="sk-v3">₪23,986.56</span></div>
-<p class="mut">עם חניה כלולה בדירה (€0) · <span class="sk-vt">סקיפס ואל טורנס ~€1,069.60</span><span class="sk-v3">סקיפס 3 Vallées ~€1,225.60</span> + ציוד ~€507.55.<br>עם חניון מקורה ~€100: <span class="sk-vt"><b>€6,734.83</b> (₪23,788.75)</span><span class="sk-v3"><b>€6,890.83</b> (₪24,339.78)</span></p></div>
+<div class="k"><span class="sk-vt">€6,188.03</span><span class="sk-v3">€6,301.23</span></div>
+<div class="k2"><span class="sk-vt">₪21,857.35</span><span class="sk-v3">₪22,257.19</span></div>
+<div style="margin-top:4px">לאדם (÷3): <b><span class="sk-vt">€2,062.68</span><span class="sk-v3">€2,100.41</span></b> <span class="mut">(<span class="sk-vt">₪7,285.78</span><span class="sk-v3">₪7,419.06</span>)</span></div>
+<p class="mut">ל-3 נוסעים, עם חניה כלולה בדירה (€0) · <span class="sk-vt">סקיפס ואל טורנס ~€775.60</span><span class="sk-v3">סקיפס 3 Vallées ~€888.80</span> + ציוד ~€354.75.<br>עם חניון מקורה ~€100: <span class="sk-vt"><b>€6,288.03</b> (₪22,210.57)</span><span class="sk-v3"><b>€6,401.23</b> (₪22,610.41)</span></p></div>
 </div>
 
 <h2 style="margin-top:22px">🧾 פירוט</h2>
@@ -267,7 +273,7 @@ table.fin td:first-child{font-weight:600}
 <tr class="grp"><td colspan="4">✅ שולם בפועל</td></tr>
 <tr><td>🚗 רכב Sixt בז׳נבה</td><td><bdi dir="ltr">710416950</bdi> · שולם 6.12.2026 (<bdi dir="ltr">Mastercard ••8135</bdi>)</td><td class="num">€582.36</td><td class="num"><b>₪2,057</b></td></tr>
 <tr><td>🏂 שיעורי סנובורד פרטיים · ESF Val Thorens</td><td><bdi dir="ltr">#1387813</bdi> · עמרי ובר · שולם 7.12.2026</td><td class="num"><b>€516</b></td><td class="num">₪1,822.62</td></tr>
-<tr><td>✈️ טיסות אל על · 4 נוסעים</td><td><bdi dir="ltr">ZL8DSV</bdi> · כרטיסי הטבת עובד (מקום בטוח) · סכום/מיסים לא נמסרו</td><td class="num mut">לא נספר</td><td class="num mut">לא נספר</td></tr>
+<tr><td>✈️ טיסות אל על · 3 נוסעים</td><td><bdi dir="ltr">ZL8DSV</bdi> · כרטיסי הטבת עובד (מקום בטוח) · סכום/מיסים לא נמסרו</td><td class="num mut">לא נספר</td><td class="num mut">לא נספר</td></tr>
 <tr class="sum"><td colspan="2">סה״כ שולם עד כה</td><td class="num">€1,098.36</td><td class="num">₪3,879.62</td></tr>
 <tr class="grp"><td colspan="4">📌 הוזמן – מתוכנן לחיוב</td></tr>
 <tr><td>🏔️ דירה Mountain Hideaway · ואל טורנס</td><td><bdi dir="ltr">6594931305</bdi> · 7–12.2.2027 · 5 לילות · חיוב אוטומטי צפוי ~29.1.2027</td><td class="num"><b>€3,959.32</b></td><td class="num">₪13,985.11</td></tr>
@@ -277,16 +283,18 @@ table.fin td:first-child{font-weight:600}
 <tr class="fsub"><td></td><td>↳ דמי שירות</td><td class="num">€142.67</td><td class="num"></td></tr>
 <tr class="sum"><td colspan="2">סה״כ הוזמן (שולם + מתוכנן לחיוב)</td><td class="num">€5,057.68</td><td class="num">₪17,864.73</td></tr>
 <tr class="grp"><td colspan="4">🧮 הערכות – טרם הוזמן</td></tr>
-<tr class="sk-vt"><td>🎟️ סקיפס 4 ימים · 4 גולשים · ואל טורנס</td><td>Val Thorens–Orelle · הערכה לפי המחירון באתר</td><td class="num">~€1,069.60</td><td class="num">~₪3,778.04</td></tr>
-<tr class="sk-v3"><td>🎟️ סקיפס 4 ימים · 4 גולשים · 3 Vallées</td><td>הערכה לפי המחירון באתר</td><td class="num">~€1,225.60</td><td class="num">~₪4,329.06</td></tr>
-<tr><td>🎿 השכרת ציוד 4 ימים · 4 גולשים</td><td>Skiset, חבילה בינונית כולל קסדות · הערכה</td><td class="num">~€507.55</td><td class="num">~₪1,792.77</td></tr>
+<tr class="sk-vt"><td>🎟️ סקיפס 4 ימים · 3 גולשים · ואל טורנס</td><td>Val Thorens–Orelle · €294 + 2 × €240.80 · הערכה לפי המחירון באתר</td><td class="num">~€775.60</td><td class="num">~₪2,739.57</td></tr>
+<tr class="sk-v3"><td>🎟️ סקיפס 4 ימים · 3 גולשים · 3 Vallées</td><td>€336.80 + 2 × €276 · הערכה לפי המחירון באתר</td><td class="num">~€888.80</td><td class="num">~₪3,139.42</td></tr>
+<tr><td>🎿 השכרת ציוד 4 ימים · 3 גולשים</td><td>Skiset, חבילה בינונית כולל קסדות · הערכה</td><td class="num">~€354.75</td><td class="num">~₪1,253.05</td></tr>
 <tr><td>🅿️ חניה בואל טורנס</td><td>€0 אם כלולה בדירה (נשלחה שאלה למארח), או ~€100 לחניון מקורה · לא נכלל בסכומים למטה</td><td class="num">€0 – ~€100</td><td class="num">₪0 – ~₪353.22</td></tr>
-<tr class="sum sk-vt"><td colspan="2">סה״כ משוער (סקיפס ואל טורנס, חניה €0)</td><td class="num">€6,634.83</td><td class="num">₪23,435.53</td></tr>
-<tr class="sum sk-v3"><td colspan="2">סה״כ משוער (סקיפס 3 Vallées, חניה €0)</td><td class="num">€6,790.83</td><td class="num">₪23,986.56</td></tr>
-<tr class="fsub sk-vt"><td colspan="2">עם חניון מקורה ~€100</td><td class="num">€6,734.83</td><td class="num">₪23,788.75</td></tr>
-<tr class="fsub sk-v3"><td colspan="2">עם חניון מקורה ~€100</td><td class="num">€6,890.83</td><td class="num">₪24,339.78</td></tr>
+<tr class="sum sk-vt"><td colspan="2">סה״כ משוער (סקיפס ואל טורנס, חניה €0)</td><td class="num">€6,188.03</td><td class="num">₪21,857.35</td></tr>
+<tr class="fsub sk-vt"><td colspan="2">לאדם (÷3)</td><td class="num">€2,062.68</td><td class="num">₪7,285.78</td></tr>
+<tr class="sum sk-v3"><td colspan="2">סה״כ משוער (סקיפס 3 Vallées, חניה €0)</td><td class="num">€6,301.23</td><td class="num">₪22,257.19</td></tr>
+<tr class="fsub sk-v3"><td colspan="2">לאדם (÷3)</td><td class="num">€2,100.41</td><td class="num">₪7,419.06</td></tr>
+<tr class="fsub sk-vt"><td colspan="2">עם חניון מקורה ~€100</td><td class="num">€6,288.03</td><td class="num">₪22,210.57</td></tr>
+<tr class="fsub sk-v3"><td colspan="2">עם חניון מקורה ~€100</td><td class="num">€6,401.23</td><td class="num">₪22,610.41</td></tr>
 </table>
-<p class="mut">לא כלול בסיכום: אוכל ומסעדות, דלק ואגרות כביש, וכרטיס טיסה לשרון (אשתו של אילון) אם תצטרף ברגע האחרון. פיקדונות והחזרים מהזמנות שבוטלו אינם חלק מעלות הנסיעה.</p></div>
+<p class="mut">לא כלול בסיכום: אוכל ומסעדות, דלק ואגרות כביש. פיקדונות והחזרים מהזמנות שבוטלו אינם חלק מעלות הנסיעה.</p></div>
 
 <div class="grid" style="margin-top:14px">
 <div class="card"><h3>🔒 פיקדונות מוחזרים</h3>
@@ -309,6 +317,55 @@ table.fin td:first-child{font-weight:600}
 </div>
 </section>
 
+<!-- ============ SKIDEAL COMPARISON ============ -->
+<section class="top" id="cmp" data-t="⚖️ השוואה לסקידיל">
+<h2>⚖️ השוואה: התוכנית שלנו מול הצעות סקידיל של רומי · 3 נוסעים</h2>
+<p class="mut" style="margin-top:-6px">3 נוסעים: אילון (50, מבוגר), עומרי (15) ובר (12). המרות לפי השער היציג של בנק ישראל: <b>1€ = 3.5322 ₪</b> (23.12.2026). המחירים של סקידיל לקוחים מהצעות המחיר של רומי, שנבדקו ב-26.12.2026.</p>
+<div class="grid cmp-cards">
+<div class="card opt c"><h3>🏔️ העצמאית שלנו · ואל טורנס</h3><div class="mut">Mountain Hideaway · 4 ימי סקי</div>
+<div class="pp">€2,062.68 <small>לאדם</small></div><div class="mut">₪7,285.78 לאדם · סקיפס ואל טורנס</div>
+<div style="margin-top:6px">סה״כ ל-3: <b>€6,188.03</b> (₪21,857.35)</div>
+<div class="mut">עם סקיפס 3 Vallées: €2,100.41 לאדם (₪7,419.06) · סה״כ €6,301.23</div></div>
+<div class="card opt c"><h3>🏠 העצמאית שלנו<br>דירה ל-3</h3><div class="mut">למשל V28 או 2 חד״ש + חניה · 4 ימי סקי</div>
+<div class="pp" style="font-size:1.3rem"><div>החל מ-<bdi dir="ltr">€1,388.57</bdi></div><div>ועד <bdi dir="ltr">€1,693.33</bdi></div> <small>לאדם</small></div><div class="mut"><span class="rng">החל מ-<bdi dir="ltr">₪4,904.70</bdi> ועד <bdi dir="ltr">₪5,980</bdi></span> לאדם</div>
+<div style="margin-top:6px">סה״כ ל-3: <b><span class="rng">החל מ-<bdi dir="ltr">€4,165.71</bdi> ועד <bdi dir="ltr">€5,080</bdi></span></b><br><span class="mut"><span class="rng">החל מ-<bdi dir="ltr">₪14,714.11</bdi> ועד <bdi dir="ltr">₪17,940</bdi></span></span></div>
+<div class="mut">הערכה: דירה ל-3 במקום Mountain Hideaway, סקיפס ואל טורנס</div></div>
+<div class="card"><h3>🎿 סקידיל (רומי) · ואל טורנס</h3><div class="mut">Light Apartment · 6 ימי סקי</div>
+<div class="pp">€1,947.33 <small>לאדם</small></div><div class="mut">₪6,878.37 לאדם</div>
+<div style="margin-top:6px">סה״כ ל-3: <b>€5,842</b> (₪20,635.11)</div>
+<div class="mut">עם הרחבה ל-3 Vallées (+€50 לאדם): €1,997.33 לאדם · סה״כ €5,992</div>
+<a href="https://www.skideal.co.il/Quotes/?quote_id=cjboaZPSvcQVIlQZ" target="_blank" rel="noopener">להצעת סקידיל – ואל טורנס ←</a></div>
+<div class="card"><h3>🇮🇹 סקידיל (רומי) · סלה רונדה</h3><div class="mut">Hotel Villa Rosa · 6 ימי סקי</div>
+<div class="pp">€2,144.67 <small>לאדם</small></div><div class="mut">₪7,575.39 לאדם · חדר Standard</div>
+<div style="margin-top:6px">סה״כ ל-3: <b>€6,434</b> (₪22,726.17)</div>
+<div class="mut">חדר Deluxe: €2,244.67 לאדם · סה״כ €6,734 (₪23,785.83)</div>
+<a href="https://www.skideal.co.il/Quotes/?quote_id=NWBWhRtNRFrdpGZi" target="_blank" rel="noopener">להצעת סקידיל – סלה רונדה ←</a></div>
+</div>
+
+<h2 style="margin-top:22px">📊 השוואה לפי פרמטרים</h2>
+<div class="card tw"><table class="cmp cmp4">
+<tr><th>פרמטר</th><th class="ours">העצמאית שלנו · Mountain Hideaway</th><th class="ours">העצמאית שלנו · דירה ל-3</th><th>סקידיל · ואל טורנס</th><th>סקידיל · סלה רונדה</th></tr>
+<tr class="hl"><td>💶 מחיר לאדם</td><td><b>€2,062.68</b><br>₪7,285.78<br><span class="mut">3V: €2,100.41 · ₪7,419.06</span></td><td><b><span class="rng">החל מ-<bdi dir="ltr">€1,388.57</bdi> ועד <bdi dir="ltr">€1,693.33</bdi></span></b><br><span class="rng">החל מ-<bdi dir="ltr">₪4,904.70</bdi> ועד <bdi dir="ltr">₪5,980</bdi></span></td><td><b>€1,947.33</b><br>₪6,878.37<br><span class="mut">3V: €1,997.33 · ₪7,054.98</span></td><td><b>€2,144.67</b><br>₪7,575.39<br><span class="mut">Deluxe: €2,244.67 · ₪7,928.61</span></td></tr>
+<tr><td>💰 מחיר כולל ל-3</td><td>€6,188.03<br>₪21,857.35<br><span class="mut">3V: €6,301.23 · ₪22,257.19</span></td><td><span class="rng">החל מ-<bdi dir="ltr">€4,165.71</bdi> ועד <bdi dir="ltr">€5,080</bdi></span><br><span class="rng">החל מ-<bdi dir="ltr">₪14,714.11</bdi> ועד <bdi dir="ltr">₪17,940</bdi></span></td><td>€5,842<br>₪20,635.11<br><span class="mut">3V: €5,992 · ₪21,164.94</span></td><td>€6,434<br>₪22,726.17<br><span class="mut">Deluxe: €6,734 · ₪23,785.83</span></td></tr>
+<tr><td>⛷️ מחיר ליום סקי לאדם</td><td>€515.67 (4 ימים)<br><span class="mut">3V: €525.10</span></td><td><span class="rng">החל מ-<bdi dir="ltr">€347.14</bdi> ועד <bdi dir="ltr">€423.33</bdi></span> (4 ימים)</td><td>€324.56 (6 ימים)<br><span class="mut">3V: €332.89</span></td><td>€357.44 (6 ימים)<br><span class="mut">Deluxe: €374.11</span></td></tr>
+<tr><td>📅 תאריכים ולילות</td><td>ה׳ 4.2 – ו׳ 12.2.2027<br>8 לילות: 3 אצל אח של אילון בצרפת + 5 בדירה</td><td>ה׳ 4.2 – ו׳ 12.2.2027<br>8 לילות: 3 אצל אח של אילון בצרפת + 5 בדירה</td><td>שבת 6.2 – שבת 13.2.2027<br>7 לילות באתר</td><td>ה׳ 4.2 – ה׳ 11.2.2027<br>7 לילות במלון</td></tr>
+<tr><td>🎿 ימי סקי ומרחב</td><td>4 ימים (8–11.2)<br>ואל טורנס–אורל, או 3 Vallées</td><td>4 ימים (8–11.2)<br>ואל טורנס–אורל</td><td>6 ימי סקיפס Val Thorens<br>הרחבה ל-3 Vallées: +€50 לאדם</td><td>6 ימי סקיפס מורחב Dolomiti Superski<br>סלה רונדה, איטליה</td></tr>
+<tr><td>🏨 לינה וציון</td><td>Mountain Hideaway with Ski-In and Ski Out<br>דירה שלמה, 2 חדרי שינה, ski-in/ski-out<br><b>Booking: 10 מתוך 10 (2 ביקורות)</b></td><td>דירה ל-3 בוואל טורנס (למשל V28, או 2 חדרי שינה + חניה)<br><span class="mut">החל מ-~€1,937 ועד ~€2,704 + מס · טרם הוזמן</span></td><td><bdi dir="ltr">Light Apartment</bdi><br>לפי סקידיל: דירת סטודיו בסיסית לעד 4 גולשים, במרכז העיירה ליד המסלולים<br><span class="mut">הדירה נקבעת ע״י סקידיל – אין ציון קבוע</span></td><td>Hotel Villa Rosa, Campitello di Fassa<br>מלון 3 כוכבים<br><b>Booking: 8.9 מתוך 10 (187 ביקורות)</b></td></tr>
+<tr><td>🍽️ ארוחות</td><td>ללא ארוחות (מטבח בדירה)</td><td>ללא ארוחות</td><td>ללא ארוחות</td><td><b>7 ארוחות בוקר כלולות</b><br><span class="mut">אופציה: ארוחות ערב במלון גרומן €299</span><br><span class="mut">ניקיון רק ביום ההגעה וביום העזיבה</span></td></tr>
+<tr><td>🏂 הדרכה</td><td><b>פרטי</b> · ESF Val Thorens<br>3 שיעורים × שעתיים = 6 שעות, עמרי ובר יחד<br><span class="mut">€516, שולם</span></td><td><b>פרטי</b> · ESF Val Thorens<br>6 שעות, עמרי ובר יחד</td><td>קבוצתי · 15 שעות שבועיות<br><span class="mut">€299 לילד (תעריף יציאה 6.2) × 2 = €598</span></td><td>קבוצתי · 10 שעות שבועיות<br><span class="mut">€199 לילד × 2 = €398</span></td></tr>
+<tr><td>✈️ טיסות והגעה</td><td>אל על <bdi dir="ltr">ZL8DSV</bdi> לז׳נבה (כרטיסי הטבת עובד) + רכב Sixt<br>✅ <b>כולל 3 לילות אצל אח של אילון בצרפת</b></td><td>אל על <bdi dir="ltr">ZL8DSV</bdi> לז׳נבה + רכב Sixt<br>✅ <b>כולל 3 לילות אצל אח של אילון בצרפת</b></td><td>טיסה ישירה של סקידיל לגרנובל (ייתכן Transavia לליון) + העברות<br>❌ ללא ביקור אצל אח של אילון</td><td>טיסה ישירה של סקידיל לורונה + העברות<br>❌ ללא ביקור אצל אח של אילון</td></tr>
+<tr><td>↩️ תנאי ביטול</td><td>✅ ביטול חינם על הכול, כל אחד במועד שלו:<br><span class="mut">טיסות עד 28.1 · דירה עד 30.1 23:59 · רכב עד 2.2 10:00 (ז׳נבה) · ESF עד 6.2 11:45 (צרפת)</span></td><td>טיסות, רכב ו-ESF: ביטול חינם כמו בעמודה הקודמת<br><span class="mut">דירה: V28 – ביטול חינם עד 8.1 · 2 חד״ש – טרם ידוע</span></td><td>❌ הביטול לא חינם<br><span class="mut">ההצעה תקפה ל-3 ימים או עד גמר המלאי</span></td><td>❌ הביטול לא חינם<br><span class="mut">ההצעה תקפה ל-3 ימים או עד גמר המלאי</span></td></tr>
+<tr><td>🧾 מה נכלל במחיר</td><td>דירה, רכב, סקיפס, ציוד (כולל קסדות) ושיעורים פרטיים. טיסות בכרטיסי הטבה.<br><span class="mut">חניה €0–€100 לא נכללה</span></td><td>כמו בעמודה הקודמת, עם דירה ל-3</td><td>€1,649 לאדם (ע״ב 3 בדירה) × 3 = €4,947<br>+ ציוד €99 × 3 = €297<br>+ הדרכה €299 × 2 = €598</td><td>€1,899 לאדם (Standard) × 3 = €5,697<br>+ מס עירוני €2 × 3 × 7 לילות = €42<br>+ ציוד €99 × 3 = €297<br>+ הדרכה €199 × 2 = €398<br><span class="mut">לפי האותיות הקטנות, מחיר €1,899 מותנה בתפוסה זוגית של חדר Standard</span></td></tr>
+</table><p class="mut">גללו הצידה כדי לראות את כל העמודות. מחיר ליום סקי לאדם = מחיר לאדם ÷ מספר ימי הסקי.</p></div>
+
+<h2 style="margin-top:22px">⭐ ציוני הלינה – מקורות</h2>
+<div class="grid">
+<div class="card"><h3>🏔️ Mountain Hideaway with Ski-In and Ski Out</h3>Booking.com: <b>10 מתוך 10</b>, על סמך <b>2 ביקורות</b> (כפי שמופיע בדף הנכס באתר זה, ואומת מול אתרי הזמנות שמציגים את נתוני Booking). ציון Google לא נמצא.<div class="src"><a href="https://www.booking.com/hotel/fr/mountain-hideaway-with-ski-in-and-ski-out.html" target="_blank" rel="noopener">Booking.com</a> · נבדק 26.12.2026</div></div>
+<div class="card"><h3>🇮🇹 Hotel Villa Rosa · Campitello di Fassa</h3>מלון <b>3 כוכבים</b>. Booking.com: <b>8.9 מתוך 10</b>, על סמך <b>187 ביקורות</b>. Kayak מציג 8.9 על סמך 370 דירוגים ממקורות שונים. ציון Google לא נמצא.<div class="src"><a href="https://www.booking.com/hotel/it/villa-rosa-campitello-di-fassa.html" target="_blank" rel="noopener">Booking.com</a> · <a href="https://www.kayak.it/Hotel-a-Campitello-di-Fassa-Hotel-Villa-Rosa.434942.ksp" target="_blank" rel="noopener">Kayak</a> · נבדק 26.12.2026</div></div>
+<div class="card"><h3>🎿 סקידיל · Light Apartment</h3>לפי דף הנכס של סקידיל: "דירות לייט הן דירות סטודיו נעימות, פונקציונליות ונוחות, שמתאימות לעד 4 גולשים", במרכז העיירה ליד המסלולים. זה סוג לינה ולא נכס מסוים, ולכן אין לו ציון ביקורות.<div class="src"><a href="https://www.skideal.co.il/hotel/light-apartment-val-thorens/" target="_blank" rel="noopener">skideal.co.il – Light Apartment</a> · נבדק 26.12.2026</div></div>
+</div>
+</section>
+
 <!-- ============ CAR & LOGISTICS ============ -->
 <section class="top" id="car" data-t="🚗 רכב ולוגיסטיקה">
 <div class="card ok"><h3>🔑 השכרה · Sixt · מאושר</h3><bdi dir="ltr">Booking.com Cars</bdi> · הזמנה <b>710416950</b> · אסמכתת Sixt <b>9742378787</b><br><b><bdi dir="ltr">Peugeot 3008</bdi></b> או דומה · אוטומט · <b>כולל שרשראות שלג</b> ו-<bdi dir="ltr">Booking Full Protection</bdi><br>📍 איסוף: ה׳ 4.2.2027 10:00 · החזרה: ו׳ 12.2.2027 07:00 – נמל התעופה של ז׳נבה, <b>הצד הצרפתי (<bdi dir="ltr">Secteur France</bdi> / <bdi dir="ltr">GGV</bdi>)</b><br>💶 <b>₪2,057</b> שולם (<bdi dir="ltr">Mastercard ••8135</bdi>)<br>💳 פיקדון €300 (תפיסת מסגרת) באיסוף<br>✅ <b>ביטול חינם עד ג׳ 2.2.2027 10:00</b> שעון ז׳נבה (= 11:00 שעון ישראל)<br>🪪 להביא: רישיון נהיגה, דרכון, כרטיס אשראי על שם הנהג. לבדוק אם צריך רישיון נהיגה בינלאומי.<div class="src">אישור הזמנה <bdi dir="ltr">Booking.com Cars</bdi> 710416950</div></div>
@@ -324,7 +381,7 @@ table.fin td:first-child{font-weight:600}
 </section>
 </main>
 <div id="lb" onclick="this.className='';this.style.display='none'"><img id="lbi" src="" alt=""></div>
-<footer>עודכן ע״י Grok Bot · 23.12.2026 · החופשה הסופית: ואל טורנס, 4–12.2.2027</footer>
+<footer>עודכן ע״י Grok Bot · 26.12.2026 · החופשה הסופית: ואל טורנס, 4–12.2.2027</footer>
 <script>
 const tops=[...document.querySelectorAll('section.top')],nav=document.getElementById('tabs'),maps={};
 tops.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s.dataset.t;b.onclick=()=>go(s.id);nav.appendChild(b);
@@ -339,7 +396,7 @@ const dd=t=>Math.ceil((new Date(t)-new Date())/864e5);
 const d=dd('2027-02-04');document.getElementById('cd').textContent=d>0?`עוד ${d} ימים`:'בחופשה!';
 document.querySelectorAll('#tl li').forEach(li=>{if(dd(li.dataset.d)<0)li.classList.add('past')});
 function lb(e,big){const l=document.getElementById('lb');document.getElementById('lbi').src=e.src;l.className=big?'big':'fit';l.style.display=big?'block':'flex'}
-const C=["✈️ טיסות אל על ZL8DSV (LY345 ה׳ 4.2 / LY346 ו׳ 12.2) – מאושר; לבדוק אם שרון (אשתו של אילון) מצטרפת","🚗 Sixt 710416950 – רישיון נהיגה, דרכון וכרטיס אשראי על שם הנהג; פיקדון €300 באיסוף; לבדוק רישיון בינלאומי","🚗 לוודא שרשראות שלג ברכב באיסוף (כלולות בהזמנה)","🏔️ Mountain Hideaway 6594931305 – חיוב ~29.1; כרטיס לפיקדון €400 בהגעה; הוראות כניסה עם קוד","🏨 להזמין חניה מקורה בוואל טורנס מראש (~€100 לשבוע)","⛷️ קניית סקיפס אונליין ל-4 גולשים (4 ימים) – לבדוק Family Flex","🏂 שיעורי סנובורד ESF 1387813 – עמרי ובר, 8–10.2 11:45–13:45 בגן Jardin Montana; ביטול חינם עד 6.2 11:45 שעון צרפת","דרכונים/ת״ז לכולם + ביטוח נסיעות שכולל סקי","קסדות, משקפי סקי, קרם הגנה","שכבות תרמיות, כפפות, צווארונים","🛒 קניות לדירה (ללא ארוחות)","🛫 12.2: החזרת הרכב ב-GGV ב-07:00, טיסה LY346 ב-09:55"];
+const C=["✈️ טיסות אל על ZL8DSV (LY345 ה׳ 4.2 / LY346 ו׳ 12.2) – מאושר; נוסעים: אילון, עומרי ובר","🚗 Sixt 710416950 – רישיון נהיגה, דרכון וכרטיס אשראי על שם הנהג; פיקדון €300 באיסוף; לבדוק רישיון בינלאומי","🚗 לוודא שרשראות שלג ברכב באיסוף (כלולות בהזמנה)","🏔️ Mountain Hideaway 6594931305 – חיוב ~29.1; כרטיס לפיקדון €400 בהגעה; הוראות כניסה עם קוד","🏨 להזמין חניה מקורה בוואל טורנס מראש (~€100 לשבוע)","⛷️ קניית סקיפס אונליין ל-3 גולשים (4 ימים) – לבדוק Family Flex","🏂 שיעורי סנובורד ESF 1387813 – עמרי ובר, 8–10.2 11:45–13:45 בגן Jardin Montana; ביטול חינם עד 6.2 11:45 שעון צרפת","דרכונים/ת״ז לכולם + ביטוח נסיעות שכולל סקי","קסדות, משקפי סקי, קרם הגנה","שכבות תרמיות, כפפות, צווארונים","🛒 קניות לדירה (ללא ארוחות)","🛫 12.2: החזרת הרכב ב-GGV ב-07:00, טיסה LY346 ב-09:55","✈️ לבטל את כרטיס ההטבה של יהלי (כבר לא מצטרף) בפורטל אל על, תחת \"כרטיסי טיסה\", עד 28.1.2027 – ההטבה מוחזרת תוך שעתיים"];
 const st=JSON.parse(localStorage.getItem('chk27vt')||'{}');document.getElementById('chk').innerHTML=C.map((x,i)=>`<li><label><input type="checkbox" data-i="${i}" ${st[i]?'checked':''}>${x}</label></li>`).join('');
 document.querySelectorAll('#chk input').forEach(x=>x.onchange=()=>{st[x.dataset.i]=x.checked;localStorage.setItem('chk27vt',JSON.stringify(st))});
 window.addEventListener('hashchange',route);route();
